@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""浏览器 E2E 回归测试：真实加载 index.html 并交互，验证标签/搜索/排序/关注/历史/导出。
+"""浏览器 E2E 回归测试：真实加载 index.html 并交互，验证标签/分类/排序/9 平台/历史/导出。
 
 - 若 Playwright + Chromium 可用：执行真实交互并输出 PASS/FAIL。
 - 若不可用：输出 SKIPPED 并退出码 0（诚实降级，绝不编造浏览器测试结果）。
@@ -21,7 +21,7 @@ def main():
         from playwright.sync_api import sync_playwright
     except Exception as e:
         print("E2E STATUS: SKIPPED | reason=playwright not installed (%s)" % type(e).__name__)
-        print("说明：本机未安装 Playwright，未做浏览器交互实测；静态契约门禁见 validate.py（494 项）。")
+        print("说明：本机未安装 Playwright，未做浏览器交互实测；静态契约门禁见 validate.py（544 项）。")
         return 0
 
     try:
@@ -54,52 +54,28 @@ def main():
                 rec("分类筛选后行数收缩", p.locator("#tableBody tr:not(.empty-row)").count() >= 0, "ok")
                 fb.nth(0).click()
 
-            # 搜索（含防抖）
-            p.fill("#search", "神舟")
-            p.wait_for_timeout(300)
-            hint = p.locator("#searchHint").get_attribute("class") or ""
-            rec("搜索提示条显示", "on" in hint, hint)
-            rec("搜索命中提示可见", p.locator("#searchHint").is_visible(), "")
-            p.fill("#search", "")
-            p.wait_for_timeout(300)
+            # v2.3：实时搜索与关注词订阅已取消
+            rec("实时搜索控件已移除", p.locator("#search").count() == 0)
+            rec("关注词控件已移除", p.locator("#watchInput").count() == 0)
+            rec("口径审计区已移除", p.locator("#notes").count() == 0)
+
+            # 9 平台卡片
+            cards = p.locator("#pfGrid .pf-card").count()
+            rec("9 平台卡片齐全", cards == 9, "cards=%d" % cards)
 
             # 排序
             p.select_option("#sortSelect", "platforms")
             p.wait_for_timeout(100)
             rec("排序切换无报错", not errors, ";".join(errors)[:120])
 
-            # 关注词
-            p.fill("#watchInput", " test关注词 ")
-            p.click("#watchAdd")
-            p.wait_for_timeout(100)
-            chips = p.locator(".watch-chip").count()
-            rec("关注词添加成功", chips >= 1, "chips=%d" % chips)
-            if chips:
-                p.locator(".watch-chip b").first.click()
-                p.wait_for_timeout(100)
-                rec("关注词移除成功", p.locator(".watch-chip").count() == chips - 1, "")
-
-            # v2.2 安全加固：正则元字符关注词不得抛错
-            p.fill("#watchInput", "[(*\\")
-            p.click("#watchAdd")
-            p.wait_for_timeout(100)
-            rec("正则元字符关注词无 JS 错误", not errors, ";".join(errors)[:160])
-            p.locator(".watch-chip b").last.click()
-            p.wait_for_timeout(50)
-
-            # 搜索清空 / 重置筛选
-            p.fill("#search", "神舟")
-            p.wait_for_timeout(250)
-            p.click("#searchClear")
-            p.wait_for_timeout(100)
-            rec("搜索一键清空", p.input_value("#search") == "", p.input_value("#search"))
+            # 重置视图：分类 + 排序回到默认
             if p.locator(".fbtn").count() > 1:
                 p.locator(".fbtn").nth(1).click()
             p.select_option("#sortSelect", "platforms")
             p.click("#resetBtn")
             p.wait_for_timeout(100)
-            rec("重置筛选恢复默认", p.input_value("#search") == "" and p.input_value("#sortSelect") == "default",
-                "search=%s sort=%s" % (p.input_value("#search"), p.input_value("#sortSelect")))
+            rec("重置视图恢复默认", p.input_value("#sortSelect") == "default",
+                "sort=%s" % p.input_value("#sortSelect"))
 
             # Markdown 简报复制（环境不支持剪贴板时仅验证不抛错）
             p.click("#copyMdBtn")

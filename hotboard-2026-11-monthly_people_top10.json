@@ -1,9 +1,9 @@
 {
   "meta": {
-    "version": "2.2",
+    "version": "2.3",
     "mode": "monthly_people_top10",
     "target_date": "2026-11",
-    "generated_at": "2026-11-30T22:59:24+08:00",
+    "generated_at": "2026-11-30T23:18:57+08:00",
     "active_platforms": [
       "微博",
       "抖音",
@@ -11,12 +11,14 @@
       "B站",
       "百度",
       "今日头条",
+      "快手",
+      "腾讯新闻",
       "X"
     ],
     "unavailable_platforms": [],
-    "pipeline_version": "2.2",
+    "pipeline_version": "2.3",
     "view_mode": "monthly_people_top10",
-    "source": "auto search+verify via WebSearch/WebFetch on 7 platforms"
+    "source": "auto search+verify via WebSearch/WebFetch on 9 platforms"
   },
   "summary": {
     "headline": "2026年11月 热点人物：肖战、夜梦人、蔡磊 领跑",
@@ -560,6 +562,234 @@
       ]
     },
     {
+      "platform": "快手",
+      "key": "kuaishou",
+      "status": "partial",
+      "snapshot_time": "2026-11-30 23:05 CST（whatshot.top 实时热榜，页面显示 16 分钟前更新，L2 聚合，前 20 条）",
+      "source_url": "https://whatshot.top/news/kuaishou?view=detail",
+      "items": [
+        {
+          "rank": 1,
+          "title": "总书记走进百姓家",
+          "metric": "未显示",
+          "tag": "",
+          "url": "https://www.kuaishou.com/short-video/3x2ef32uytjec5c"
+        },
+        {
+          "rank": 2,
+          "title": "金正恩将访华",
+          "metric": "1154.1万",
+          "tag": "",
+          "url": "https://www.kuaishou.com/short-video/3xitueyb538tpe6"
+        },
+        {
+          "rank": 3,
+          "title": "神舟二十三号返回任务圆满成功",
+          "metric": "1153.6万",
+          "tag": "",
+          "url": "https://www.kuaishou.com/short-video/3x3w83bfb86fefe"
+        },
+        {
+          "rank": 4,
+          "title": "十年来我国建成幸福河湖5522条",
+          "metric": "1153.4万",
+          "tag": "",
+          "url": "https://www.kuaishou.com/short-video/3xjn8c7vx44yjxq"
+        },
+        {
+          "rank": 5,
+          "title": "美国暴发疫情世卫拉响警报",
+          "metric": "1153.1万",
+          "tag": "",
+          "url": "https://www.kuaishou.com/short-video/3xgkk28tztmkmjw"
+        },
+        {
+          "rank": 6,
+          "title": "金正恩为何短期内再次访华",
+          "metric": "1132.5万",
+          "tag": "",
+          "url": "https://www.kuaishou.com/short-video/3xpxbdy4pe486fc"
+        },
+        {
+          "rank": 7,
+          "title": "艾滋病早期几乎没有症状",
+          "metric": "1088.6万",
+          "tag": "",
+          "url": "https://www.kuaishou.com/short-video/3xhas53suai9qvu"
+        },
+        {
+          "rank": 8,
+          "title": "职工养老最低缴费逐步提至20年",
+          "metric": "1067.6万",
+          "tag": "",
+          "url": "https://www.kuaishou.com/short-video/3xfgbw2ryamywag"
+        },
+        {
+          "rank": 9,
+          "title": "上迪捡14万戒指事件双方已和解",
+          "metric": "1064.7万",
+          "tag": "",
+          "url": "https://www.kuaishou.com/short-video/3xvdteiuzpsjafu"
+        },
+        {
+          "rank": 10,
+          "title": "女子丰胸注射奥美定20年后爆裂",
+          "metric": "1061.9万",
+          "tag": "",
+          "url": "https://www.kuaishou.com/short-video/3xh6d4getwerk59"
+        },
+        {
+          "rank": 11,
+          "title": "神舟飞船返回前为何要先绕地3圈",
+          "metric": "1059.7万",
+          "tag": "",
+          "url": "https://www.kuaishou.com/short-video/3x3pc9scj33cqaw"
+        },
+        {
+          "rank": 12,
+          "title": "朝左边睡觉影响心脏系谣言",
+          "metric": "1058.7万",
+          "tag": "",
+          "url": "https://www.kuaishou.com/short-video/3xs9sb9cxcsxpke"
+        },
+        {
+          "rank": 13,
+          "title": "台湾是中国的一个省没有总统选举",
+          "metric": "1058.1万",
+          "tag": "",
+          "url": "https://www.kuaishou.com/short-video/3xurspdsqpp93ks"
+        },
+        {
+          "rank": 14,
+          "title": "杜海涛已领证婚礼未办",
+          "metric": "1057.9万",
+          "tag": "",
+          "url": "https://www.kuaishou.com/short-video/3xbicdh3fptawii"
+        },
+        {
+          "rank": 15,
+          "title": "拒绝高危性行为",
+          "metric": "1057.7万",
+          "tag": "",
+          "url": "https://www.kuaishou.com/short-video/3xaspt3kxy9f8ba"
+        },
+        {
+          "rank": 16,
+          "title": "韩国媳妇李西瓜偷喝公公酿的酒",
+          "metric": "1057.7万",
+          "tag": "",
+          "url": "https://www.kuaishou.com/short-video/3xmtcmyfy6u3uie"
+        },
+        {
+          "rank": 17,
+          "title": "东北菜的含金量东北孩子懂",
+          "metric": "1057.6万",
+          "tag": "",
+          "url": "https://www.kuaishou.com/short-video/3xr74ybdmb6i6se"
+        },
+        {
+          "rank": 18,
+          "title": "汽车的极限在哪里",
+          "metric": "1050.0万",
+          "tag": "",
+          "url": "https://www.kuaishou.com/short-video/3xc63p8j9r3i7bs"
+        },
+        {
+          "rank": 19,
+          "title": "王者荣耀S46赛季前瞻",
+          "metric": "1047.6万",
+          "tag": "",
+          "url": "https://www.kuaishou.com/short-video/3xa33cfxtf53jqm"
+        },
+        {
+          "rank": 20,
+          "title": "外交部介绍金正恩访华有关安排",
+          "metric": "1045.4万",
+          "tag": "",
+          "url": "https://www.kuaishou.com/short-video/3xh6zr7vzn7qyna"
+        }
+      ]
+    },
+    {
+      "platform": "腾讯新闻",
+      "key": "qqnews",
+      "status": "partial",
+      "snapshot_time": "2026-11-30 23:05 CST（whatshot.top 腾讯新闻实时热榜，L2 聚合，前 10 条）",
+      "source_url": "https://whatshot.top/news/qq-news?view=detail",
+      "items": [
+        {
+          "rank": 1,
+          "title": "习近平对法治宣传教育工作作出重要指示",
+          "metric": "99.4万",
+          "tag": "",
+          "url": "https://new.qq.com/rain/a/20261130A0DBFF00"
+        },
+        {
+          "rank": 2,
+          "title": "学习快评丨让世界文明百花园更加生机盎然",
+          "metric": "212.6万",
+          "tag": "",
+          "url": "https://new.qq.com/rain/a/20261130A0ER2B00"
+        },
+        {
+          "rank": 3,
+          "title": "视频丨金正恩在10月访问丹东后再次访华 外交部介绍有关安排",
+          "metric": "192.0万",
+          "tag": "",
+          "url": "https://new.qq.com/rain/a/20261130A0B9CI00"
+        },
+        {
+          "rank": 4,
+          "title": "中国“粮”方惠及世界",
+          "metric": "181.5万",
+          "tag": "",
+          "url": "https://new.qq.com/rain/a/20261130A04J2300"
+        },
+        {
+          "rank": 5,
+          "title": "国际乒联混团世界杯中国队迎来三连胜",
+          "metric": "175.6万",
+          "tag": "",
+          "url": "https://new.qq.com/rain/a/20261130A0E7GP00"
+        },
+        {
+          "rank": 6,
+          "title": "应急管理部：高度重视超强厄尔尼诺事件影响",
+          "metric": "172.7万",
+          "tag": "",
+          "url": "https://new.qq.com/rain/a/20261130A0FCIF00"
+        },
+        {
+          "rank": 7,
+          "title": "看饿了！没见过这么香的无人机表演",
+          "metric": "171.0万",
+          "tag": "",
+          "url": "https://new.qq.com/rain/a/20261130V0EQX200"
+        },
+        {
+          "rank": 8,
+          "title": "视频丨木薯糖水好吃但“有毒”？医生给出安全食用指南",
+          "metric": "169.5万",
+          "tag": "",
+          "url": "https://new.qq.com/rain/a/20261130A0FCZ700"
+        },
+        {
+          "rank": 9,
+          "title": "“医保定额报销”政策扩围：上海覆盖药品数量增至百种，江西更新超千个品规的医保支付标准",
+          "metric": "168.4万",
+          "tag": "",
+          "url": "https://new.qq.com/rain/a/20261130A0DBVV00"
+        },
+        {
+          "rank": 10,
+          "title": "中国汽车出口增五成，是日本车的近3倍，第一目的国换回来了",
+          "metric": "167.7万",
+          "tag": "",
+          "url": "https://new.qq.com/rain/a/20261130A0AG1Y00"
+        }
+      ]
+    },
+    {
       "platform": "X",
       "status": "partial",
       "snapshot_time": "2026-11-30 12时/13:17（JST）全球趋势历史页",
@@ -606,7 +836,8 @@
     "X 局限：X 无官方公开热榜，Twittrend 全球趋势按小时快照，人物词条（如 Sam Darnold）为时点数据，不代表 11 月整月累计；仅部分词条显示推文数，未显示者不写入。",
     "知乎局限：黄仁勋条目来自 2026-11-25 00:01 知乎官方热榜零点档追踪，按 4 条相关话题的榜位聚合，未做热度求和。",
     "排序说明：TOP10 按「跨平台覆盖数 + 月内可核验热度证据」人工排序，严禁把不同平台原始热度相加；各条目 raw_metrics 保留平台原始字段与统计周期。",
-    "缺失说明：未找到微博/抖音/知乎/B站/今日头条官方发布的 11 月整月「热点人物」总榜，因此本榜为公开可检索证据的汇总核验结果，不等同于任何平台官方月榜。"
+    "缺失说明：未找到微博/抖音/知乎/B站/今日头条官方发布的 11 月整月「热点人物」总榜，因此本榜为公开可检索证据的汇总核验结果，不等同于任何平台官方月榜。",
+    "快手与腾讯新闻自 2026-11-30 23:05 CST 纳入 9 平台检索范围，均为 L2 聚合实时快照，非官方月累计；月度人物证据仍逐条核验，不按热度相加。"
   ],
   "verification_summary": {
     "multi_source": 7,

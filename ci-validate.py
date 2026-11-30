@@ -41,7 +41,7 @@ def validate_html(h, d, require_intel):
     check(not p.err and not p.st, "HTML 标签闭合", "err=%s unclosed=%s" % (p.err[:3], p.st[:3]))
     check(h.lstrip().lower().startswith("<!doctype html>"), "HTML5 doctype")
     check(not re.search(r'<(?:script|link)[^>]+(?:src|href)\s*=\s*["\']https?://', h), "零外部依赖")
-    check(not any(p in h for p in ["__PAYLOAD__", "__DATE__", "__HISTORY__", "__MODE__", "__GEN__"]), "无未替换占位符")
+    check(not any(p in h for p in ["__PAYLOAD__", "__DATE__", "__HISTORY__", "__MODE__", "__GEN__", "__PLATFORM_COUNT__"]), "无未替换占位符")
     m = re.search(r'<script type="application/json" id="hbData">(.*?)</script>', h, re.S)
     check(bool(m), "内嵌 JSON 存在")
     if m:
@@ -51,12 +51,13 @@ def validate_html(h, d, require_intel):
         check(h.count("data-tab=") == 3, "三标签页")
         check(h.count("<th>") == 6, "六列表头")
         check("min-width:840px" not in h, "移动端无强制横向滚动")
-        for token in ["historySelect", "sortSelect", "watchInput", "toast", "renderHistory"]:
+        for token in ["historySelect", "sortSelect", "toast", "renderHistory", "resetBtn"]:
             check(token in h, "交互组件 " + token)
-        for token in ["function escapeHtml", "function safeUrl", "function markWatch",
-                      "searchClear", "resetBtn", "copyMdBtn", "@media print", "@supports"]:
+        for token in ["search\"", "watchInput", "matchWatch", "markWatch", "searchTimer", "数据口径与局限说明"]:
+            check(token not in h, "已移除 " + token)
+        for token in ["function escapeHtml", "function safeUrl", "copyMdBtn", "@media print", "@supports"]:
             check(token in h, "v2.2 加固 " + token)
-        check("new RegExp" not in h and "RegExp(" not in h, "关注词无正则拼接风险")
+        check("new RegExp" not in h and "RegExp(" not in h, "无正则拼接风险")
 
 def main():
     date, month = discover()
@@ -71,10 +72,11 @@ def main():
     check(list(d.keys())[:7] == ["meta","summary","cross_platform_highlights","daily_people_top10",
                                 "monthly_people_top10","platform_boards","methodology_notes"], "契约七段齐全")
     check(d["meta"]["target_date"] == date and d["meta"]["mode"] == "daily_events", "meta 日期/模式")
-    check(d["meta"].get("version") == "2.2" and d["meta"].get("pipeline_version") == "2.2"
-          and d["meta"].get("view_mode") == "unified_hotboard", "meta v2.2 契约统一")
+    check(d["meta"].get("version") == "2.3" and d["meta"].get("pipeline_version") == "2.3"
+          and d["meta"].get("view_mode") == "unified_hotboard", "meta v2.3 契约统一")
     check(len(d["summary"]["headline"]) <= 60, "headline≤60")
-    check(len(d["platform_boards"]) == 7, "7 平台")
+    check(len(d["platform_boards"]) == 9, "9 平台")
+    check({"快手", "腾讯新闻"}.issubset({b["platform"] for b in d["platform_boards"]}), "新增双平台在场")
     check(not any("合计" in mm["metric"] or "总计" in mm["metric"]
                   for x in d["cross_platform_highlights"] for mm in x["raw_metrics"]), "无跨平台热度相加")
     h = open(os.path.join(ROOT, "hotboard-%s.html" % date), encoding="utf-8").read()
