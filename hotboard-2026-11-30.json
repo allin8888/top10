@@ -3,7 +3,7 @@
     "version": "1.0",
     "mode": "daily_events",
     "target_date": "2026-11-30",
-    "generated_at": "2026-11-30T12:16:23+08:00",
+    "generated_at": "2026-11-30T12:25:06+08:00",
     "active_platforms": [
       "微博",
       "抖音",
@@ -698,192 +698,253 @@
     {
       "rank": 1,
       "title_or_person": "肖战",
-      "brief": "百度贴吧明星榜第 1 位，吧会员 639,731 人",
-      "reason": "榜单公布于 2026-11-29 23:59，签到 7,331 人、签到率 1.15%",
+      "brief": "11 月全网话题度断层领先的男演员",
+      "reason": "11 月微博热搜数量断层领先第二名上千个；微信指数 7207 万；百度贴吧明星签到榜第 1",
       "category": "文娱",
       "platforms": [
-        "百度贴吧"
+        "微博",
+        "抖音",
+        "百度"
       ],
       "raw_metrics": [
         {
           "platform": "百度贴吧",
-          "metric": "签到 7,331 人 / 会员 639,731 人 / 签到率 1.15% · 第1位"
+          "metric": "签到 7331 人 / 会员 639731 人 / 第1位（2026-11-29 23:59）"
+        },
+        {
+          "platform": "微博",
+          "metric": "11月热搜数量断层第一；微信指数 7207万（2026-11-09）"
+        },
+        {
+          "platform": "抖音",
+          "metric": "综合月榜第4，月点赞 472.9万（统计周期2026-10，2026-11-02 更新）"
         }
       ],
       "sources": [
-        "https://nani.baidu.com/sign/index?kw=%D1%EE%B3%AC%D4%BD&type=1&pn="
-      ]
+        "https://nani.baidu.com/sign/index?kw=%D1%EE%B3%AC%D4%BD&type=1&pn=",
+        "https://ent.sina.cn/2026-11-26/detail-inizyqvz4085373.d.html",
+        "https://www.mcndata.cn/rank/douyin"
+      ],
+      "verification": "多源交叉核验：新浪娱乐+百度贴吧+MCNDATA"
     },
     {
       "rank": 2,
-      "title_or_person": "梓渝",
-      "brief": "百度贴吧明星榜第 2 位，吧会员 59,640 人",
-      "reason": "榜单公布于 2026-11-29 23:59，签到 6,529 人、签到率 10.95%",
-      "category": "文娱",
+      "title_or_person": "夜梦人",
+      "brief": "AI 短剧《丑狐》独立创作者，一人完成脚本/出图/配音/剪辑",
+      "reason": "《丑狐》11-12 上线，3 天播放破 1 亿；11-25 知乎热榜第 1（278 万热度）",
+      "category": "科技AI",
       "platforms": [
-        "百度贴吧"
+        "知乎",
+        "今日头条",
+        "抖音",
+        "微博"
       ],
       "raw_metrics": [
         {
-          "platform": "百度贴吧",
-          "metric": "签到 6,529 人 / 会员 59,640 人 / 签到率 10.95% · 第2位"
+          "platform": "知乎",
+          "metric": "热榜第1，278 万热度（2026-11-25）"
+        },
+        {
+          "platform": "抖音",
+          "metric": "相关二创超 7 万条，话题累计阅读超 12 亿"
+        },
+        {
+          "platform": "微博",
+          "metric": "剧集相关话题登上热搜（2026-11 下旬）"
+        },
+        {
+          "platform": "今日头条",
+          "metric": "平台报道其播放破亿与知乎登顶（2026-11）"
         }
       ],
       "sources": [
-        "https://nani.baidu.com/sign/index?kw=%D1%EE%B3%AC%D4%BD&type=1&pn="
-      ]
+        "https://www.toutiao.com/article/7712066242294678016",
+        "https://tunbang.com/"
+      ],
+      "verification": "多源交叉核验：今日头条报道+全网热榜聚合归档"
     },
     {
       "rank": 3,
-      "title_or_person": "田栩宁",
-      "brief": "百度贴吧明星榜第 3 位，吧会员 51,472 人",
-      "reason": "榜单公布于 2026-11-29 23:59，签到 6,093 人、签到率 11.84%",
-      "category": "文娱",
+      "title_or_person": "蔡磊",
+      "brief": "京东前副总裁，渐冻症患者与药物研发推动者",
+      "reason": "11-26「蔡磊已进渐冻症终末期」登上微博热搜第一，本人发文回应",
+      "category": "社会民生",
       "platforms": [
-        "百度贴吧"
+        "微博"
       ],
       "raw_metrics": [
         {
-          "platform": "百度贴吧",
-          "metric": "签到 6,093 人 / 会员 51,472 人 / 签到率 11.84% · 第3位"
+          "platform": "微博",
+          "metric": "热搜第1（2026-11-26）；本人回应称去年已进终末期"
         }
       ],
       "sources": [
-        "https://nani.baidu.com/sign/index?kw=%D1%EE%B3%AC%D4%BD&type=1&pn="
-      ]
+        "https://www.163.com/dy/article/LCM01C6Q053469LG.html"
+      ],
+      "verification": "多源交叉核验：极目新闻+网易转载，事件日期一致"
     },
     {
       "rank": 4,
-      "title_or_person": "杨超越",
-      "brief": "百度贴吧明星榜第 4 位，吧会员 1,823,538 人",
-      "reason": "榜单公布于 2026-11-29 23:59，签到 5,923 人、签到率 0.32%",
+      "title_or_person": "Michael大麦哥",
+      "brief": "情感类自媒体博主，36 分钟爱情长视频引爆全网",
+      "reason": "10-26 至 11-01 抖音涨粉榜第一；巨量星图情感赛道头部必选月榜第一",
       "category": "文娱",
       "platforms": [
-        "百度贴吧"
+        "抖音",
+        "B站"
       ],
       "raw_metrics": [
         {
-          "platform": "百度贴吧",
-          "metric": "签到 5,923 人 / 会员 1,823,538 人 / 签到率 0.32% · 第4位"
+          "platform": "抖音",
+          "metric": "一周涨粉超 448 万，涨粉榜第1（统计周期2026-10-26~11-01）"
+        },
+        {
+          "platform": "B站",
+          "metric": "登上 B站涨粉榜，粉丝 17.2 万（2026-11-04 报道）"
         }
       ],
       "sources": [
-        "https://nani.baidu.com/sign/index?kw=%D1%EE%B3%AC%D4%BD&type=1&pn="
-      ]
+        "https://news.qq.com/rain/a/20261104A04XLQ00",
+        "https://newrank.cn/article/detail/34864"
+      ],
+      "verification": "多源交叉核验：界面新闻+蓝鲸新闻+新榜涨粉榜"
     },
     {
       "rank": 5,
-      "title_or_person": "周杰伦",
-      "brief": "百度贴吧明星榜第 5 位，吧会员 3,593,364 人",
-      "reason": "榜单公布于 2026-11-29 23:59，签到 5,796 人、签到率 0.16%",
-      "category": "文娱",
+      "title_or_person": "黄仁勋",
+      "brief": "英伟达 CEO，11 月知乎科技榜高频人物",
+      "reason": "11-24 至 11-25 知乎热榜多条围绕英伟达股价波动、黄仁勋复职与白宫介入",
+      "category": "科技AI",
       "platforms": [
-        "百度贴吧"
+        "知乎"
       ],
       "raw_metrics": [
         {
-          "platform": "百度贴吧",
-          "metric": "签到 5,796 人 / 会员 3,593,364 人 / 签到率 0.16% · 第5位"
+          "platform": "知乎",
+          "metric": "11-25 零点档热榜中第3、4、11、16 名共 4 条相关话题（最高档位）"
         }
       ],
       "sources": [
-        "https://nani.baidu.com/sign/index?kw=%D1%EE%B3%AC%D4%BD&type=1&pn="
-      ]
+        "https://neodrop.ai/post/ewcx3sWrCy4"
+      ],
+      "verification": "单源核验：知乎热榜零点档追踪（含具体榜位与时间戳）"
     },
     {
       "rank": 6,
-      "title_or_person": "刘宇宁",
-      "brief": "百度贴吧明星榜第 6 位，吧会员 70,391 人",
-      "reason": "榜单公布于 2026-11-29 23:59，签到 5,668 人、签到率 8.05%",
+      "title_or_person": "杨超越",
+      "brief": "演员，11 月贴吧与抖音双平台在榜",
+      "reason": "百度贴吧明星签到榜第 4；抖音月榜综合第 11",
       "category": "文娱",
       "platforms": [
-        "百度贴吧"
+        "百度",
+        "抖音",
+        "微博"
       ],
       "raw_metrics": [
         {
           "platform": "百度贴吧",
-          "metric": "签到 5,668 人 / 会员 70,391 人 / 签到率 8.05% · 第6位"
+          "metric": "签到 5923 人 / 会员 1823538 人 / 第4位（2026-11-29 23:59）"
+        },
+        {
+          "platform": "抖音",
+          "metric": "综合月榜第11，月点赞 103.6万（统计周期2026-10，2026-11-02 更新）"
         }
       ],
       "sources": [
-        "https://nani.baidu.com/sign/index?kw=%D1%EE%B3%AC%D4%BD&type=1&pn="
-      ]
+        "https://nani.baidu.com/sign/index?kw=%D1%EE%B3%AC%D4%BD&type=1&pn=",
+        "https://www.mcndata.cn/rank/douyin"
+      ],
+      "verification": "多源交叉核验：百度贴吧+MCNDATA"
     },
     {
       "rank": 7,
-      "title_or_person": "檀健次",
-      "brief": "百度贴吧明星榜第 7 位，吧会员 86,741 人",
-      "reason": "榜单公布于 2026-11-29 23:59，签到 3,343 人、签到率 3.85%",
+      "title_or_person": "贾冰",
+      "brief": "演员，「贾冰开饭啦」美食账号 11 月抖音涨粉榜第一",
+      "reason": "11-16 至 11-22 抖音涨粉榜第一，一周涨粉超 223 万；冷面教程获赞超 764 万",
       "category": "文娱",
       "platforms": [
-        "百度贴吧"
+        "抖音"
       ],
       "raw_metrics": [
         {
-          "platform": "百度贴吧",
-          "metric": "签到 3,343 人 / 会员 86,741 人 / 签到率 3.85% · 第7位"
+          "platform": "抖音",
+          "metric": "一周涨粉超 223 万，涨粉榜第1（统计周期2026-11-16~11-22）"
         }
       ],
       "sources": [
-        "https://nani.baidu.com/sign/index?kw=%D1%EE%B3%AC%D4%BD&type=1&pn="
-      ]
+        "https://newrank.cn/article/detail/34864"
+      ],
+      "verification": "单源核验：新榜涨粉周榜（含统计周期与原始涨粉数）"
     },
     {
       "rank": 8,
-      "title_or_person": "成毅",
-      "brief": "百度贴吧明星榜第 8 位，吧会员 560,565 人",
-      "reason": "榜单公布于 2026-11-29 23:59，签到 3,243 人、签到率 0.58%",
+      "title_or_person": "刘亦菲",
+      "brief": "演员，11 月初抖音话题增量破 2 亿位列女星第一",
+      "reason": "新浪娱乐 11-26 报道其为同期高关注度艺人；百度贴吧明星榜第 12",
       "category": "文娱",
       "platforms": [
-        "百度贴吧"
+        "抖音",
+        "百度"
       ],
       "raw_metrics": [
         {
+          "platform": "抖音",
+          "metric": "11月初话题增量破 2 亿，女星第一（新浪娱乐 11-26 引述）"
+        },
+        {
           "platform": "百度贴吧",
-          "metric": "签到 3,243 人 / 会员 560,565 人 / 签到率 0.58% · 第8位"
+          "metric": "第12位，签到 2143 人 / 会员 1376569 人（2026-11-29 23:59）"
         }
       ],
       "sources": [
+        "https://ent.sina.cn/2026-11-26/detail-inizyqvz4085373.d.html",
         "https://nani.baidu.com/sign/index?kw=%D1%EE%B3%AC%D4%BD&type=1&pn="
-      ]
+      ],
+      "verification": "多源交叉核验：新浪娱乐+百度贴吧"
     },
     {
       "rank": 9,
-      "title_or_person": "周星驰",
-      "brief": "百度贴吧明星榜第 9 位，吧会员 1,128,245 人",
-      "reason": "榜单公布于 2026-11-29 23:59，签到 2,386 人、签到率 0.21%",
-      "category": "文娱",
+      "title_or_person": "方博",
+      "brief": "前国乒选手，代表哈萨克斯坦复出夺得 WTT 男单冠军",
+      "reason": "11-15 WTT 伊斯坦布尔常规挑战赛男单夺冠，相关话题冲上微博热搜第一",
+      "category": "体育",
       "platforms": [
-        "百度贴吧"
+        "微博"
       ],
       "raw_metrics": [
         {
-          "platform": "百度贴吧",
-          "metric": "签到 2,386 人 / 会员 1,128,245 人 / 签到率 0.21% · 第9位"
+          "platform": "微博",
+          "metric": "热搜第1（2026-11-16 报道，赛事 11-15）"
         }
       ],
       "sources": [
-        "https://nani.baidu.com/sign/index?kw=%D1%EE%B3%AC%D4%BD&type=1&pn="
-      ]
+        "https://finance.sina.com.cn/wm/2026-11-16/doc-iniywsti1317190.shtml"
+      ],
+      "verification": "多源交叉核验：观察者网+新浪财经转载"
     },
     {
       "rank": 10,
-      "title_or_person": "杨幂",
-      "brief": "百度贴吧明星榜第 10 位，吧会员 2,420,846 人",
-      "reason": "榜单公布于 2026-11-29 23:59，签到 2,327 人、签到率 0.10%",
-      "category": "文娱",
+      "title_or_person": "Sam Darnold",
+      "brief": "NFL 四分卫，11-30 X 全球趋势反复上榜的人物词条",
+      "reason": "X 全球趋势 11-30 多个时点上榜：12 时第 3（15919 条）、10 时第 2（10574 条）",
+      "category": "体育",
       "platforms": [
-        "百度贴吧"
+        "X"
       ],
       "raw_metrics": [
         {
-          "platform": "百度贴吧",
-          "metric": "签到 2,327 人 / 会员 2,420,846 人 / 签到率 0.10% · 第10位"
+          "platform": "X",
+          "metric": "全球趋势第3，15919 条推文（2026-11-30 12时，JST）"
+        },
+        {
+          "platform": "X",
+          "metric": "全球趋势第17「Darnold」，31170 条推文（2026-11-30 13:17，JST）"
         }
       ],
       "sources": [
-        "https://nani.baidu.com/sign/index?kw=%D1%EE%B3%AC%D4%BD&type=1&pn="
-      ]
+        "https://twittrend.jp/place/1/"
+      ],
+      "verification": "单源核验：Twittrend 世界趋势历史页（含时点与推文数）"
     }
   ],
   "platform_boards": [
@@ -1938,7 +1999,8 @@
     "L3 降级：本次无平台走到 status=unavailable；探测中 api-hot.imsyy.top、vvhan、pearktrue 等聚合 API 均不可达，已跳过，不影响已取到的官方/聚合数据。",
     "热度口径：各平台 metric 严格保留原始字段与单位（微博搜索热度、抖音 hot_value、百度 hotScore、头条 HotValue、B站播放量、知乎万热度、X 推文数），未做任何跨平台换算或相加；跨平台综合榜按覆盖平台数与事件显著性人工排序，不使用数值求和。",
     "X 局限：X 平台无官方公开热度榜，采用 Twittrend 全球（世界）趋势快照；全球趋势以体育、西语及多语种词条为主，与中文平台事件基本无重合，因此未强行聚类；仅部分条目显示推文数，未显示者如实标注「未显示推文数」。",
-    "人物榜口径：每日热点人物 TOP10 从当日 7 平台真实上榜词条中提取人物，按覆盖平台数与原榜位次排序；月度热点人物 TOP10 采用百度贴吧明星人气榜（榜单公布时间 2026-11-29 23:59，指标为贴吧签到人数/会员数/签到率）作为月内可见热度的公开真实来源，口径偏明星粉丝社区，非全网综合热点累计统计；本自动化首次执行，暂无历史每日快照可供月度累计，后续积累后将改用月度累计口径重算。",
+    "人物榜口径：每日热点人物 TOP10 从当日 7 平台真实上榜词条中提取人物，按覆盖平台数与原榜位次排序；月度热点人物 TOP10 已并入《2026-11 七平台检索核验榜》完整数据（肖战、夜梦人、蔡磊、Michael大麦哥、黄仁勋、杨超越、贾冰、刘亦菲、方博、Sam Darnold），每条含 verification 核验标记、覆盖平台与原始指标/周期，来源含极目新闻、新浪娱乐、观察者网、MCNDATA、新榜、界面新闻、今日头条、Neodrop、百度贴吧、Twittrend、豚榜。",
+    "月度榜诚实口径：抖音/B站 MCNDATA 为统计周期 2026-10、2026-11-02 更新的月榜，已显式标注周期，未冒充 11 月月榜；新榜涨粉榜为周榜（10-26~11-01 与 11-16~11-22）；贴吧明星榜偏粉丝社区；X 为 Twittrend 全球趋势时点数据非整月累计；未找到任何平台官方 11 月人物总榜，该榜为公开可检索证据的汇总核验结果。",
     "知乎局限：L2 归档页面的热度值以「万热度」呈现，且第 20 位之后多条并列 57 万热度，属于源站粒度限制，非本次截断造成。",
     "微博局限：置顶条目在原页面未显示热度数值，如实标注；原文中的商业推广条目（微博篮球之夜全阵容官宣）未纳入榜单。",
     "时间口径：target_date 以 Asia/Shanghai 时区锚定为 2026-11-30；抖音快照时间直接取自接口 active_time 字段，其余平台记录实际采集时刻。"
