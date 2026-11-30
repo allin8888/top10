@@ -1,0 +1,97 @@
+# -*- coding: utf-8 -*-
+"""GitHub Actions 自包含校验门禁：不依赖工作区 config.py，从仓库根目录校验产物。
+
+由 .github/workflows/validate.yml 在 push/PR 时调用。
+用法：python ci-validate.py   （cwd = 仓库根目录）
+"""
+import os, sys, re, json, glob
+from html.parser import HTMLParser
+
+ROOT = os.getcwd()
+PASS, FAIL = [], []
+def check(cond, label, detail=""):
+    (PASS if cond else FAIL).append(label + (" | " + detail if detail else ""))
+
+class TagBalance(HTMLParser):
+    VOID = {"meta", "link", "br", "hr", "input", "img", "source", "area", "base", "col", "embed", "param", "track", "wbr"}
+    def __init__(self):
+        super().__init__(convert_charrefs=True); self.st=[]; self.err=[]
+    def handle_starttag(self, t, a):
+        if t not in self.VOID: self.st.append(t)
+    def handle_endtag(self, t):
+        if t in self.VOID: return
+        if self.st and self.st[-1] == t: self.st.pop()
+        else: self.err.append(t)
+
+def discover():
+    """从 hotboard-YYYY-MM-DD.json 发现 target_date 与月度。"""
+    pat = re.compile(r"^hotboard-(\d{4}-\d{2}-\d{2})\.json$")
+    dates = []
+    for f in os.listdir(ROOT):
+        m = pat.match(f)
+        if m: dates.append(m.group(1))
+    if not dates:
+        return None, None
+    date = sorted(dates)[-1]
+    month = date[:7]
+    return date, month
+
+def validate_html(h, d, require_intel):
+    p = TagBalance(); p.feed(h)
+    check(not p.err and not p.st, "HTML 标签闭合", "err=%s unclosed=%s" % (p.err[:3], p.st[:3]))
+    check(h.lstrip().lower().startswith("<!doctype html>"), "HTML5 doctype")
+    check(not re.search(r'<(?:script|link)[^>]+(?:src|href)\s*=\s*["\']https?://', h), "零外部依赖")
+    check(not any(p in h for p in ["__PAYLOAD__", "__DATE__", "__HISTORY__", "__MODE__", "__GEN__"]), "无未替换占位符")
+    m = re.search(r'<script type="application/json" id="hbData">(.*?)</script>', h, re.S)
+    check(bool(m), "内嵌 JSON 存在")
+    if m:
+        try: check(json.loads(m.group(1)) == d, "内嵌 JSON 与交付一致")
+        except Exception as e: check(False, "内嵌 JSON 可解析", str(e))
+    if require_intel:
+        check(h.count("data-tab=") == 3, "三标签页")
+        check(h.count("<th>") == 6, "六列表头")
+        check("min-width:840px" not in h, "移动端无强制横向滚动")
+        for token in ["historySelect", "sortSelect", "watchInput", "toast", "renderHistory"]:
+            check(token in h, "交互组件 " + token)
+
+def main():
+    date, month = discover()
+    check(bool(date), "发现日榜产物", str(date))
+    if not date:
+        report(); return
+    files = ["index.html", "hotboard-%s.html" % date, "hotboard-%s.json" % date,
+             "hotboard-%s-monthly_people_top10.html" % month, "hotboard-%s-monthly_people_top10.json" % month]
+    for f in files:
+        check(os.path.exists(os.path.join(ROOT, f)), "文件存在 " + f)
+    d = json.load(open(os.path.join(ROOT, "hotboard-%s.json" % date), encoding="utf-8"))
+    check(list(d.keys())[:7] == ["meta","summary","cross_platform_highlights","daily_people_top10",
+                                "monthly_people_top10","platform_boards","methodology_notes"], "契约七段齐全")
+    check(d["meta"]["target_date"] == date and d["meta"]["mode"] == "daily_events", "meta 日期/模式")
+    check(len(d["summary"]["headline"]) <= 60, "headline≤60")
+    check(len(d["platform_boards"]) == 7, "7 平台")
+    check(not any("合计" in mm["metric"] or "总计" in mm["metric"]
+                  for x in d["cross_platform_highlights"] for mm in x["raw_metrics"]), "无跨平台热度相加")
+    h = open(os.path.join(ROOT, "hotboard-%s.html" % date), encoding="utf-8").read()
+    validate_html(h, d, require_intel=True)
+    idx = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
+    check(idx == h, "index.html 与日榜逐字节一致")
+    mj = os.path.join(ROOT, "hotboard-%s-monthly_people_top10.json" % month)
+    if os.path.exists(mj):
+        md = json.load(open(mj, encoding="utf-8"))
+        check(md["meta"]["mode"] == "monthly_people_top10", "月度 mode")
+        check(len(md["monthly_people_top10"]) == 10, "月度 10 人")
+        check(all(x.get("verification") for x in md["monthly_people_top10"]), "月度 verification 齐全")
+        mh = open(os.path.join(ROOT, "hotboard-%s-monthly_people_top10.html" % month), encoding="utf-8").read()
+        validate_html(mh, md, require_intel=False)
+    report()
+
+def report():
+    print("\n".join("  PASS " + x for x in PASS))
+    if FAIL:
+        print("\n".join("  FAIL " + x for x in FAIL))
+        print("CI RESULT: FAIL %d / PASS %d" % (len(FAIL), len(PASS)))
+        sys.exit(1)
+    print("CI RESULT: ALL PASS (%d checks)" % len(PASS))
+
+if __name__ == "__main__":
+    main()
