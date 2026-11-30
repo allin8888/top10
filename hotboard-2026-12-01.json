@@ -3,7 +3,7 @@
     "version": "2.4",
     "mode": "daily_events",
     "target_date": "2026-12-01",
-    "generated_at": "2026-12-01T01:15:23+08:00",
+    "generated_at": "2026-12-01T01:16:28+08:00",
     "active_platforms": [
       "微博",
       "抖音",
@@ -20,7 +20,7 @@
     "monthly_target": "2026-12",
     "view_mode": "unified_hotboard",
     "history_window_days": 30,
-    "monthly_recheck": false,
+    "monthly_recheck": true,
     "monthly_cache_target": "2026-12",
     "schedule_times": [
       "08:30",
