@@ -21,7 +21,7 @@ def main():
         from playwright.sync_api import sync_playwright
     except Exception as e:
         print("E2E STATUS: SKIPPED | reason=playwright not installed (%s)" % type(e).__name__)
-        print("说明：本机未安装 Playwright，未做浏览器交互实测；静态契约门禁见 validate.py（400+ 项）。")
+        print("说明：本机未安装 Playwright，未做浏览器交互实测；静态契约门禁见 validate.py（494 项）。")
         return 0
 
     try:
@@ -78,6 +78,34 @@ def main():
                 p.locator(".watch-chip b").first.click()
                 p.wait_for_timeout(100)
                 rec("关注词移除成功", p.locator(".watch-chip").count() == chips - 1, "")
+
+            # v2.2 安全加固：正则元字符关注词不得抛错
+            p.fill("#watchInput", "[(*\\")
+            p.click("#watchAdd")
+            p.wait_for_timeout(100)
+            rec("正则元字符关注词无 JS 错误", not errors, ";".join(errors)[:160])
+            p.locator(".watch-chip b").last.click()
+            p.wait_for_timeout(50)
+
+            # 搜索清空 / 重置筛选
+            p.fill("#search", "神舟")
+            p.wait_for_timeout(250)
+            p.click("#searchClear")
+            p.wait_for_timeout(100)
+            rec("搜索一键清空", p.input_value("#search") == "", p.input_value("#search"))
+            if p.locator(".fbtn").count() > 1:
+                p.locator(".fbtn").nth(1).click()
+            p.select_option("#sortSelect", "platforms")
+            p.click("#resetBtn")
+            p.wait_for_timeout(100)
+            rec("重置筛选恢复默认", p.input_value("#search") == "" and p.input_value("#sortSelect") == "default",
+                "search=%s sort=%s" % (p.input_value("#search"), p.input_value("#sortSelect")))
+
+            # Markdown 简报复制（环境不支持剪贴板时仅验证不抛错）
+            p.click("#copyMdBtn")
+            p.wait_for_timeout(150)
+            rec("Markdown 复制按钮反馈", "复制" in p.locator("#toast").inner_text() and not errors,
+                p.locator("#toast").inner_text()[:60])
 
             # 历史回看
             sel = p.locator("#historySelect")

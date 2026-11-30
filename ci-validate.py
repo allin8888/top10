@@ -53,6 +53,10 @@ def validate_html(h, d, require_intel):
         check("min-width:840px" not in h, "移动端无强制横向滚动")
         for token in ["historySelect", "sortSelect", "watchInput", "toast", "renderHistory"]:
             check(token in h, "交互组件 " + token)
+        for token in ["function escapeHtml", "function safeUrl", "function markWatch",
+                      "searchClear", "resetBtn", "copyMdBtn", "@media print", "@supports"]:
+            check(token in h, "v2.2 加固 " + token)
+        check("new RegExp" not in h and "RegExp(" not in h, "关注词无正则拼接风险")
 
 def main():
     date, month = discover()
@@ -67,6 +71,8 @@ def main():
     check(list(d.keys())[:7] == ["meta","summary","cross_platform_highlights","daily_people_top10",
                                 "monthly_people_top10","platform_boards","methodology_notes"], "契约七段齐全")
     check(d["meta"]["target_date"] == date and d["meta"]["mode"] == "daily_events", "meta 日期/模式")
+    check(d["meta"].get("version") == "2.2" and d["meta"].get("pipeline_version") == "2.2"
+          and d["meta"].get("view_mode") == "unified_hotboard", "meta v2.2 契约统一")
     check(len(d["summary"]["headline"]) <= 60, "headline≤60")
     check(len(d["platform_boards"]) == 7, "7 平台")
     check(not any("合计" in mm["metric"] or "总计" in mm["metric"]
