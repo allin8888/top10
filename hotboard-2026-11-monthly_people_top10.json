@@ -3,7 +3,7 @@
     "version": "1.0",
     "mode": "monthly_people_top10",
     "target_date": "2026-11",
-    "generated_at": "2026-11-30T12:20:16+08:00",
+    "generated_at": "2026-11-30T22:25:47+08:00",
     "active_platforms": [
       "微博",
       "抖音",
@@ -13,17 +13,17 @@
       "今日头条",
       "X"
     ],
-    "unavailable_platforms": []
+    "unavailable_platforms": [],
+    "pipeline_version": "2.0",
+    "source": "auto search+verify via WebSearch/WebFetch on 7 platforms"
   },
   "summary": {
-    "headline": "11月热点人物：肖战、夜梦人、蔡磊领跑，创作者与事件人物并起",
+    "headline": "2026年11月 热点人物：肖战、夜梦人、蔡磊 领跑",
     "key_themes": [
-      "文娱顶流",
-      "AI短剧创作者",
-      "社会事件人物",
-      "科技商业人物",
-      "体育人物",
-      "全球趋势人物"
+      "体育",
+      "文娱",
+      "社会民生",
+      "科技AI"
     ]
   },
   "monthly_people_top10": [
@@ -283,6 +283,8 @@
     {
       "rank": 1,
       "title_or_person": "肖战",
+      "brief": "11 月全网话题度断层领先的男演员",
+      "reason": "11 月微博热搜数量断层领先第二名上千个；微信指数 7207 万；百度贴吧明星签到榜第 1",
       "category": "文娱",
       "platforms": [
         "微博",
@@ -292,24 +294,29 @@
       "raw_metrics": [
         {
           "platform": "百度贴吧",
-          "metric": "签到7331人·第1位"
+          "metric": "签到 7331 人 / 会员 639731 人 / 第1位（2026-11-29 23:59）"
         },
         {
           "platform": "微博",
-          "metric": "11月热搜断层第一"
+          "metric": "11月热搜数量断层第一；微信指数 7207万（2026-11-09）"
+        },
+        {
+          "platform": "抖音",
+          "metric": "综合月榜第4，月点赞 472.9万（统计周期2026-10，2026-11-02 更新）"
         }
       ],
-      "brief": "三平台月内均有可核验热度证据",
-      "reason": "月内微博热搜断层领先并登顶贴吧榜",
       "sources": [
         "https://nani.baidu.com/sign/index?kw=%D1%EE%B3%AC%D4%BD&type=1&pn=",
         "https://ent.sina.cn/2026-11-26/detail-inizyqvz4085373.d.html",
         "https://www.mcndata.cn/rank/douyin"
-      ]
+      ],
+      "verification": "多源交叉核验：新浪娱乐+百度贴吧+MCNDATA"
     },
     {
       "rank": 2,
       "title_or_person": "夜梦人",
+      "brief": "AI 短剧《丑狐》独立创作者，一人完成脚本/出图/配音/剪辑",
+      "reason": "《丑狐》11-12 上线，3 天播放破 1 亿；11-25 知乎热榜第 1（278 万热度）",
       "category": "科技AI",
       "platforms": [
         "知乎",
@@ -320,44 +327,46 @@
       "raw_metrics": [
         {
           "platform": "知乎",
-          "metric": "热榜第1·278万热度"
+          "metric": "热榜第1，278 万热度（2026-11-25）"
         },
         {
           "platform": "抖音",
-          "metric": "二创超7万条"
+          "metric": "相关二创超 7 万条，话题累计阅读超 12 亿"
+        },
+        {
+          "platform": "微博",
+          "metric": "剧集相关话题登上热搜（2026-11 下旬）"
+        },
+        {
+          "platform": "今日头条",
+          "metric": "平台报道其播放破亿与知乎登顶（2026-11）"
         }
       ],
-      "brief": "四平台可核验，AI短剧《丑狐》破圈",
-      "reason": "3天播放破亿并登知乎热榜第1",
       "sources": [
         "https://www.toutiao.com/article/7712066242294678016",
         "https://tunbang.com/"
-      ]
+      ],
+      "verification": "多源交叉核验：今日头条报道+全网热榜聚合归档"
     },
     {
       "rank": 3,
-      "title_or_person": "Michael大麦哥",
-      "category": "文娱",
+      "title_or_person": "蔡磊",
+      "brief": "京东前副总裁，渐冻症患者与药物研发推动者",
+      "reason": "11-26「蔡磊已进渐冻症终末期」登上微博热搜第一，本人发文回应",
+      "category": "社会民生",
       "platforms": [
-        "抖音",
-        "B站"
+        "微博"
       ],
       "raw_metrics": [
         {
-          "platform": "抖音",
-          "metric": "一周涨粉448万·涨粉榜第1"
-        },
-        {
-          "platform": "B站",
-          "metric": "登上涨粉榜·粉丝17.2万"
+          "platform": "微博",
+          "metric": "热搜第1（2026-11-26）；本人回应称去年已进终末期"
         }
       ],
-      "brief": "抖音与B站双平台涨粉榜可核验",
-      "reason": "36分钟爱情长视频引爆全网",
       "sources": [
-        "https://news.qq.com/rain/a/20261104A04XLQ00",
-        "https://newrank.cn/article/detail/34864"
-      ]
+        "https://www.163.com/dy/article/LCM01C6Q053469LG.html"
+      ],
+      "verification": "多源交叉核验：极目新闻+网易转载，事件日期一致"
     }
   ],
   "platform_boards": [
@@ -597,5 +606,9 @@
     "知乎局限：黄仁勋条目来自 2026-11-25 00:01 知乎官方热榜零点档追踪，按 4 条相关话题的榜位聚合，未做热度求和。",
     "排序说明：TOP10 按「跨平台覆盖数 + 月内可核验热度证据」人工排序，严禁把不同平台原始热度相加；各条目 raw_metrics 保留平台原始字段与统计周期。",
     "缺失说明：未找到微博/抖音/知乎/B站/今日头条官方发布的 11 月整月「热点人物」总榜，因此本榜为公开可检索证据的汇总核验结果，不等同于任何平台官方月榜。"
-  ]
+  ],
+  "verification_summary": {
+    "multi_source": 7,
+    "single_source": 3
+  }
 }

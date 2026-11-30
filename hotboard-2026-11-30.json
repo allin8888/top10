@@ -3,7 +3,7 @@
     "version": "1.0",
     "mode": "daily_events",
     "target_date": "2026-11-30",
-    "generated_at": "2026-11-30T12:31:06+08:00",
+    "generated_at": "2026-11-30T22:25:45+08:00",
     "active_platforms": [
       "微博",
       "抖音",
@@ -13,7 +13,9 @@
       "今日头条",
       "X"
     ],
-    "unavailable_platforms": []
+    "unavailable_platforms": [],
+    "pipeline_version": "2.0",
+    "monthly_target": "2026-11"
   },
   "summary": {
     "headline": "神舟二十三号返回、金正恩将访华、男篮致歉领跑全网热议",
@@ -2003,6 +2005,245 @@
     "月度榜诚实口径：MCNDATA 月榜需标注其统计周期（可能为上一个月）不得冒充目标月月榜；新榜涨粉榜为周榜需标注周期；贴吧明星榜偏粉丝社区；X 为 Twittrend 全球趋势时点数据非整月累计；若无平台官方人物总榜，须说明本榜为公开可检索证据的汇总核验结果。",
     "知乎局限：L2 归档页面的热度值以「万热度」呈现，且第 20 位之后多条并列 57 万热度，属于源站粒度限制，非本次截断造成。",
     "微博局限：置顶条目在原页面未显示热度数值，如实标注；原文中的商业推广条目（微博篮球之夜全阵容官宣）未纳入榜单。",
-    "时间口径：target_date 以 Asia/Shanghai 时区锚定为 2026-11-30；抖音快照时间直接取自接口 active_time 字段，其余平台记录实际采集时刻。"
-  ]
+    "时间口径：target_date 以 Asia/Shanghai 时区锚定为 2026-11-30；抖音快照时间直接取自接口 active_time 字段，其余平台记录实际采集时刻。",
+    "管道化说明（方案 B）：构建层从 data/raw/2026-11-30/ 标准输入组装，脚本不含任何词条字面量；异动雷达/平台 SLA/月度累计由历史快照计算。"
+  ],
+  "intelligence": {
+    "delta": {
+      "comparison_date": "2026-11-29",
+      "available": false,
+      "new_events": [],
+      "gone_events": [],
+      "rank_moves": [],
+      "platform_new_entries": {},
+      "summary": "无昨日快照可供对比（首次执行或昨日采集失败）"
+    },
+    "sla": {
+      "window_start": "2026-11-01",
+      "window_end": "2026-11-30",
+      "platforms": [
+        {
+          "platform": "微博",
+          "days_observed": 1,
+          "counts": {
+            "ok": 1,
+            "partial": 0,
+            "unavailable": 0
+          },
+          "availability_rate": 1.0,
+          "tier": "L1"
+        },
+        {
+          "platform": "抖音",
+          "days_observed": 1,
+          "counts": {
+            "ok": 1,
+            "partial": 0,
+            "unavailable": 0
+          },
+          "availability_rate": 1.0,
+          "tier": "L1"
+        },
+        {
+          "platform": "知乎",
+          "days_observed": 1,
+          "counts": {
+            "ok": 0,
+            "partial": 1,
+            "unavailable": 0
+          },
+          "availability_rate": 0.0,
+          "tier": "L2"
+        },
+        {
+          "platform": "B站",
+          "days_observed": 1,
+          "counts": {
+            "ok": 1,
+            "partial": 0,
+            "unavailable": 0
+          },
+          "availability_rate": 1.0,
+          "tier": "L1"
+        },
+        {
+          "platform": "百度",
+          "days_observed": 1,
+          "counts": {
+            "ok": 1,
+            "partial": 0,
+            "unavailable": 0
+          },
+          "availability_rate": 1.0,
+          "tier": "L1"
+        },
+        {
+          "platform": "今日头条",
+          "days_observed": 1,
+          "counts": {
+            "ok": 1,
+            "partial": 0,
+            "unavailable": 0
+          },
+          "availability_rate": 1.0,
+          "tier": "L1"
+        },
+        {
+          "platform": "X",
+          "days_observed": 1,
+          "counts": {
+            "ok": 0,
+            "partial": 1,
+            "unavailable": 0
+          },
+          "availability_rate": 0.0,
+          "tier": "L2"
+        }
+      ]
+    },
+    "monthly_cumulative": {
+      "month": "2026-11",
+      "snapshot_days": 1,
+      "method": "按当月每日快照中 daily_people_top10 的真实在榜天数统计（天数降序、最佳位次升序）",
+      "items": [
+        {
+          "rank": 1,
+          "name": "金正恩",
+          "days_on_board": 1,
+          "best_rank": 1,
+          "platforms": [
+            "今日头条",
+            "微博",
+            "抖音",
+            "百度"
+          ],
+          "dates": [
+            "2026-11-30"
+          ]
+        },
+        {
+          "rank": 2,
+          "name": "张志远、黎家盈、阿里",
+          "days_on_board": 1,
+          "best_rank": 2,
+          "platforms": [
+            "今日头条",
+            "微博",
+            "抖音",
+            "百度",
+            "知乎"
+          ],
+          "dates": [
+            "2026-11-30"
+          ]
+        },
+        {
+          "rank": 3,
+          "name": "巴基斯坦航天员",
+          "days_on_board": 1,
+          "best_rank": 3,
+          "platforms": [
+            "今日头条",
+            "微博",
+            "抖音"
+          ],
+          "dates": [
+            "2026-11-30"
+          ]
+        },
+        {
+          "rank": 4,
+          "name": "李弘权、周琦",
+          "days_on_board": 1,
+          "best_rank": 4,
+          "platforms": [
+            "今日头条",
+            "微博",
+            "抖音",
+            "知乎"
+          ],
+          "dates": [
+            "2026-11-30"
+          ]
+        },
+        {
+          "rank": 5,
+          "name": "习近平",
+          "days_on_board": 1,
+          "best_rank": 5,
+          "platforms": [
+            "微博",
+            "百度"
+          ],
+          "dates": [
+            "2026-11-30"
+          ]
+        },
+        {
+          "rank": 6,
+          "name": "向鹏、黄友政",
+          "days_on_board": 1,
+          "best_rank": 6,
+          "platforms": [
+            "微博",
+            "抖音"
+          ],
+          "dates": [
+            "2026-11-30"
+          ]
+        },
+        {
+          "rank": 7,
+          "name": "霍启山、娜然",
+          "days_on_board": 1,
+          "best_rank": 7,
+          "platforms": [
+            "微博",
+            "知乎"
+          ],
+          "dates": [
+            "2026-11-30"
+          ]
+        },
+        {
+          "rank": 8,
+          "name": "董明珠",
+          "days_on_board": 1,
+          "best_rank": 8,
+          "platforms": [
+            "今日头条"
+          ],
+          "dates": [
+            "2026-11-30"
+          ]
+        },
+        {
+          "rank": 9,
+          "name": "张朝阳",
+          "days_on_board": 1,
+          "best_rank": 9,
+          "platforms": [
+            "知乎"
+          ],
+          "dates": [
+            "2026-11-30"
+          ]
+        },
+        {
+          "rank": 10,
+          "name": "朱亚文",
+          "days_on_board": 1,
+          "best_rank": 10,
+          "platforms": [
+            "微博",
+            "百度",
+            "知乎"
+          ],
+          "dates": [
+            "2026-11-30"
+          ]
+        }
+      ]
+    }
+  }
 }
