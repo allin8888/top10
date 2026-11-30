@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HotBoard · 2026年11月热点人物 TOP10</title>
+<style>
+:root[data-theme="dark"]{--bg:#0b0e14;--bg2:#111620;--card:#151b26;--card2:#1b2230;--text:#e8edf5;--muted:#9aa7bc;--border:#283244;--accent:#6ea8ff;--accent2:#a78bfa;--ok:#3fb950;--partial:#d29922;--shadow:0 8px 28px rgba(0,0,0,.35);--chip:#1e2735}
+:root[data-theme="light"]{--bg:#f5f7fb;--bg2:#fff;--card:#fff;--card2:#f1f4f9;--text:#1a2233;--muted:#5c6a80;--border:#dfe5ee;--accent:#2563eb;--accent2:#7c3aed;--ok:#1a7f37;--partial:#b7791f;--shadow:0 8px 24px rgba(20,30,50,.08);--chip:#eef2f8}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.6;transition:background .25s,color .25s}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1280px;margin:0 auto;padding:0 20px}
+.topbar{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
+.topbar-in{display:flex;flex-wrap:wrap;align-items:center;gap:14px;padding:14px 0}
+.logo{font-size:20px;font-weight:800;letter-spacing:-.4px}.logo span{color:var(--accent)}
+.badge{font-size:12px;padding:3px 10px;border-radius:999px;background:var(--chip);border:1px solid var(--border);color:var(--muted)}
+.spacer{flex:1}.meta-txt{font-size:12px;color:var(--muted)}
+.theme-btn{cursor:pointer;border:1px solid var(--border);background:var(--card2);color:var(--text);border-radius:10px;padding:7px 13px;font-size:13px}
+.theme-btn:hover{border-color:var(--accent)}
+.hero{padding:34px 0 18px}.hero-kicker{font-size:12px;color:var(--accent);font-weight:700;letter-spacing:1.6px;margin-bottom:10px}
+.hero h1{font-size:clamp(22px,3.4vw,36px);line-height:1.35;margin:0 0 16px;max-width:900px}
+.themes{display:flex;flex-wrap:wrap;gap:8px}.chip{font-size:12px;padding:5px 11px;border-radius:999px;background:var(--chip);border:1px solid var(--border);color:var(--muted)}
+section{margin-bottom:34px}.sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:14px;flex-wrap:wrap}
+.sec-head h2{font-size:19px;margin:0}.sec-head .note{font-size:12px;color:var(--muted)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.fbtn{cursor:pointer;font-size:13px;padding:6px 13px;border-radius:9px;border:1px solid var(--border);background:var(--card);color:var(--muted)}
+.fbtn.on{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}
+.search{width:100%;max-width:400px;padding:9px 13px;border-radius:9px;border:1px solid var(--border);background:var(--card);color:var(--text);font-size:13px;outline:none}
+.search:focus{border-color:var(--accent)}
+.table-wrap{overflow-x:auto;border:1px solid var(--border);border-radius:14px;background:var(--card);box-shadow:var(--shadow)}
+table{width:100%;border-collapse:collapse;min-width:940px;font-size:13px}
+th{text-align:left;padding:11px 14px;font-size:11.5px;color:var(--muted);background:var(--card2);border-bottom:1px solid var(--border);white-space:nowrap}
+td{padding:12px 14px;border-bottom:1px solid var(--border);vertical-align:top}
+tr:last-child td{border-bottom:none}tbody tr:hover td{background:var(--card2)}
+th:nth-child(1),td:nth-child(1){width:46px;text-align:center}th:nth-child(2),td:nth-child(2){width:26%}
+th:nth-child(3),td:nth-child(3){width:26%}th:nth-child(4),td:nth-child(4){width:96px}
+th:nth-child(5),td:nth-child(5){width:14%}th:nth-child(6),td:nth-child(6){width:26%}
+.rank{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:8px;background:var(--accent);color:#fff;font-weight:800;font-size:13px}
+.cell-main{font-weight:700}.cell-brief{display:block;color:var(--muted);font-size:11.5px;margin-top:4px}
+.cell-reason{color:var(--muted);font-size:12px}.verify{display:inline-block;font-size:10px;padding:2px 7px;border-radius:6px;margin-top:6px;background:var(--chip);color:var(--accent2)}
+.src-row{margin-top:5px;font-size:10px}
+.cat{font-size:11px;padding:3px 8px;border-radius:6px;border:1px solid var(--border)}
+.plat{display:inline-block;font-size:11px;padding:2px 7px;border-radius:6px;background:var(--chip);color:var(--accent);margin:0 3px 3px 0}
+.metric{font-size:11px;color:var(--muted);margin-bottom:4px}.metric b{color:var(--text)}
+.pf-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:16px}
+.pf-card{background:var(--card);border:1px solid var(--border);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
+.pf-head{padding:14px 16px;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:var(--card2)}
+.pf-name{font-size:16px;font-weight:800}.status{font-size:11px;font-weight:700;padding:3px 9px;border-radius:999px}
+.status.ok{background:rgba(63,185,80,.15);color:var(--ok);border:1px solid rgba(63,185,80,.35)}
+.status.partial{background:rgba(210,153,34,.15);color:var(--partial);border:1px solid rgba(210,153,34,.35)}
+.pf-snap{font-size:11px;color:var(--muted);margin-left:auto}
+.items{list-style:none;margin:0;padding:6px 0;max-height:420px;overflow:auto}
+.items li{display:flex;gap:10px;padding:8px 16px;border-bottom:1px solid var(--border);font-size:12px}
+.items li:last-child{border-bottom:none}.ir{color:var(--muted);width:20px;flex:0 0 20px}
+.it{flex:1;min-width:0}.im{font-size:11px;color:var(--muted);text-align:right;max-width:46%}
+.pf-foot{padding:10px 16px;border-top:1px solid var(--border);font-size:11px;color:var(--muted)}
+.audit{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:20px;box-shadow:var(--shadow)}
+.audit ol{margin:0;padding-left:20px;font-size:13px;color:var(--muted)}.audit li{margin-bottom:8px}
+.export{margin-top:18px;cursor:pointer;background:var(--accent);color:#fff;border:none;border-radius:10px;padding:10px 18px;font-size:13px;font-weight:700}
+footer{text-align:center;font-size:11px;color:var(--muted);padding:22px 0 34px}
+.empty-row td{text-align:center;color:var(--muted);padding:30px}
+@media(max-width:768px){.wrap{padding:0 14px}.meta-txt{display:none}.pf-snap{margin-left:0;width:100%}.im{max-width:40%}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="wrap topbar-in">
+  <div class="logo">Hot<span>Board</span> · 月度热点人物</div>
+  <span class="badge" id="modeBadge"></span><span class="badge" id="dateBadge"></span>
+  <div class="spacer"></div><span class="meta-txt" id="genText"></span>
+  <button class="theme-btn" id="themeBtn" type="button">切换浅色</button>
+</div></header>
+<main class="wrap">
+  <section class="hero">
+    <div class="hero-kicker">MONTHLY PEOPLE TOP10 · 2026-11 · 7 PLATFORMS</div>
+    <h1 id="headline"></h1><div class="themes" id="themeTags"></div>
+  </section>
+  <section>
+    <div class="sec-head"><h2>月度热点人物 TOP10</h2><span class="note" id="cnt"></span></div>
+    <div class="filters" id="filters"></div>
+    <input class="search" id="search" type="text" placeholder="实时搜索：人物 / 摘要 / 上榜原因 / 平台…" autocomplete="off">
+    <div class="table-wrap" style="margin-top:14px">
+      <table><thead><tr><th>#</th><th>人物与摘要</th><th>上榜原因 / 触发事件</th><th>分类</th><th>覆盖平台</th><th>原始热度 / 位次</th></tr></thead>
+      <tbody id="tbody"></tbody></table>
+    </div>
+  </section>
+  <section>
+    <div class="sec-head"><h2>七平台检索与核验状态</h2><span class="note">每平台保留可核验词条与原始指标</span></div>
+    <div class="pf-grid" id="pfGrid"></div>
+  </section>
+  <section>
+    <div class="sec-head"><h2>检索口径与核验说明</h2><span class="note">审计区</span></div>
+    <div class="audit"><ol id="notes"></ol><button class="export" id="exportBtn" type="button">导出 JSON</button></div>
+  </section>
+</main>
+<footer class="wrap">HotBoard monthly_people_top10 · target_date 2026-11 · 全部数据来自公开可访问页面</footer>
+<script type="application/json" id="hbData">{"meta":{"version":"1.0","mode":"monthly_people_top10","target_date":"2026-11","generated_at":"2026-11-30T12:20:16+08:00","active_platforms":["微博","抖音","知乎","B站","百度","今日头条","X"],"unavailable_platforms":[]},"summary":{"headline":"11月热点人物：肖战、夜梦人、蔡磊领跑，创作者与事件人物并起","key_themes":["文娱顶流","AI短剧创作者","社会事件人物","科技商业人物","体育人物","全球趋势人物"]},"monthly_people_top10":[{"rank":1,"title_or_person":"肖战","brief":"11 月全网话题度断层领先的男演员","reason":"11 月微博热搜数量断层领先第二名上千个；微信指数 7207 万；百度贴吧明星签到榜第 1","category":"文娱","platforms":["微博","抖音","百度"],"raw_metrics":[{"platform":"百度贴吧","metric":"签到 7331 人 / 会员 639731 人 / 第1位（2026-11-29 23:59）"},{"platform":"微博","metric":"11月热搜数量断层第一；微信指数 7207万（2026-11-09）"},{"platform":"抖音","metric":"综合月榜第4，月点赞 472.9万（统计周期2026-10，2026-11-02 更新）"}],"sources":["https://nani.baidu.com/sign/index?kw=%D1%EE%B3%AC%D4%BD&type=1&pn=","https://ent.sina.cn/2026-11-26/detail-inizyqvz4085373.d.html","https://www.mcndata.cn/rank/douyin"],"verification":"多源交叉核验：新浪娱乐+百度贴吧+MCNDATA"},{"rank":2,"title_or_person":"夜梦人","brief":"AI 短剧《丑狐》独立创作者，一人完成脚本/出图/配音/剪辑","reason":"《丑狐》11-12 上线，3 天播放破 1 亿；11-25 知乎热榜第 1（278 万热度）","category":"科技AI","platforms":["知乎","今日头条","抖音","微博"],"raw_metrics":[{"platform":"知乎","metric":"热榜第1，278 万热度（2026-11-25）"},{"platform":"抖音","metric":"相关二创超 7 万条，话题累计阅读超 12 亿"},{"platform":"微博","metric":"剧集相关话题登上热搜（2026-11 下旬）"},{"platform":"今日头条","metric":"平台报道其播放破亿与知乎登顶（2026-11）"}],"sources":["https://www.toutiao.com/article/7712066242294678016","https://tunbang.com/"],"verification":"多源交叉核验：今日头条报道+全网热榜聚合归档"},{"rank":3,"title_or_person":"蔡磊","brief":"京东前副总裁，渐冻症患者与药物研发推动者","reason":"11-26「蔡磊已进渐冻症终末期」登上微博热搜第一，本人发文回应","category":"社会民生","platforms":["微博"],"raw_metrics":[{"platform":"微博","metric":"热搜第1（2026-11-26）；本人回应称去年已进终末期"}],"sources":["https://www.163.com/dy/article/LCM01C6Q053469LG.html"],"verification":"多源交叉核验：极目新闻+网易转载，事件日期一致"},{"rank":4,"title_or_person":"Michael大麦哥","brief":"情感类自媒体博主，36 分钟爱情长视频引爆全网","reason":"10-26 至 11-01 抖音涨粉榜第一；巨量星图情感赛道头部必选月榜第一","category":"文娱","platforms":["抖音","B站"],"raw_metrics":[{"platform":"抖音","metric":"一周涨粉超 448 万，涨粉榜第1（统计周期2026-10-26~11-01）"},{"platform":"B站","metric":"登上 B站涨粉榜，粉丝 17.2 万（2026-11-04 报道）"}],"sources":["https://news.qq.com/rain/a/20261104A04XLQ00","https://newrank.cn/article/detail/34864"],"verification":"多源交叉核验：界面新闻+蓝鲸新闻+新榜涨粉榜"},{"rank":5,"title_or_person":"黄仁勋","brief":"英伟达 CEO，11 月知乎科技榜高频人物","reason":"11-24 至 11-25 知乎热榜多条围绕英伟达股价波动、黄仁勋复职与白宫介入","category":"科技AI","platforms":["知乎"],"raw_metrics":[{"platform":"知乎","metric":"11-25 零点档热榜中第3、4、11、16 名共 4 条相关话题（最高档位）"}],"sources":["https://neodrop.ai/post/ewcx3sWrCy4"],"verification":"单源核验：知乎热榜零点档追踪（含具体榜位与时间戳）"},{"rank":6,"title_or_person":"杨超越","brief":"演员，11 月贴吧与抖音双平台在榜","reason":"百度贴吧明星签到榜第 4；抖音月榜综合第 11","category":"文娱","platforms":["百度","抖音","微博"],"raw_metrics":[{"platform":"百度贴吧","metric":"签到 5923 人 / 会员 1823538 人 / 第4位（2026-11-29 23:59）"},{"platform":"抖音","metric":"综合月榜第11，月点赞 103.6万（统计周期2026-10，2026-11-02 更新）"}],"sources":["https://nani.baidu.com/sign/index?kw=%D1%EE%B3%AC%D4%BD&type=1&pn=","https://www.mcndata.cn/rank/douyin"],"verification":"多源交叉核验：百度贴吧+MCNDATA"},{"rank":7,"title_or_person":"贾冰","brief":"演员，「贾冰开饭啦」美食账号 11 月抖音涨粉榜第一","reason":"11-16 至 11-22 抖音涨粉榜第一，一周涨粉超 223 万；冷面教程获赞超 764 万","category":"文娱","platforms":["抖音"],"raw_metrics":[{"platform":"抖音","metric":"一周涨粉超 223 万，涨粉榜第1（统计周期2026-11-16~11-22）"}],"sources":["https://newrank.cn/article/detail/34864"],"verification":"单源核验：新榜涨粉周榜（含统计周期与原始涨粉数）"},{"rank":8,"title_or_person":"刘亦菲","brief":"演员，11 月初抖音话题增量破 2 亿位列女星第一","reason":"新浪娱乐 11-26 报道其为同期高关注度艺人；百度贴吧明星榜第 12","category":"文娱","platforms":["抖音","百度"],"raw_metrics":[{"platform":"抖音","metric":"11月初话题增量破 2 亿，女星第一（新浪娱乐 11-26 引述）"},{"platform":"百度贴吧","metric":"第12位，签到 2143 人 / 会员 1376569 人（2026-11-29 23:59）"}],"sources":["https://ent.sina.cn/2026-11-26/detail-inizyqvz4085373.d.html","https://nani.baidu.com/sign/index?kw=%D1%EE%B3%AC%D4%BD&type=1&pn="],"verification":"多源交叉核验：新浪娱乐+百度贴吧"},{"rank":9,"title_or_person":"方博","brief":"前国乒选手，代表哈萨克斯坦复出夺得 WTT 男单冠军","reason":"11-15 WTT 伊斯坦布尔常规挑战赛男单夺冠，相关话题冲上微博热搜第一","category":"体育","platforms":["微博"],"raw_metrics":[{"platform":"微博","metric":"热搜第1（2026-11-16 报道，赛事 11-15）"}],"sources":["https://finance.sina.com.cn/wm/2026-11-16/doc-iniywsti1317190.shtml"],"verification":"多源交叉核验：观察者网+新浪财经转载"},{"rank":10,"title_or_person":"Sam Darnold","brief":"NFL 四分卫，11-30 X 全球趋势反复上榜的人物词条","reason":"X 全球趋势 11-30 多个时点上榜：12 时第 3（15919 条）、10 时第 2（10574 条）","category":"体育","platforms":["X"],"raw_metrics":[{"platform":"X","metric":"全球趋势第3，15919 条推文（2026-11-30 12时，JST）"},{"platform":"X","metric":"全球趋势第17「Darnold」，31170 条推文（2026-11-30 13:17，JST）"}],"sources":["https://twittrend.jp/place/1/"],"verification":"单源核验：Twittrend 世界趋势历史页（含时点与推文数）"}],"cross_platform_highlights":[{"rank":1,"title_or_person":"肖战","category":"文娱","platforms":["微博","抖音","百度"],"raw_metrics":[{"platform":"百度贴吧","metric":"签到7331人·第1位"},{"platform":"微博","metric":"11月热搜断层第一"}],"brief":"三平台月内均有可核验热度证据","reason":"月内微博热搜断层领先并登顶贴吧榜","sources":["https://nani.baidu.com/sign/index?kw=%D1%EE%B3%AC%D4%BD&type=1&pn=","https://ent.sina.cn/2026-11-26/detail-inizyqvz4085373.d.html","https://www.mcndata.cn/rank/douyin"]},{"rank":2,"title_or_person":"夜梦人","category":"科技AI","platforms":["知乎","今日头条","抖音","微博"],"raw_metrics":[{"platform":"知乎","metric":"热榜第1·278万热度"},{"platform":"抖音","metric":"二创超7万条"}],"brief":"四平台可核验，AI短剧《丑狐》破圈","reason":"3天播放破亿并登知乎热榜第1","sources":["https://www.toutiao.com/article/7712066242294678016","https://tunbang.com/"]},{"rank":3,"title_or_person":"Michael大麦哥","category":"文娱","platforms":["抖音","B站"],"raw_metrics":[{"platform":"抖音","metric":"一周涨粉448万·涨粉榜第1"},{"platform":"B站","metric":"登上涨粉榜·粉丝17.2万"}],"brief":"抖音与B站双平台涨粉榜可核验","reason":"36分钟爱情长视频引爆全网","sources":["https://news.qq.com/rain/a/20261104A04XLQ00","https://newrank.cn/article/detail/34864"]}],"platform_boards":[{"platform":"微博","status":"ok","snapshot_time":"2026-11-30 检索（月内事件 11-09 ~ 11-26）","source_url":"https://ent.sina.cn/2026-11-26/detail-inizyqvz4085373.d.html","items":[{"rank":1,"title":"蔡磊已进渐冻症终末期","metric":"微博热搜第1（2026-11-26）","tag":"人物·社会民生","url":"https://www.163.com/dy/article/LCM01C6Q053469LG.html"},{"rank":2,"title":"肖战 11月热搜断层第一","metric":"微信指数 7207万（2026-11-09）","tag":"人物·文娱","url":"https://ent.sina.cn/2026-11-26/detail-inizyqvz4085373.d.html"},{"rank":3,"title":"方博复出首冠","metric":"微博热搜第1（2026-11-16）","tag":"人物·体育","url":"https://finance.sina.com.cn/wm/2026-11-16/doc-iniywsti1317190.shtml"},{"rank":4,"title":"AI短剧《丑狐》登热搜","metric":"11月下旬上热搜（未取到具体榜位）","tag":"人物·科技AI","url":"https://www.toutiao.com/article/7712066242294678016"}]},{"platform":"抖音","status":"ok","snapshot_time":"2026-11-30 检索（周榜 10-26~11-22 / 月榜统计周期 2026-10）","source_url":"https://www.mcndata.cn/rank/douyin","items":[{"rank":1,"title":"Michael大麦哥","metric":"一周涨粉 448万·涨粉榜第1（10-26~11-01）","tag":"人物·文娱","url":"https://news.qq.com/rain/a/20261104A04XLQ00"},{"rank":2,"title":"贾冰开饭啦","metric":"一周涨粉 223万·涨粉榜第1（11-16~11-22）","tag":"人物·文娱","url":"https://newrank.cn/article/detail/34864"},{"rank":3,"title":"老鹏友","metric":"一周涨粉 94万·涨粉榜第4（11-16~11-22）","tag":"人物·社会民生","url":"https://newrank.cn/article/detail/34864"},{"rank":4,"title":"肖战","metric":"综合月榜第4·月点赞472.9万（周期2026-10）","tag":"人物·文娱","url":"https://www.mcndata.cn/rank/douyin"}]},{"platform":"知乎","status":"ok","snapshot_time":"2026-11-30 检索（热榜时点 11-25 00:01）","source_url":"https://neodrop.ai/post/ewcx3sWrCy4","items":[{"rank":1,"title":"AI短剧《丑狐》与夜梦人","metric":"热榜第1，278万热度（2026-11-25）","tag":"人物·科技AI","url":"https://www.toutiao.com/article/7712066242294678016"},{"rank":2,"title":"黄仁勋/英伟达相关话题","metric":"零点档 4 条上榜（第3/4/11/16名）","tag":"人物·科技AI","url":"https://neodrop.ai/post/ewcx3sWrCy4"},{"rank":3,"title":"余承东享界V8电池成本言论","metric":"热榜第21，85万热度（2026-11-25）","tag":"人物·科技AI","url":"https://neodrop.ai/post/ewcx3sWrCy4"}]},{"platform":"B站","status":"ok","snapshot_time":"2026-11-30 检索（周榜 11-16~11-22 / 月榜周期 2026-10）","source_url":"https://www.mcndata.cn/rank/bilibili?rtype=fans_new","items":[{"rank":1,"title":"LING不道","metric":"一周涨粉超38万·涨粉榜第2（11-16~11-22）","tag":"人物·游戏","url":"https://newrank.cn/article/detail/34864"},{"rank":2,"title":"Michael大麦哥","metric":"登上B站涨粉榜·粉丝17.2万（2026-11-04）","tag":"人物·文娱","url":"https://news.qq.com/rain/a/20261104A04XLQ00"},{"rank":3,"title":"宋浩老师官方","metric":"月增粉44.1万·涨粉榜第1（周期2026-10）","tag":"人物·教育","url":"https://www.mcndata.cn/rank/bilibili?rtype=fans_new"}]},{"platform":"百度","status":"ok","snapshot_time":"2026-11-29 23:59（贴吧明星人气榜公布时间）","source_url":"https://nani.baidu.com/sign/index?kw=%D1%EE%B3%AC%D4%BD&type=1&pn=","items":[{"rank":1,"title":"肖战","metric":"签到7331人·会员639731·第1位","tag":"人物·文娱","url":"https://nani.baidu.com/sign/index?kw=%D1%EE%B3%AC%D4%BD&type=1&pn="},{"rank":2,"title":"梓渝","metric":"签到6529人·会员59640·第2位","tag":"人物·文娱","url":"https://nani.baidu.com/sign/index?kw=%D1%EE%B3%AC%D4%BD&type=1&pn="},{"rank":3,"title":"田栩宁","metric":"签到6093人·会员51472·第3位","tag":"人物·文娱","url":"https://nani.baidu.com/sign/index?kw=%D1%EE%B3%AC%D4%BD&type=1&pn="},{"rank":4,"title":"杨超越","metric":"签到5923人·会员1823538·第4位","tag":"人物·文娱","url":"https://nani.baidu.com/sign/index?kw=%D1%EE%B3%AC%D4%BD&type=1&pn="}]},{"platform":"今日头条","status":"ok","snapshot_time":"2026-11-30 检索（报道发布于 2026-11）","source_url":"https://www.toutiao.com/article/7712066242294678016","items":[{"rank":1,"title":"夜梦人《丑狐》播放破亿","metric":"平台报道，3天播放破1亿","tag":"人物·科技AI","url":"https://www.toutiao.com/article/7712066242294678016"},{"rank":2,"title":"11月热点人物相关事件报道","metric":"文章页可核验（未取到官方月榜）","tag":"人物·综合","url":"https://www.toutiao.com/article/7712066242294678016"}]},{"platform":"X","status":"partial","snapshot_time":"2026-11-30 12时/13:17（JST）全球趋势历史页","source_url":"https://twittrend.jp/place/1/","items":[{"rank":1,"title":"Sam Darnold","metric":"全球趋势第3，15919条推文（12时）","tag":"人物·体育","url":"https://twittrend.jp/place/1/"},{"rank":2,"title":"Darnold","metric":"全球趋势第17，31170条推文（13:17）","tag":"人物·体育","url":"https://twittrend.jp/place/1/"},{"rank":3,"title":"Pedro Sánchez","metric":"全球趋势第9，351501条推文（10时）","tag":"人物·时政军事","url":"https://twittrend.jp/place/1/"},{"rank":4,"title":"Mark Tuan","metric":"全球趋势第8，30187条推文（12时）","tag":"人物·文娱","url":"https://twittrend.jp/place/1/"}]}],"methodology_notes":["本次模式：mode=monthly_people_top10，target_date=2026-11；目标为 2026 年 11 月热点人物检索、核验与渲染，非每日热搜榜。","7 个默认平台均已检索到 11 月可引用的人物数据；微博、抖音、知乎、B站、百度、今日头条为 L1/L2 公开来源，X 无官方公开热度榜，采用 Twittrend 全球趋势历史页，status=partial。","核验方法：每条人物至少标注 verification 字段；能找到两个及以上独立来源的标「多源交叉核验」，仅一个可核验来源的标「单源核验」并说明依据（含榜位、时间或原始数值）。","口径提醒：抖音/B站 MCNDATA 榜单「统计周期 2026-10、2026-11-02 更新」，属于 10 月月榜在 11 月发布，已在指标中显式标注周期，未冒充 11 月完整月榜。","口径提醒：新榜涨粉榜为周榜（统计周期 2026-10-26~11-01 与 2026-11-16~11-22），用于补充 11 月人物热度证据，非整月累计。","口径提醒：百度贴吧明星人气榜公布时间为 2026-11-29 23:59，指标为贴吧签到人数/会员数/签到率，偏明星粉丝社区，非全网综合热点累计。","X 局限：X 无官方公开热榜，Twittrend 全球趋势按小时快照，人物词条（如 Sam Darnold）为时点数据，不代表 11 月整月累计；仅部分词条显示推文数，未显示者不写入。","知乎局限：黄仁勋条目来自 2026-11-25 00:01 知乎官方热榜零点档追踪，按 4 条相关话题的榜位聚合，未做热度求和。","排序说明：TOP10 按「跨平台覆盖数 + 月内可核验热度证据」人工排序，严禁把不同平台原始热度相加；各条目 raw_metrics 保留平台原始字段与统计周期。","缺失说明：未找到微博/抖音/知乎/B站/今日头条官方发布的 11 月整月「热点人物」总榜，因此本榜为公开可检索证据的汇总核验结果，不等同于任何平台官方月榜。"]}</script>
+<script>
+(function(){
+"use strict";
+var DATA=JSON.parse(document.getElementById("hbData").textContent);
+var esc=function(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});};
+var COLORS={"科技AI":"#6ea8ff","财经":"#3fb950","社会民生":"#d29922","体育":"#a78bfa","文娱":"#f472b6","时政军事":"#f85149"};
+var cur="全部",kw="";
+document.getElementById("modeBadge").textContent=DATA.meta.mode;
+document.getElementById("dateBadge").textContent=DATA.meta.target_date;
+document.getElementById("genText").textContent="生成于 "+DATA.meta.generated_at;
+document.getElementById("headline").textContent=DATA.summary.headline;
+document.getElementById("themeTags").innerHTML=DATA.summary.key_themes.map(function(t){return '<span class="chip">'+esc(t)+'</span>';}).join("");
+document.getElementById("notes").innerHTML=DATA.methodology_notes.map(function(n){return "<li>"+esc(n)+"</li>";}).join("");
+function host(u){try{return new URL(u).hostname.replace(/^www\./,"");}catch(e){return "来源";}}
+var cats=["全部"];DATA.monthly_people_top10.forEach(function(x){if(cats.indexOf(x.category)<0)cats.push(x.category);});
+document.getElementById("filters").innerHTML=cats.map(function(c){return '<button type="button" class="fbtn'+(c===cur?" on":"")+'" data-cat="'+esc(c)+'">'+esc(c)+'</button>';}).join("");
+function render(){
+ var list=DATA.monthly_people_top10.filter(function(x){
+  var ok=cur==="全部"||x.category===cur;
+  var hay=[x.title_or_person,x.brief,x.reason,x.category].concat(x.platforms).join(" ").toLowerCase();
+  return ok&&hay.indexOf(kw.toLowerCase())>=0;});
+ document.getElementById("cnt").textContent="共 "+list.length+" 位人物";
+ var body=document.getElementById("tbody");
+ if(!list.length){body.innerHTML='<tr class="empty-row"><td colspan="6">没有匹配项，试试其他关键词或分类。</td></tr>';return;}
+ body.innerHTML=list.map(function(x){
+  var c=COLORS[x.category]||"var(--accent)";
+  var ms=x.raw_metrics.map(function(m){return '<div class="metric"><b>'+esc(m.platform)+'</b> · '+esc(m.metric)+'</div>';}).join("");
+  var ss=x.sources.map(function(u){return '<a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(host(u))+' ↗</a>';}).join(" · ");
+  return '<tr><td><span class="rank">'+x.rank+'</span></td>'
+   +'<td><span class="cell-main">'+esc(x.title_or_person)+'</span><span class="cell-brief">'+esc(x.brief)+'</span></td>'
+   +'<td><div class="cell-reason">'+esc(x.reason)+'</div><span class="verify">'+esc(x.verification)+'</span><div class="src-row">'+ss+'</div></td>'
+   +'<td><span class="cat" style="color:'+c+';border-color:'+c+'">'+esc(x.category)+'</span></td>'
+   +'<td>'+x.platforms.map(function(p){return '<span class="plat">'+esc(p)+'</span>';}).join("")+'</td>'
+   +'<td>'+ms+'</td></tr>';}).join("");
+}
+document.getElementById("filters").addEventListener("click",function(e){
+ var b=e.target.closest(".fbtn");if(!b)return;cur=b.getAttribute("data-cat");
+ Array.prototype.forEach.call(this.querySelectorAll(".fbtn"),function(x){x.classList.toggle("on",x===b);});render();});
+document.getElementById("search").addEventListener("input",function(e){kw=e.target.value.trim();render();});
+document.getElementById("pfGrid").innerHTML=DATA.platform_boards.map(function(b){
+ var its=b.items.map(function(it){return '<li><span class="ir">'+it.rank+'</span><span class="it"><a href="'+esc(it.url)+'" target="_blank" rel="noopener">'+esc(it.title)+'</a></span><span class="im">'+esc(it.metric)+'</span></li>';}).join("");
+ return '<article class="pf-card"><div class="pf-head"><span class="pf-name">'+esc(b.platform)+'</span>'
+  +'<span class="status '+esc(b.status)+'">'+esc(b.status)+'</span><span class="pf-snap">'+esc(b.snapshot_time)+'</span></div>'
+  +'<ul class="items">'+its+'</ul><div class="pf-foot"><a href="'+esc(b.source_url)+'" target="_blank" rel="noopener">查看检索来源 ↗</a></div></article>';}).join("");
+document.getElementById("exportBtn").addEventListener("click",function(){
+ var blob=new Blob([JSON.stringify(DATA,null,2)],{type:"application/json;charset=utf-8"});
+ var a=document.createElement("a");a.href=URL.createObjectURL(blob);
+ a.download="hotboard-"+DATA.meta.target_date+"-"+DATA.meta.mode+".json";
+ document.body.appendChild(a);a.click();document.body.removeChild(a);
+ setTimeout(function(){URL.revokeObjectURL(a.href);},1500);});
+var tb=document.getElementById("themeBtn");
+function apply(t){document.documentElement.setAttribute("data-theme",t);tb.textContent=t==="dark"?"切换浅色":"切换深色";try{localStorage.setItem("hb-theme",t);}catch(e){}}
+tb.addEventListener("click",function(){apply(document.documentElement.getAttribute("data-theme")==="dark"?"light":"dark");});
+var saved=null;try{saved=localStorage.getItem("hb-theme");}catch(e){}apply(saved||"dark");
+render();})();
+</script>
+</body>
+</html>
