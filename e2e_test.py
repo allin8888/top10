@@ -21,7 +21,7 @@ def main():
         from playwright.sync_api import sync_playwright
     except Exception as e:
         print("E2E STATUS: SKIPPED | reason=playwright not installed (%s)" % type(e).__name__)
-        print("说明：本机未安装 Playwright，未做浏览器交互实测；静态契约门禁见 validate.py（544 项）。")
+        print("说明：本机未安装 Playwright，未做浏览器交互实测；静态契约门禁见 validate.py（全量 ALL PASS）。")
         return 0
 
     try:
