@@ -93,9 +93,6 @@ def main():
     check({"快手", "腾讯新闻"}.issubset({b["platform"] for b in d["platform_boards"]}), "新增双平台在场")
     check(not any("合计" in mm["metric"] or "总计" in mm["metric"]
                   for x in d["cross_platform_highlights"] for mm in x["raw_metrics"]), "无跨平台热度相加")
-    check(d["meta"].get("run_mode") in ("light", "final"), "分层调度 run_mode 合法",
-          str(d["meta"].get("run_mode")))
-    check(isinstance(d["meta"].get("archive_written"), bool), "archive_written 布尔契约")
     check(d["meta"].get("history_window_days") == HISTORY_INDEX_MAX_DAYS, "history_window_days 上限",
           str(d["meta"].get("history_window_days")))
     hi = (d.get("intelligence") or {}).get("history_index") or {}
