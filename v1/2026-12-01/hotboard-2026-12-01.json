@@ -1,0 +1,839 @@
+{
+  "meta": {
+    "version": "1.0",
+    "mode": "daily_events",
+    "target_date": "2026-12-01",
+    "generated_at": "2026-12-01 01:26 CST",
+    "active_platforms": [
+      "微博",
+      "抖音",
+      "知乎",
+      "B站",
+      "百度",
+      "今日头条",
+      "X"
+    ],
+    "unavailable_platforms": []
+  },
+  "summary": {
+    "headline": "AI攻破RSA传闻与阿斯麦对华表态领跑科技议题，12月异常回暖、A股反弹与男篮致歉同榜",
+    "key_themes": [
+      "AI与密码学安全",
+      "半导体与算力博弈",
+      "12月异常回暖",
+      "A股反弹",
+      "神舟返回余温"
+    ]
+  },
+  "cross_platform_highlights": [
+    {
+      "rank": 1,
+      "title_or_person": "网传 RSA-2048 被 AI 攻破 密码学界组建专案组",
+      "category": "科技AI",
+      "platforms": [
+        "知乎",
+        "B站"
+      ],
+      "raw_metrics": "知乎 362万 / 知乎 147万 / B站 29.9万热度",
+      "brief": "OpenAI 与 Anthropic 攻破 RSA 传闻发酵，21 位密码学家组建专案组。",
+      "sources": [
+        {
+          "name": "摸摸鱼·知乎",
+          "url": "https://momoyu.cc/"
+        },
+        {
+          "name": "NoobClaw·B站",
+          "url": "https://noobclaw.com/cn/hot-topics/"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title_or_person": "阿斯麦 CEO 主张对华出售老一代设备以保代差",
+      "category": "科技AI",
+      "platforms": [
+        "知乎"
+      ],
+      "raw_metrics": "知乎 883万",
+      "brief": "知乎热榜第一讨论阿斯麦 CEO 的“卖旧不卖新”逻辑能否延缓中国自研，以及该判断是否站得住脚。",
+      "sources": [
+        {
+          "name": "摸摸鱼·知乎",
+          "url": "https://momoyu.cc/"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title_or_person": "AI 死磕数学难题 黎曼猜想被“攻陷”讨论",
+      "category": "科技AI",
+      "platforms": [
+        "知乎",
+        "B站"
+      ],
+      "raw_metrics": "知乎 101万 / B站 29.9万热度",
+      "brief": "B站问“AI 为何要死磕数学难题”，知乎讨论 AI 攻陷黎曼猜想后理论物理科研范式会发生多大变化。",
+      "sources": [
+        {
+          "name": "NoobClaw·B站",
+          "url": "https://noobclaw.com/cn/hot-topics/"
+        },
+        {
+          "name": "摸摸鱼·知乎",
+          "url": "https://momoyu.cc/"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title_or_person": "12 月异常大回暖 多地首次热上 30℃",
+      "category": "社会民生",
+      "platforms": [
+        "知乎",
+        "百度"
+      ],
+      "raw_metrics": "百度 771.4万 / 知乎 345万",
+      "brief": "12 月初全国多地大回暖，湖北湖南最高超 30℃，上海气象局回应“31 度”，成因受追问。",
+      "sources": [
+        {
+          "name": "NoobClaw·百度",
+          "url": "https://noobclaw.com/cn/hot-topics/"
+        },
+        {
+          "name": "摸摸鱼·知乎",
+          "url": "https://momoyu.cc/"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title_or_person": "一元人民币上的贵州女子已 66 岁",
+      "category": "社会民生",
+      "platforms": [
+        "微博",
+        "今日头条"
+      ],
+      "raw_metrics": "微博 86.3万 / 今日头条 榜内第1（热度未公开）",
+      "brief": "老版一元人民币上的侗族女子本人回应近况，微博与头条同榜第一梯队，成为当日最热民生话题。",
+      "sources": [
+        {
+          "name": "摸摸鱼·微博/头条",
+          "url": "https://momoyu.cc/"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title_or_person": "中国男篮致歉 加时 100-101 再负黎巴嫩",
+      "category": "体育",
+      "platforms": [
+        "抖音"
+      ],
+      "raw_metrics": "抖音 1108万热度 / 抖音 902万热度",
+      "brief": "男篮世预赛连续两场惜败，中国男篮公开致歉，抖音“致歉”与“加时不敌黎巴嫩”双话题同时破九百万热度。",
+      "sources": [
+        {
+          "name": "NoobClaw·抖音",
+          "url": "https://noobclaw.com/cn/hot-topics/"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title_or_person": "A 股反弹延续 科创50 单月涨超 22%",
+      "category": "财经",
+      "platforms": [
+        "百度",
+        "今日头条"
+      ],
+      "raw_metrics": "百度 694.4万 / 今日头条 榜内第10、第15（热度未公开）",
+      "brief": "11 月收官科创50 涨超 22%，超 200 股涨停，公众追问反弹成因与持续性。",
+      "sources": [
+        {
+          "name": "NoobClaw·百度",
+          "url": "https://noobclaw.com/cn/hot-topics/"
+        },
+        {
+          "name": "摸摸鱼·头条",
+          "url": "https://momoyu.cc/"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title_or_person": "金正恩将访华 外交部介绍相关安排",
+      "category": "时政军事",
+      "platforms": [
+        "百度",
+        "B站",
+        "今日头条"
+      ],
+      "raw_metrics": "百度 752.1万 / B站 99.7万热度 / 今日头条 榜内第2（热度未公开）",
+      "brief": "外交部就金正恩访华安排答问，百度、B站与头条同步在榜，成为当日时政类最集中议题。",
+      "sources": [
+        {
+          "name": "NoobClaw·百度/B站",
+          "url": "https://noobclaw.com/cn/hot-topics/"
+        },
+        {
+          "name": "摸摸鱼·头条",
+          "url": "https://momoyu.cc/"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title_or_person": "神舟二十三号返回任务圆满成功",
+      "category": "科技AI",
+      "platforms": [
+        "抖音",
+        "B站"
+      ],
+      "raw_metrics": "抖音 919万热度 / B站 108万热度",
+      "brief": "神舟二十三号返回任务收官，巴基斯坦航天员顺利出舱，航天话题在抖音与 B 站仍处高位。",
+      "sources": [
+        {
+          "name": "NoobClaw·抖音/B站",
+          "url": "https://noobclaw.com/cn/hot-topics/"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title_or_person": "桑托斯压哨绝杀快船 勇士同日险胜",
+      "category": "体育",
+      "platforms": [
+        "抖音",
+        "B站"
+      ],
+      "raw_metrics": "抖音 1042万热度 / B站 29.6万热度",
+      "brief": "NBA 常规赛桑托斯压哨上篮绝杀快船，勇士同日压哨险胜，两条赛果在抖音与 B 站同步上榜。",
+      "sources": [
+        {
+          "name": "NoobClaw·抖音/B站",
+          "url": "https://noobclaw.com/cn/hot-topics/"
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "title_or_person": "问界 M9 圆线电机争议 与比亚迪扁线对比",
+      "category": "财经",
+      "platforms": [
+        "知乎"
+      ],
+      "raw_metrics": "知乎 683万",
+      "brief": "问界 M9 被指使用圆线电机引发争议，网友对照几万元比亚迪海鸥已用扁线，讨论两种绕组差异。",
+      "sources": [
+        {
+          "name": "摸摸鱼·知乎",
+          "url": "https://momoyu.cc/"
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "title_or_person": "迪士尼 14 万戒指归还反转 经核实非剧本",
+      "category": "社会民生",
+      "platforms": [
+        "微博"
+      ],
+      "raw_metrics": "微博 26.4万 / 微博 25.7万",
+      "brief": "男生遗失 14 万元戒指、女生归还后陷酬谢纠纷，官方核实非剧本，微博双条目同时在榜。",
+      "sources": [
+        {
+          "name": "摸摸鱼·微博",
+          "url": "https://momoyu.cc/"
+        }
+      ]
+    },
+    {
+      "rank": 13,
+      "title_or_person": "许飞厉娜互动再引“飞学”讨论",
+      "category": "文娱",
+      "platforms": [
+        "B站"
+      ],
+      "raw_metrics": "B站 29.8万热度 / B站 28.7万热度",
+      "brief": "B站两条相关视频同时上榜，UP主以“飞学”解读两人互动，超女旧事在年轻社区二次发酵。",
+      "sources": [
+        {
+          "name": "NoobClaw·B站",
+          "url": "https://noobclaw.com/cn/hot-topics/"
+        }
+      ]
+    }
+  ],
+  "platform_boards": [
+    {
+      "platform": "微博",
+      "status": "partial",
+      "snapshot_time": "2026-12-01 01:12 CST",
+      "source_name": "摸摸鱼热榜·微博热搜（2分钟前刷新）",
+      "source_url": "https://momoyu.cc/",
+      "note": "聚合源展示的名次存在缺项，仅前段连续；热度为平台原始“万”值。",
+      "items": [
+        {
+          "rank": 1,
+          "title": "人类首次看见冥王星山脉",
+          "metric": "132.0万",
+          "tag": "科技AI",
+          "url": "https://momoyu.cc/"
+        },
+        {
+          "rank": 2,
+          "title": "一元人民币上66岁贵州女子回应",
+          "metric": "86.3万",
+          "tag": "社会民生",
+          "url": "https://momoyu.cc/"
+        },
+        {
+          "rank": 3,
+          "title": "用高水平法治护航新质生产力发展",
+          "metric": "70.4万",
+          "tag": "时政军事",
+          "url": "https://momoyu.cc/"
+        },
+        {
+          "rank": 4,
+          "title": "广东接连诞生2个哪吒宝宝",
+          "metric": "49.7万",
+          "tag": "社会民生",
+          "url": "https://momoyu.cc/"
+        },
+        {
+          "rank": 5,
+          "title": "00后礼单送iPhone和物业费",
+          "metric": "33.0万",
+          "tag": "社会民生",
+          "url": "https://momoyu.cc/"
+        },
+        {
+          "rank": 6,
+          "title": "女子救命药被跑腿放电梯遭男子偷走",
+          "metric": "32.7万",
+          "tag": "社会民生",
+          "url": "https://momoyu.cc/"
+        },
+        {
+          "rank": 7,
+          "title": "孙颖莎vs苏籽童",
+          "metric": "30.4万",
+          "tag": "体育",
+          "url": "https://momoyu.cc/"
+        },
+        {
+          "rank": 8,
+          "title": "JKL去BLG传闻引热议",
+          "metric": "27.9万",
+          "tag": "文娱",
+          "url": "https://momoyu.cc/"
+        },
+        {
+          "rank": 9,
+          "title": "经核实迪士尼捡14万戒指非剧本",
+          "metric": "26.4万",
+          "tag": "社会民生",
+          "url": "https://momoyu.cc/"
+        },
+        {
+          "rank": 10,
+          "title": "拼多多6块钱的螺蛳粉如何卖出2亿袋",
+          "metric": "25.8万",
+          "tag": "财经",
+          "url": "https://momoyu.cc/"
+        }
+      ]
+    },
+    {
+      "platform": "抖音",
+      "status": "partial",
+      "snapshot_time": "2026-11-30 16:18 CST",
+      "source_name": "NoobClaw 全网热搜聚合（跨零时最近存档）",
+      "source_url": "https://noobclaw.com/cn/hot-topics/",
+      "note": "跨日标记：抖音当日首轮榜尚未生成，采用 11-30 16:18 最近存档；热度为平台原始“万热度”值。",
+      "items": [
+        {
+          "rank": 1,
+          "title": "中国男篮致歉",
+          "metric": "1108万热度",
+          "tag": "体育",
+          "url": "https://noobclaw.com/cn/hot-topics/"
+        },
+        {
+          "rank": 2,
+          "title": "同奏长三角一体化澎湃的时代交响",
+          "metric": "1103万热度",
+          "tag": "时政军事",
+          "url": "https://noobclaw.com/cn/hot-topics/"
+        },
+        {
+          "rank": 3,
+          "title": "巴基斯坦航天员顺利出舱",
+          "metric": "1101万热度",
+          "tag": "科技AI",
+          "url": "https://noobclaw.com/cn/hot-topics/"
+        },
+        {
+          "rank": 4,
+          "title": "贾冰冷面复刻",
+          "metric": "1043万热度",
+          "tag": "文娱",
+          "url": "https://noobclaw.com/cn/hot-topics/"
+        },
+        {
+          "rank": 5,
+          "title": "桑托斯压哨上篮绝杀快船",
+          "metric": "1042万热度",
+          "tag": "体育",
+          "url": "https://noobclaw.com/cn/hot-topics/"
+        },
+        {
+          "rank": 6,
+          "title": "神舟二十三号返回任务圆满成功",
+          "metric": "919万热度",
+          "tag": "科技AI",
+          "url": "https://noobclaw.com/cn/hot-topics/"
+        },
+        {
+          "rank": 7,
+          "title": "大宋舞王丝滑摇",
+          "metric": "919万热度",
+          "tag": "文娱",
+          "url": "https://noobclaw.com/cn/hot-topics/"
+        },
+        {
+          "rank": 8,
+          "title": "向鹏黄友政确认加盟德甲联赛",
+          "metric": "917万热度",
+          "tag": "体育",
+          "url": "https://noobclaw.com/cn/hot-topics/"
+        },
+        {
+          "rank": 9,
+          "title": "阿森纳2:2曼城",
+          "metric": "907万热度",
+          "tag": "体育",
+          "url": "https://noobclaw.com/cn/hot-topics/"
+        },
+        {
+          "rank": 10,
+          "title": "中国男篮加时不敌黎巴嫩",
+          "metric": "902万热度",
+          "tag": "体育",
+          "url": "https://noobclaw.com/cn/hot-topics/"
+        }
+      ]
+    },
+    {
+      "platform": "知乎",
+      "status": "partial",
+      "snapshot_time": "2026-12-01 00:30 CST",
+      "source_name": "摸摸鱼热榜·知乎热榜（44分钟前刷新）",
+      "source_url": "https://momoyu.cc/",
+      "note": "聚合源标注为 44 分钟前快照；其中 1 条历史政治类话题按内容规范未展示，名次出现缺项。",
+      "items": [
+        {
+          "rank": 1,
+          "title": "阿斯麦CEO提出对华出售老一代设备保代差延缓中国自研",
+          "metric": "883万",
+          "tag": "科技AI",
+          "url": "https://momoyu.cc/"
+        },
+        {
+          "rank": 2,
+          "title": "如何评价问界M9疑似使用圆线电机惹争议",
+          "metric": "683万",
+          "tag": "财经",
+          "url": "https://momoyu.cc/"
+        },
+        {
+          "rank": 3,
+          "title": "怎么看张朝阳再表示有点庆幸搜狐没做大模型",
+          "metric": "374万",
+          "tag": "科技AI",
+          "url": "https://momoyu.cc/"
+        },
+        {
+          "rank": 4,
+          "title": "网传RSA已被OpenAI与Anthropic攻破，可信度如何",
+          "metric": "362万",
+          "tag": "科技AI",
+          "url": "https://momoyu.cc/"
+        },
+        {
+          "rank": 6,
+          "title": "12月初全国多地将迎大回暖，湖北湖南最高超30℃",
+          "metric": "345万",
+          "tag": "社会民生",
+          "url": "https://momoyu.cc/"
+        },
+        {
+          "rank": 7,
+          "title": "为什么古人相信水银明矾能炼出长生不老药",
+          "metric": "336万",
+          "tag": "其他",
+          "url": "https://momoyu.cc/"
+        },
+        {
+          "rank": 8,
+          "title": "韩国主播展开iPhoneDuo时手机当场爆屏",
+          "metric": "287万",
+          "tag": "科技AI",
+          "url": "https://momoyu.cc/"
+        },
+        {
+          "rank": 9,
+          "title": "河南洛宁投资2800万建饮水工程完工却没水喝",
+          "metric": "246万",
+          "tag": "社会民生",
+          "url": "https://momoyu.cc/"
+        },
+        {
+          "rank": 10,
+          "title": "为什么赛博朋克2077的非洲成为了发达地区",
+          "metric": "242万",
+          "tag": "文娱",
+          "url": "https://momoyu.cc/"
+        },
+        {
+          "rank": 11,
+          "title": "国资委要求央企对产能过剩低价竞争板块坚决合并精简",
+          "metric": "239万",
+          "tag": "财经",
+          "url": "https://momoyu.cc/"
+        }
+      ]
+    },
+    {
+      "platform": "B站",
+      "status": "partial",
+      "snapshot_time": "2026-11-30 16:18 CST",
+      "source_name": "NoobClaw 全网热搜聚合（B站热门·跨零时最近存档）",
+      "source_url": "https://noobclaw.com/cn/hot-topics/",
+      "note": "B站官方榜单接口禁止自动化访问，采用 L2 聚合存档；跨日标记同上；热度为原始“万热度”值。",
+      "items": [
+        {
+          "rank": 1,
+          "title": "神舟二十三号飞船成功着陆",
+          "metric": "108万热度",
+          "tag": "科技AI",
+          "url": "https://noobclaw.com/cn/hot-topics/"
+        },
+        {
+          "rank": 2,
+          "title": "金正恩将访华",
+          "metric": "99.7万热度",
+          "tag": "时政军事",
+          "url": "https://noobclaw.com/cn/hot-topics/"
+        },
+        {
+          "rank": 3,
+          "title": "AI为何要死磕数学难题",
+          "metric": "29.9万热度",
+          "tag": "科技AI",
+          "url": "https://noobclaw.com/cn/hot-topics/"
+        },
+        {
+          "rank": 4,
+          "title": "21位密码学家成立公钥加密专案组",
+          "metric": "29.9万热度",
+          "tag": "科技AI",
+          "url": "https://noobclaw.com/cn/hot-topics/"
+        },
+        {
+          "rank": 5,
+          "title": "为什么DEI会侵蚀游戏产业",
+          "metric": "29.8万热度",
+          "tag": "文娱",
+          "url": "https://noobclaw.com/cn/hot-topics/"
+        },
+        {
+          "rank": 6,
+          "title": "看许飞厉娜互动我的内心belike",
+          "metric": "29.8万热度",
+          "tag": "文娱",
+          "url": "https://noobclaw.com/cn/hot-topics/"
+        },
+        {
+          "rank": 7,
+          "title": "勇士压哨绝杀快船",
+          "metric": "29.6万热度",
+          "tag": "体育",
+          "url": "https://noobclaw.com/cn/hot-topics/"
+        },
+        {
+          "rank": 8,
+          "title": "Claude API转包争议",
+          "metric": "28.8万热度",
+          "tag": "科技AI",
+          "url": "https://noobclaw.com/cn/hot-topics/"
+        },
+        {
+          "rank": 9,
+          "title": "UP主法令纹女王开拓飞学",
+          "metric": "28.7万热度",
+          "tag": "文娱",
+          "url": "https://noobclaw.com/cn/hot-topics/"
+        },
+        {
+          "rank": 10,
+          "title": "神秘园详解羌塘无人区失踪事件",
+          "metric": "28.5万热度",
+          "tag": "社会民生",
+          "url": "https://noobclaw.com/cn/hot-topics/"
+        }
+      ]
+    },
+    {
+      "platform": "百度",
+      "status": "partial",
+      "snapshot_time": "2026-11-30 16:18 CST",
+      "source_name": "NoobClaw 全网热搜聚合（百度热搜·跨零时最近存档）",
+      "source_url": "https://noobclaw.com/cn/hot-topics/",
+      "note": "跨日标记：采用 11-30 16:18 最近存档；热度为平台原始值（“万”），未换算。",
+      "items": [
+        {
+          "rank": 1,
+          "title": "学生群里敢说教室沉默",
+          "metric": "780.9万",
+          "tag": "社会民生",
+          "url": "https://noobclaw.com/cn/hot-topics/"
+        },
+        {
+          "rank": 2,
+          "title": "暖到离谱 12月全国多地首次热上30℃",
+          "metric": "771.4万",
+          "tag": "社会民生",
+          "url": "https://noobclaw.com/cn/hot-topics/"
+        },
+        {
+          "rank": 3,
+          "title": "“想要一个深圳”为啥在海外火了",
+          "metric": "761.7万",
+          "tag": "社会民生",
+          "url": "https://noobclaw.com/cn/hot-topics/"
+        },
+        {
+          "rank": 4,
+          "title": "外交部介绍金正恩访华有关安排",
+          "metric": "752.1万",
+          "tag": "时政军事",
+          "url": "https://noobclaw.com/cn/hot-topics/"
+        },
+        {
+          "rank": 5,
+          "title": "路人借吴磊自行车拍照未认出本人",
+          "metric": "732.9万",
+          "tag": "文娱",
+          "url": "https://noobclaw.com/cn/hot-topics/"
+        },
+        {
+          "rank": 6,
+          "title": "原声感受“八一”飞行表演队飞抵珠海",
+          "metric": "723.6万",
+          "tag": "时政军事",
+          "url": "https://noobclaw.com/cn/hot-topics/"
+        },
+        {
+          "rank": 7,
+          "title": "曝马斯克黄仁勋等利用漏洞避税",
+          "metric": "714.3万",
+          "tag": "财经",
+          "url": "https://noobclaw.com/cn/hot-topics/"
+        },
+        {
+          "rank": 8,
+          "title": "有人因8年前和物业矛盾被取消offer",
+          "metric": "704.0万",
+          "tag": "社会民生",
+          "url": "https://noobclaw.com/cn/hot-topics/"
+        },
+        {
+          "rank": 9,
+          "title": "A股11月收官：科创50指数本月涨超22%",
+          "metric": "694.4万",
+          "tag": "财经",
+          "url": "https://noobclaw.com/cn/hot-topics/"
+        },
+        {
+          "rank": 10,
+          "title": "歌手毕夏车祸后失忆5个月",
+          "metric": "675.9万",
+          "tag": "文娱",
+          "url": "https://noobclaw.com/cn/hot-topics/"
+        }
+      ]
+    },
+    {
+      "platform": "今日头条",
+      "status": "partial",
+      "snapshot_time": "2026-12-01 01:12 CST",
+      "source_name": "摸摸鱼热榜·今日头条热榜（2分钟前刷新）",
+      "source_url": "https://momoyu.cc/",
+      "note": "名次实时，聚合源不公开热度数值，metric 统一标注“热度未公开”；1 条涉台条目按内容规范未展示。",
+      "items": [
+        {
+          "rank": 1,
+          "title": "一元人民币上的贵州女子已66岁",
+          "metric": "热度未公开",
+          "tag": "社会民生",
+          "url": "https://momoyu.cc/"
+        },
+        {
+          "rank": 2,
+          "title": "外交部介绍金正恩访华安排",
+          "metric": "热度未公开",
+          "tag": "时政军事",
+          "url": "https://momoyu.cc/"
+        },
+        {
+          "rank": 3,
+          "title": "前10月交通运输经济运行总体平稳",
+          "metric": "热度未公开",
+          "tag": "财经",
+          "url": "https://momoyu.cc/"
+        },
+        {
+          "rank": 4,
+          "title": "75万国考弃考背后",
+          "metric": "热度未公开",
+          "tag": "社会民生",
+          "url": "https://momoyu.cc/"
+        },
+        {
+          "rank": 5,
+          "title": "《新闻联播》正在直播",
+          "metric": "热度未公开",
+          "tag": "其他",
+          "url": "https://momoyu.cc/"
+        },
+        {
+          "rank": 6,
+          "title": "2026中国企业500强",
+          "metric": "热度未公开",
+          "tag": "财经",
+          "url": "https://momoyu.cc/"
+        },
+        {
+          "rank": 7,
+          "title": "杜特尔特出庭受审表示不认罪",
+          "metric": "热度未公开",
+          "tag": "时政军事",
+          "url": "https://momoyu.cc/"
+        },
+        {
+          "rank": 10,
+          "title": "A股这轮反弹能持续多久",
+          "metric": "热度未公开",
+          "tag": "财经",
+          "url": "https://momoyu.cc/"
+        },
+        {
+          "rank": 15,
+          "title": "牛市又回来了吗",
+          "metric": "热度未公开",
+          "tag": "财经",
+          "url": "https://momoyu.cc/"
+        },
+        {
+          "rank": 17,
+          "title": "丹水河事件4名主要犯罪嫌疑人被抓",
+          "metric": "热度未公开",
+          "tag": "社会民生",
+          "url": "https://momoyu.cc/"
+        }
+      ]
+    },
+    {
+      "platform": "X",
+      "status": "partial",
+      "snapshot_time": "2026-11-30 05:26 CST",
+      "source_name": "Twittrend 全球趋势（页面时间 06:26 JST，未刷新）",
+      "source_url": "https://twittrend.jp/world/",
+      "note": "X 无官方公开热度榜；Twittrend 全球趋势页自 11-30 06:26 JST 起未再刷新，本期内容与上一期一致，仅作参考。",
+      "items": [
+        {
+          "rank": 1,
+          "title": "GOTY",
+          "metric": "热度未公开",
+          "tag": "其他",
+          "url": "https://twittrend.jp/world/"
+        },
+        {
+          "rank": 2,
+          "title": "GTA 6",
+          "metric": "热度未公开",
+          "tag": "其他",
+          "url": "https://twittrend.jp/world/"
+        },
+        {
+          "rank": 3,
+          "title": "#KohLanta",
+          "metric": "热度未公开",
+          "tag": "文娱",
+          "url": "https://twittrend.jp/world/"
+        },
+        {
+          "rank": 4,
+          "title": "Apple",
+          "metric": "热度未公开",
+          "tag": "科技AI",
+          "url": "https://twittrend.jp/world/"
+        },
+        {
+          "rank": 5,
+          "title": "#TheGameAwards",
+          "metric": "热度未公开",
+          "tag": "文娱",
+          "url": "https://twittrend.jp/world/"
+        },
+        {
+          "rank": 6,
+          "title": "GTA VI",
+          "metric": "热度未公开",
+          "tag": "其他",
+          "url": "https://twittrend.jp/world/"
+        },
+        {
+          "rank": 7,
+          "title": "Astra",
+          "metric": "热度未公开",
+          "tag": "科技AI",
+          "url": "https://twittrend.jp/world/"
+        },
+        {
+          "rank": 8,
+          "title": "#POLSWE",
+          "metric": "热度未公开",
+          "tag": "其他",
+          "url": "https://twittrend.jp/world/"
+        },
+        {
+          "rank": 9,
+          "title": "Pedro Neto",
+          "metric": "热度未公开",
+          "tag": "体育",
+          "url": "https://twittrend.jp/world/"
+        },
+        {
+          "rank": 10,
+          "title": "Crimson Desert",
+          "metric": "热度未公开",
+          "tag": "其他",
+          "url": "https://twittrend.jp/world/"
+        }
+      ]
+    }
+  ],
+  "methodology_notes": [
+    "抓取时间：2026-12-01 01:14—01:26 CST，由「全网热点榜单每日采集」定时任务手动触发执行；target_date 以 Asia/Shanghai 当日为准。",
+    "平台状态均为 partial：七家平台均未取得官方实时接口数据（B站官方接口对自动化访问返回 robots 限制，微博/抖音/百度/知乎/头条官方页需登录态或签名参数），全部经 L2 第三方聚合源获取，名次与热度为聚合快照。",
+    "跨日说明（重要）：抖音、百度、B站 的最近可用存档为 2026-11-30 16:18 CST，当日首轮榜尚未生成，卡片已标注跨日；微博、知乎、今日头条为 12-01 凌晨数据（01:12 / 00:30 / 01:12）；X 的 Twittrend 全球趋势页自 11-30 06:26 JST 起未刷新，内容与上一期一致。跨平台名次与热度不可视为同一时刻对比。",
+    "热度口径相互独立：各平台原始热度字段分别保留（如“1108万热度”“771.4万”“86.3万”），未做任何跨平台相加或归一化后再汇总；跨平台榜排序依据为事件重要度，不代表热度合计。",
+    "降级与被弃用的源：豚榜抖音最新为 11-30 11:00、豚榜百度为 11-30 01:00、豚榜B站为 11-26 13:00，均判定过期未采用；hot.sapi.run 仅有名次无热度值，作为旁证参考未进入榜单；查榜与 resou.vip 当期仍为旧日期快照，同样弃用。",
+    "缺失与规范说明：今日头条与 X 不公开热度数值，metric 统一标注“热度未公开”，未估算填充；知乎与今日头条各有 1 条历史政治/涉台条目按内容规范未展示，名次因此出现缺项，未以其他条目替补。",
+    "去重口径：同一事件在不同平台的标题差异较大（如“中国男篮致歉/加时不敌黎巴嫩”“神舟返回圆满成功/飞船成功着陆”），已在跨平台榜合并为一条并列出覆盖平台，平台卡片保留各自原始标题与名次。",
+    "归档：本期产物同时推送至 GitHub 仓库 allin8888/top10 的 v1/2026-12-01/ 目录，仓库根目录的 v2.4 流水线产物未做任何改动。"
+  ]
+}
