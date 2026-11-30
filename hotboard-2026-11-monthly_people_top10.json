@@ -1,9 +1,9 @@
 {
   "meta": {
-    "version": "2.3",
+    "version": "2.4",
     "mode": "monthly_people_top10",
     "target_date": "2026-11",
-    "generated_at": "2026-11-30T23:30:03+08:00",
+    "generated_at": "2026-11-30T23:49:05+08:00",
     "active_platforms": [
       "微博",
       "抖音",
@@ -16,7 +16,7 @@
       "X"
     ],
     "unavailable_platforms": [],
-    "pipeline_version": "2.3",
+    "pipeline_version": "2.4",
     "view_mode": "monthly_people_top10",
     "source": "auto search+verify via WebSearch/WebFetch on 9 platforms"
   },

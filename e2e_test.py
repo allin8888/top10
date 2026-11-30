@@ -54,7 +54,7 @@ def main():
                 rec("分类筛选后行数收缩", p.locator("#tableBody tr:not(.empty-row)").count() >= 0, "ok")
                 fb.nth(0).click()
 
-            # v2.3：实时搜索与关注词订阅已取消
+            # 自 v2.3 起：实时搜索与关注词订阅已取消（v2.4 沿用）
             rec("实时搜索控件已移除", p.locator("#search").count() == 0)
             rec("关注词控件已移除", p.locator("#watchInput").count() == 0)
             rec("口径审计区已移除", p.locator("#notes").count() == 0)

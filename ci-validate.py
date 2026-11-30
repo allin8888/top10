@@ -4,8 +4,11 @@
 由 .github/workflows/validate.yml 在 push/PR 时调用。
 用法：python ci-validate.py   （cwd = 仓库根目录）
 """
-import os, sys, re, json, glob
+import os, sys, re, json, glob, datetime
 from html.parser import HTMLParser
+
+# v2.4：与 pipeline/config.py 的 HISTORY_INDEX_MAX_DAYS 保持一致（CI 自包含，不 import 工作区 config）
+HISTORY_INDEX_MAX_DAYS = 30
 
 ROOT = os.getcwd()
 PASS, FAIL = [], []
@@ -48,6 +51,17 @@ def validate_html(h, d, require_intel):
         try: check(json.loads(m.group(1)) == d, "内嵌 JSON 与交付一致")
         except Exception as e: check(False, "内嵌 JSON 可解析", str(e))
     if require_intel:
+        mh = re.search(r'<script type="application/json" id="hbHistory">(.*?)</script>', h, re.S)
+        check(bool(mh), "历史索引内嵌存在")
+        if mh:
+            try:
+                hidx = json.loads(mh.group(1))
+                check(len(hidx) <= HISTORY_INDEX_MAX_DAYS, "内嵌历史索引 ≤ 上限",
+                      "%d/%d" % (len(hidx), HISTORY_INDEX_MAX_DAYS))
+                check(hidx == (d.get("intelligence") or {}).get("history_index", {}),
+                      "内嵌历史索引与 JSON 一致")
+            except Exception as e:
+                check(False, "内嵌历史索引可解析", str(e))
         check(h.count("data-tab=") == 3, "三标签页")
         check(h.count("<th>") == 6, "六列表头")
         check("min-width:840px" not in h, "移动端无强制横向滚动")
@@ -72,13 +86,20 @@ def main():
     check(list(d.keys())[:7] == ["meta","summary","cross_platform_highlights","daily_people_top10",
                                 "monthly_people_top10","platform_boards","methodology_notes"], "契约七段齐全")
     check(d["meta"]["target_date"] == date and d["meta"]["mode"] == "daily_events", "meta 日期/模式")
-    check(d["meta"].get("version") == "2.3" and d["meta"].get("pipeline_version") == "2.3"
-          and d["meta"].get("view_mode") == "unified_hotboard", "meta v2.3 契约统一")
+    check(d["meta"].get("version") == "2.4" and d["meta"].get("pipeline_version") == "2.4"
+          and d["meta"].get("view_mode") == "unified_hotboard", "meta v2.4 契约统一")
     check(len(d["summary"]["headline"]) <= 60, "headline≤60")
     check(len(d["platform_boards"]) == 9, "9 平台")
     check({"快手", "腾讯新闻"}.issubset({b["platform"] for b in d["platform_boards"]}), "新增双平台在场")
     check(not any("合计" in mm["metric"] or "总计" in mm["metric"]
                   for x in d["cross_platform_highlights"] for mm in x["raw_metrics"]), "无跨平台热度相加")
+    check(d["meta"].get("history_window_days") == HISTORY_INDEX_MAX_DAYS, "history_window_days 上限",
+          str(d["meta"].get("history_window_days")))
+    hi = (d.get("intelligence") or {}).get("history_index") or {}
+    check(len(hi) <= HISTORY_INDEX_MAX_DAYS, "history_index 条数 ≤ 上限",
+          "%d/%d" % (len(hi), HISTORY_INDEX_MAX_DAYS))
+    lo = (datetime.date.fromisoformat(date) - datetime.timedelta(days=HISTORY_INDEX_MAX_DAYS - 1)).isoformat()
+    check(not [k for k in hi if not (lo <= k <= date)], "history_index 日期在窗口内")
     h = open(os.path.join(ROOT, "hotboard-%s.html" % date), encoding="utf-8").read()
     validate_html(h, d, require_intel=True)
     idx = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
