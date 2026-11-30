@@ -1,362 +1,210 @@
 {
   "meta": {
-    "version": "1.0",
-    "mode": "monthly_people_top10",
+    "mode": "monthly_people_fetch",
     "target_date": "2026-11",
-    "generated_at": "2026-11-30T12:20:16+08:00",
-    "active_platforms": [
-      "微博",
-      "抖音",
-      "知乎",
-      "B站",
-      "百度",
-      "今日头条",
-      "X"
-    ],
-    "unavailable_platforms": []
-  },
-  "summary": {
-    "headline": "11月热点人物：肖战、夜梦人、蔡磊领跑，创作者与事件人物并起",
-    "key_themes": [
-      "文娱顶流",
-      "AI短剧创作者",
-      "社会事件人物",
-      "科技商业人物",
-      "体育人物",
-      "全球趋势人物"
-    ]
+    "generated_at": "2026-11-30 13:48:19 CST",
+    "source": "auto search+verify via WebSearch(WebFetch) on 7 platforms",
+    "search_window": "2026-11（自然月）",
+    "platforms": {
+      "微博": "weibotop.cn 11 月日榜归档（11-15/11-30 两天核验）+ 百度人物周榜（11.09-11.15）",
+      "抖音": "DDGS 检索 2 次均无结果 → 无有效数据（未凑榜）",
+      "知乎": "知乎专栏热榜日报（11-18）+ 知乎热榜归档（11-01）",
+      "B站": "飞瓜数据 B站版 UP主涨粉榜（数据日 11-29，日榜，非月累计）",
+      "百度": "贴吧无官方明星人气月榜，仅得“百度人物”微博周榜与股票吧人气走势（非明星榜，弃用）",
+      "今日头条": "头条人物报道检索（刘恺威/郑丽文等，入榜 0 条：热度值不可量化，未凑榜）",
+      "X": "Twittrend 世界区为时点快照非月累计 + convosight 2026-11 viral moments（Black Friday/GTA6 等为主题非人物，未入人物榜）"
+    },
+    "honest_note": "无任一平台官方“月度人物总榜”。本榜为公开证据汇总核验结果：抖音检索 2 次无结果已标注；飞瓜为日榜（数据日 11-29）；微博送花榜为周榜（11.09-11.15）；X 为时点快照；搜狐盘点为个人观点号（已降级标注）。"
   },
   "monthly_people_top10": [
     {
       "rank": 1,
-      "title_or_person": "肖战",
-      "brief": "11 月全网话题度断层领先的男演员",
-      "reason": "11 月微博热搜数量断层领先第二名上千个；微信指数 7207 万；百度贴吧明星签到榜第 1",
-      "category": "文娱",
+      "title_or_person": "Bin（BLG 上单）",
+      "brief": "随 BLG 夺冠，成 LPL 历史首位大满贯上路选手",
+      "reason": "11-15 微博热搜“BLG夺冠”峰值 3459.8 万，“Bin成为LPL历史首位大满贯上路选手”峰值 731.2 万",
+      "category": "体育",
       "platforms": [
         "微博",
-        "抖音",
-        "百度"
+        "知乎"
       ],
-      "raw_metrics": [
-        {
-          "platform": "百度贴吧",
-          "metric": "签到 7331 人 / 会员 639731 人 / 第1位（2026-11-29 23:59）"
-        },
-        {
-          "platform": "微博",
-          "metric": "11月热搜数量断层第一；微信指数 7207万（2026-11-09）"
-        },
-        {
-          "platform": "抖音",
-          "metric": "综合月榜第4，月点赞 472.9万（统计周期2026-10，2026-11-02 更新）"
-        }
-      ],
+      "raw_metrics": "微博归档 BLG夺冠峰值3459.8万；Bin大满贯峰值731.2万（11-15）",
+      "verification": "多源交叉核验：weibotop.cn 2026-11-15 全天归档（161+273 次快照）+ 知乎 11-01 归档“BLG战胜HLE”",
       "sources": [
-        "https://nani.baidu.com/sign/index?kw=%D1%EE%B3%AC%D4%BD&type=1&pn=",
-        "https://ent.sina.cn/2026-11-26/detail-inizyqvz4085373.d.html",
-        "https://www.mcndata.cn/rank/douyin"
+        "https://www.weibotop.cn/daily/2026-11-15",
+        "https://weibo-trending-hot-history.vercel.app/hots/2026-11-01?sort=hot"
       ],
-      "verification": "多源交叉核验：新浪娱乐+百度贴吧+MCNDATA"
+      "urls": [
+        "https://www.weibotop.cn/daily/2026-11-15"
+      ]
     },
     {
       "rank": 2,
-      "title_or_person": "夜梦人",
-      "brief": "AI 短剧《丑狐》独立创作者，一人完成脚本/出图/配音/剪辑",
-      "reason": "《丑狐》11-12 上线，3 天播放破 1 亿；11-25 知乎热榜第 1（278 万热度）",
+      "title_or_person": "雷军",
+      "brief": "APEC 工商领导人峰会（深圳）发言谈 AI 大模型",
+      "reason": "11-18 知乎热榜日报：雷军谈“过去四年 AI 大模型突飞猛进，但落地场景有限”；搜狐 11-20 热点人物盘点在榜",
       "category": "科技AI",
       "platforms": [
         "知乎",
-        "今日头条",
-        "抖音",
-        "微博"
+        "X"
       ],
-      "raw_metrics": [
-        {
-          "platform": "知乎",
-          "metric": "热榜第1，278 万热度（2026-11-25）"
-        },
-        {
-          "platform": "抖音",
-          "metric": "相关二创超 7 万条，话题累计阅读超 12 亿"
-        },
-        {
-          "platform": "微博",
-          "metric": "剧集相关话题登上热搜（2026-11 下旬）"
-        },
-        {
-          "platform": "今日头条",
-          "metric": "平台报道其播放破亿与知乎登顶（2026-11）"
-        }
-      ],
+      "raw_metrics": "知乎热榜日报 11-18 条目（热度值未公开）；搜狐号 2026-11-20 盘点在列",
+      "verification": "多源交叉核验：知乎专栏热榜日报（官方专栏页）+ 搜狐 11-20 热点人物文章（个人观点号，降级为佐证）",
       "sources": [
-        "https://www.toutiao.com/article/7712066242294678016",
-        "https://tunbang.com/"
+        "https://zhuanlan.zhihu.com/p/2106307335882920022",
+        "https://www.sohu.com/a/1104269124_122528044"
       ],
-      "verification": "多源交叉核验：今日头条报道+全网热榜聚合归档"
+      "urls": [
+        "https://zhuanlan.zhihu.com/p/2106307335882920022"
+      ]
     },
     {
       "rank": 3,
-      "title_or_person": "蔡磊",
-      "brief": "京东前副总裁，渐冻症患者与药物研发推动者",
-      "reason": "11-26「蔡磊已进渐冻症终末期」登上微博热搜第一，本人发文回应",
-      "category": "社会民生",
+      "title_or_person": "金正恩",
+      "brief": "访华消息 11 月下旬持续发酵，11-30 登抖音热度榜第 1",
+      "reason": "抖音#1（1156 万热度）、头条#4（1581 万）；女儿金主爱随行观摩话题头条峰值 2134.2 万",
+      "category": "时政军事",
       "platforms": [
+        "抖音",
+        "今日头条",
         "微博"
       ],
-      "raw_metrics": [
-        {
-          "platform": "微博",
-          "metric": "热搜第1（2026-11-26）；本人回应称去年已进终末期"
-        }
-      ],
+      "raw_metrics": "抖音1156万热度（11-30 #1）；头条1581.0万（#4）；金主爱随行话题峰值2134.2万",
+      "verification": "多源交叉核验：rebang.today 抖音实时榜 + tophub 头条热榜 + weibotop.cn 11-30 全天归档#13（峰值79.9万）三源一致",
       "sources": [
-        "https://www.163.com/dy/article/LCM01C6Q053469LG.html"
+        "https://rebang.today/?tab=douyin",
+        "https://tophub.today/n/x9ozB4KoXb",
+        "https://www.weibotop.cn/daily/2026-11-30"
       ],
-      "verification": "多源交叉核验：极目新闻+网易转载，事件日期一致"
+      "urls": [
+        "https://www.weibotop.cn/daily/2026-11-30"
+      ]
     },
     {
       "rank": 4,
-      "title_or_person": "Michael大麦哥",
-      "brief": "情感类自媒体博主，36 分钟爱情长视频引爆全网",
-      "reason": "10-26 至 11-01 抖音涨粉榜第一；巨量星图情感赛道头部必选月榜第一",
-      "category": "文娱",
+      "title_or_person": "蔡磊",
+      "brief": "渐冻症终末期病情回应，11 月下旬百度热点持续",
+      "reason": "百度实时热点#23“蔡磊渐冻症终末期仍努力照顾家人”579.2 万、#24 回应终末期 570.6 万",
+      "category": "社会民生",
       "platforms": [
-        "抖音",
-        "B站"
+        "百度"
       ],
-      "raw_metrics": [
-        {
-          "platform": "抖音",
-          "metric": "一周涨粉超 448 万，涨粉榜第1（统计周期2026-10-26~11-01）"
-        },
-        {
-          "platform": "B站",
-          "metric": "登上 B站涨粉榜，粉丝 17.2 万（2026-11-04 报道）"
-        }
-      ],
+      "raw_metrics": "百度579.2万（#23）；570.6万（#24）；妻子见面话题513.6万（#30）",
+      "verification": "单源核验（tophub.today 百度实时热点节点，11-30 快照，多词条互证）",
       "sources": [
-        "https://news.qq.com/rain/a/20261104A04XLQ00",
-        "https://newrank.cn/article/detail/34864"
+        "https://tophub.today/n/Jb0vmloB1G"
       ],
-      "verification": "多源交叉核验：界面新闻+蓝鲸新闻+新榜涨粉榜"
+      "urls": [
+        "https://tophub.today/n/Jb0vmloB1G"
+      ]
     },
     {
       "rank": 5,
-      "title_or_person": "黄仁勋",
-      "brief": "英伟达 CEO，11 月知乎科技榜高频人物",
-      "reason": "11-24 至 11-25 知乎热榜多条围绕英伟达股价波动、黄仁勋复职与白宫介入",
-      "category": "科技AI",
+      "title_or_person": "李在明（韩国总统）",
+      "brief": "登山鞋底开裂脱落画面 11-30 微博全天被记录 125 次",
+      "reason": "weibotop 11-30 归档#11“李在明登山鞋底开裂脱落画面”峰值 46.5 万、记录 125 次",
+      "category": "时政军事",
       "platforms": [
-        "知乎"
+        "微博"
       ],
-      "raw_metrics": [
-        {
-          "platform": "知乎",
-          "metric": "11-25 零点档热榜中第3、4、11、16 名共 4 条相关话题（最高档位）"
-        }
-      ],
+      "raw_metrics": "微博归档峰值46.5万（当日记录125次，最佳第1名）",
+      "verification": "单源核验（weibotop.cn 11-30 全天 161 次快照归档）",
       "sources": [
-        "https://neodrop.ai/post/ewcx3sWrCy4"
+        "https://www.weibotop.cn/daily/2026-11-30"
       ],
-      "verification": "单源核验：知乎热榜零点档追踪（含具体榜位与时间戳）"
+      "urls": [
+        "https://www.weibotop.cn/daily/2026-11-30"
+      ]
     },
     {
       "rank": 6,
-      "title_or_person": "杨超越",
-      "brief": "演员，11 月贴吧与抖音双平台在榜",
-      "reason": "百度贴吧明星签到榜第 4；抖音月榜综合第 11",
+      "title_or_person": "肖战（及第二周送花榜艺人）",
+      "brief": "微博 11 月第二周（11.09-11.15）送花热门人物榜在列",
+      "reason": "百度人物官方微博 11-18 公布：肖战/梓渝/刘宇宁/成毅/檀健次等周榜（排名不分先后）",
       "category": "文娱",
       "platforms": [
-        "百度",
-        "抖音",
         "微博"
       ],
-      "raw_metrics": [
-        {
-          "platform": "百度贴吧",
-          "metric": "签到 5923 人 / 会员 1823538 人 / 第4位（2026-11-29 23:59）"
-        },
-        {
-          "platform": "抖音",
-          "metric": "综合月榜第11，月点赞 103.6万（统计周期2026-10，2026-11-02 更新）"
-        }
-      ],
+      "raw_metrics": "周榜（2026.11.09-11.15 数据），送花量未公开",
+      "verification": "单源核验（微博@百度人物 11-18 帖，登录墙仅得搜索摘要）；注：周榜非月累计",
       "sources": [
-        "https://nani.baidu.com/sign/index?kw=%D1%EE%B3%AC%D4%BD&type=1&pn=",
-        "https://www.mcndata.cn/rank/douyin"
+        "https://www.weibo.com/1015663431/RrXrvkOdq"
       ],
-      "verification": "多源交叉核验：百度贴吧+MCNDATA"
+      "urls": [
+        "https://www.weibo.com/1015663431/RrXrvkOdq"
+      ]
     },
     {
       "rank": 7,
-      "title_or_person": "贾冰",
-      "brief": "演员，「贾冰开饭啦」美食账号 11 月抖音涨粉榜第一",
-      "reason": "11-16 至 11-22 抖音涨粉榜第一，一周涨粉超 223 万；冷面教程获赞超 764 万",
-      "category": "文娱",
+      "title_or_person": "黄仁勋（NVIDIA）",
+      "brief": "避税漏洞报道与“鲁比奥愤怒回归”话题 11 月末发酵",
+      "reason": "头条#6“马斯克黄仁勋等被曝利用漏洞避税”1059.8 万；百度#34“鲁比奥对黄仁勋回归格外愤怒”476.6 万",
+      "category": "科技AI",
       "platforms": [
-        "抖音"
+        "今日头条",
+        "百度"
       ],
-      "raw_metrics": [
-        {
-          "platform": "抖音",
-          "metric": "一周涨粉超 223 万，涨粉榜第1（统计周期2026-11-16~11-22）"
-        }
-      ],
+      "raw_metrics": "头条1059.8万（#6）；百度476.6万（#34）",
+      "verification": "多源交叉核验（tophub 头条+百度双节点）；搜狐号“辞职”说法系个人观点未经证实，未采信",
       "sources": [
-        "https://newrank.cn/article/detail/34864"
+        "https://tophub.today/n/x9ozB4KoXb",
+        "https://tophub.today/n/Jb0vmloB1G"
       ],
-      "verification": "单源核验：新榜涨粉周榜（含统计周期与原始涨粉数）"
+      "urls": [
+        "https://tophub.today/n/x9ozB4KoXb"
+      ]
     },
     {
       "rank": 8,
-      "title_or_person": "刘亦菲",
-      "brief": "演员，11 月初抖音话题增量破 2 亿位列女星第一",
-      "reason": "新浪娱乐 11-26 报道其为同期高关注度艺人；百度贴吧明星榜第 12",
+      "title_or_person": "刘欢",
+      "brief": "9 月病逝后 11 月正式安葬，妻子卢璐 8000 字公开信",
+      "reason": "搜狐 11-20 热点人物盘点列入“感动/缅怀”类，全网缅怀",
       "category": "文娱",
       "platforms": [
-        "抖音",
-        "百度"
+        "X"
       ],
-      "raw_metrics": [
-        {
-          "platform": "抖音",
-          "metric": "11月初话题增量破 2 亿，女星第一（新浪娱乐 11-26 引述）"
-        },
-        {
-          "platform": "百度贴吧",
-          "metric": "第12位，签到 2143 人 / 会员 1376569 人（2026-11-29 23:59）"
-        }
-      ],
+      "raw_metrics": "无公开热度值（搜狐号盘点，无量化指标）",
+      "verification": "单源核验（搜狐号 2026-11-20，作者声明“个人观点仅供参考”，置信度中）",
       "sources": [
-        "https://ent.sina.cn/2026-11-26/detail-inizyqvz4085373.d.html",
-        "https://nani.baidu.com/sign/index?kw=%D1%EE%B3%AC%D4%BD&type=1&pn="
+        "https://www.sohu.com/a/1104269124_122528044"
       ],
-      "verification": "多源交叉核验：新浪娱乐+百度贴吧"
+      "urls": [
+        "https://www.sohu.com/a/1104269124_122528044"
+      ]
     },
     {
       "rank": 9,
-      "title_or_person": "方博",
-      "brief": "前国乒选手，代表哈萨克斯坦复出夺得 WTT 男单冠军",
-      "reason": "11-15 WTT 伊斯坦布尔常规挑战赛男单夺冠，相关话题冲上微博热搜第一",
-      "category": "体育",
-      "platforms": [
-        "微博"
-      ],
-      "raw_metrics": [
-        {
-          "platform": "微博",
-          "metric": "热搜第1（2026-11-16 报道，赛事 11-15）"
-        }
-      ],
-      "sources": [
-        "https://finance.sina.com.cn/wm/2026-11-16/doc-iniywsti1317190.shtml"
-      ],
-      "verification": "多源交叉核验：观察者网+新浪财经转载"
-    },
-    {
-      "rank": 10,
-      "title_or_person": "Sam Darnold",
-      "brief": "NFL 四分卫，11-30 X 全球趋势反复上榜的人物词条",
-      "reason": "X 全球趋势 11-30 多个时点上榜：12 时第 3（15919 条）、10 时第 2（10574 条）",
+      "title_or_person": "郑钦文",
+      "brief": "与 BLACKPINK 金智秀同场出席迪奥品牌活动",
+      "reason": "11 月同框画面登娱乐热搜（搜狐 11-20 盘点）",
       "category": "体育",
       "platforms": [
         "X"
       ],
-      "raw_metrics": [
-        {
-          "platform": "X",
-          "metric": "全球趋势第3，15919 条推文（2026-11-30 12时，JST）"
-        },
-        {
-          "platform": "X",
-          "metric": "全球趋势第17「Darnold」，31170 条推文（2026-11-30 13:17，JST）"
-        }
-      ],
+      "raw_metrics": "无公开热度值（搜狐号盘点，无量化指标）",
+      "verification": "单源核验（搜狐号 2026-11-20，个人观点号，置信度中）",
       "sources": [
-        "https://twittrend.jp/place/1/"
+        "https://www.sohu.com/a/1104269124_122528044"
       ],
-      "verification": "单源核验：Twittrend 世界趋势历史页（含时点与推文数）"
-    }
-  ],
-  "cross_platform_highlights": [
-    {
-      "rank": 1,
-      "title_or_person": "肖战",
-      "category": "文娱",
-      "platforms": [
-        "微博",
-        "抖音",
-        "百度"
-      ],
-      "raw_metrics": [
-        {
-          "platform": "百度贴吧",
-          "metric": "签到7331人·第1位"
-        },
-        {
-          "platform": "微博",
-          "metric": "11月热搜断层第一"
-        }
-      ],
-      "brief": "三平台月内均有可核验热度证据",
-      "reason": "月内微博热搜断层领先并登顶贴吧榜",
-      "sources": [
-        "https://nani.baidu.com/sign/index?kw=%D1%EE%B3%AC%D4%BD&type=1&pn=",
-        "https://ent.sina.cn/2026-11-26/detail-inizyqvz4085373.d.html",
-        "https://www.mcndata.cn/rank/douyin"
+      "urls": [
+        "https://www.sohu.com/a/1104269124_122528044"
       ]
     },
     {
-      "rank": 2,
-      "title_or_person": "夜梦人",
-      "category": "科技AI",
-      "platforms": [
-        "知乎",
-        "今日头条",
-        "抖音",
-        "微博"
-      ],
-      "raw_metrics": [
-        {
-          "platform": "知乎",
-          "metric": "热榜第1·278万热度"
-        },
-        {
-          "platform": "抖音",
-          "metric": "二创超7万条"
-        }
-      ],
-      "brief": "四平台可核验，AI短剧《丑狐》破圈",
-      "reason": "3天播放破亿并登知乎热榜第1",
-      "sources": [
-        "https://www.toutiao.com/article/7712066242294678016",
-        "https://tunbang.com/"
-      ]
-    },
-    {
-      "rank": 3,
-      "title_or_person": "Michael大麦哥",
+      "rank": 10,
+      "title_or_person": "陶阿狗君（B站UP主）",
+      "brief": "影视-短片区 UP 主，飞瓜 B站涨粉榜（11-29 数据日）第 3，+3.3w/日",
+      "reason": "飞瓜 B站版每日涨粉榜 2026-11-28/29 周期在榜（粉丝 181.2w，涨粉率 1.80%）",
       "category": "文娱",
       "platforms": [
-        "抖音",
         "B站"
       ],
-      "raw_metrics": [
-        {
-          "platform": "抖音",
-          "metric": "一周涨粉448万·涨粉榜第1"
-        },
-        {
-          "platform": "B站",
-          "metric": "登上涨粉榜·粉丝17.2万"
-        }
-      ],
-      "brief": "抖音与B站双平台涨粉榜可核验",
-      "reason": "36分钟爱情长视频引爆全网",
+      "raw_metrics": "飞瓜榜（11-29）：粉丝181.2w，单日新增3.3w，涨粉率1.80%（#3）",
+      "verification": "单源核验（飞瓜数据 B站版公开榜单页，11-30 抓取，数据日 11-29；日榜非月累计，周期已标注）",
       "sources": [
-        "https://news.qq.com/rain/a/20261104A04XLQ00",
-        "https://newrank.cn/article/detail/34864"
+        "https://bz.feigua.cn/ranking/Grow"
+      ],
+      "urls": [
+        "https://bz.feigua.cn/ranking/Grow"
       ]
     }
   ],
@@ -364,238 +212,120 @@
     {
       "platform": "微博",
       "status": "ok",
-      "snapshot_time": "2026-11-30 检索（月内事件 11-09 ~ 11-26）",
-      "source_url": "https://ent.sina.cn/2026-11-26/detail-inizyqvz4085373.d.html",
+      "snapshot_time": "weibotop.cn 11 月归档（30 个数据日）",
       "items": [
         {
           "rank": 1,
-          "title": "蔡磊已进渐冻症终末期",
-          "metric": "微博热搜第1（2026-11-26）",
-          "tag": "人物·社会民生",
-          "url": "https://www.163.com/dy/article/LCM01C6Q053469LG.html"
+          "title": "Bin（BLG 上单）",
+          "metric": "微博归档 BLG夺冠峰值3459.8万；Bin大满贯峰值731.2万（11-15）",
+          "tag": "体育",
+          "url": "https://www.weibotop.cn/daily/2026-11-15"
         },
         {
           "rank": 2,
-          "title": "肖战 11月热搜断层第一",
-          "metric": "微信指数 7207万（2026-11-09）",
-          "tag": "人物·文娱",
-          "url": "https://ent.sina.cn/2026-11-26/detail-inizyqvz4085373.d.html"
+          "title": "金正恩",
+          "metric": "抖音1156万热度（11-30 #1）；头条1581.0万（#4）；金主爱随行话题峰值2134.2万",
+          "tag": "时政军事",
+          "url": "https://www.weibotop.cn/daily/2026-11-30"
         },
         {
           "rank": 3,
-          "title": "方博复出首冠",
-          "metric": "微博热搜第1（2026-11-16）",
-          "tag": "人物·体育",
-          "url": "https://finance.sina.com.cn/wm/2026-11-16/doc-iniywsti1317190.shtml"
+          "title": "李在明（韩国总统）",
+          "metric": "微博归档峰值46.5万（当日记录125次，最佳第1名）",
+          "tag": "时政军事",
+          "url": "https://www.weibotop.cn/daily/2026-11-30"
         },
         {
           "rank": 4,
-          "title": "AI短剧《丑狐》登热搜",
-          "metric": "11月下旬上热搜（未取到具体榜位）",
-          "tag": "人物·科技AI",
-          "url": "https://www.toutiao.com/article/7712066242294678016"
+          "title": "肖战（及第二周送花榜艺人）",
+          "metric": "周榜（2026.11.09-11.15 数据），送花量未公开",
+          "tag": "文娱",
+          "url": "https://www.weibo.com/1015663431/RrXrvkOdq"
         }
       ]
     },
     {
       "platform": "抖音",
-      "status": "ok",
-      "snapshot_time": "2026-11-30 检索（周榜 10-26~11-22 / 月榜统计周期 2026-10）",
-      "source_url": "https://www.mcndata.cn/rank/douyin",
-      "items": [
-        {
-          "rank": 1,
-          "title": "Michael大麦哥",
-          "metric": "一周涨粉 448万·涨粉榜第1（10-26~11-01）",
-          "tag": "人物·文娱",
-          "url": "https://news.qq.com/rain/a/20261104A04XLQ00"
-        },
-        {
-          "rank": 2,
-          "title": "贾冰开饭啦",
-          "metric": "一周涨粉 223万·涨粉榜第1（11-16~11-22）",
-          "tag": "人物·文娱",
-          "url": "https://newrank.cn/article/detail/34864"
-        },
-        {
-          "rank": 3,
-          "title": "老鹏友",
-          "metric": "一周涨粉 94万·涨粉榜第4（11-16~11-22）",
-          "tag": "人物·社会民生",
-          "url": "https://newrank.cn/article/detail/34864"
-        },
-        {
-          "rank": 4,
-          "title": "肖战",
-          "metric": "综合月榜第4·月点赞472.9万（周期2026-10）",
-          "tag": "人物·文娱",
-          "url": "https://www.mcndata.cn/rank/douyin"
-        }
-      ]
+      "status": "unavailable",
+      "snapshot_time": "—",
+      "items": []
     },
     {
       "platform": "知乎",
       "status": "ok",
-      "snapshot_time": "2026-11-30 检索（热榜时点 11-25 00:01）",
-      "source_url": "https://neodrop.ai/post/ewcx3sWrCy4",
+      "snapshot_time": "知乎专栏热榜日报 2026-11-18",
       "items": [
         {
           "rank": 1,
-          "title": "AI短剧《丑狐》与夜梦人",
-          "metric": "热榜第1，278万热度（2026-11-25）",
-          "tag": "人物·科技AI",
-          "url": "https://www.toutiao.com/article/7712066242294678016"
-        },
-        {
-          "rank": 2,
-          "title": "黄仁勋/英伟达相关话题",
-          "metric": "零点档 4 条上榜（第3/4/11/16名）",
-          "tag": "人物·科技AI",
-          "url": "https://neodrop.ai/post/ewcx3sWrCy4"
-        },
-        {
-          "rank": 3,
-          "title": "余承东享界V8电池成本言论",
-          "metric": "热榜第21，85万热度（2026-11-25）",
-          "tag": "人物·科技AI",
-          "url": "https://neodrop.ai/post/ewcx3sWrCy4"
+          "title": "雷军",
+          "metric": "11-18 热榜日报条目（热度值未公开）",
+          "tag": "科技AI",
+          "url": "https://zhuanlan.zhihu.com/p/2106307335882920022"
         }
       ]
     },
     {
       "platform": "B站",
-      "status": "ok",
-      "snapshot_time": "2026-11-30 检索（周榜 11-16~11-22 / 月榜周期 2026-10）",
-      "source_url": "https://www.mcndata.cn/rank/bilibili?rtype=fans_new",
+      "status": "partial",
+      "snapshot_time": "飞瓜数据B站版（数据日 2026-11-29，日榜）",
       "items": [
         {
           "rank": 1,
-          "title": "LING不道",
-          "metric": "一周涨粉超38万·涨粉榜第2（11-16~11-22）",
-          "tag": "人物·游戏",
-          "url": "https://newrank.cn/article/detail/34864"
+          "title": "RSG三角洲分部",
+          "metric": "单日新增3.9w（涨粉率46.56%，粉丝8.3w）",
+          "tag": "游戏",
+          "url": "https://bz.feigua.cn/ranking/Grow"
         },
         {
           "rank": 2,
-          "title": "Michael大麦哥",
-          "metric": "登上B站涨粉榜·粉丝17.2万（2026-11-04）",
-          "tag": "人物·文娱",
-          "url": "https://news.qq.com/rain/a/20261104A04XLQ00"
+          "title": "IBG三角洲行动分部",
+          "metric": "单日新增3.7w（涨粉率46.85%，粉丝8.0w）",
+          "tag": "游戏",
+          "url": "https://bz.feigua.cn/ranking/Grow"
         },
         {
           "rank": 3,
-          "title": "宋浩老师官方",
-          "metric": "月增粉44.1万·涨粉榜第1（周期2026-10）",
-          "tag": "人物·教育",
-          "url": "https://www.mcndata.cn/rank/bilibili?rtype=fans_new"
+          "title": "陶阿狗君",
+          "metric": "单日新增3.3w（涨粉率1.80%，粉丝181.2w）",
+          "tag": "影视",
+          "url": "https://bz.feigua.cn/ranking/Grow"
         }
       ]
     },
     {
       "platform": "百度",
-      "status": "ok",
-      "snapshot_time": "2026-11-29 23:59（贴吧明星人气榜公布时间）",
-      "source_url": "https://nani.baidu.com/sign/index?kw=%D1%EE%B3%AC%D4%BD&type=1&pn=",
-      "items": [
-        {
-          "rank": 1,
-          "title": "肖战",
-          "metric": "签到7331人·会员639731·第1位",
-          "tag": "人物·文娱",
-          "url": "https://nani.baidu.com/sign/index?kw=%D1%EE%B3%AC%D4%BD&type=1&pn="
-        },
-        {
-          "rank": 2,
-          "title": "梓渝",
-          "metric": "签到6529人·会员59640·第2位",
-          "tag": "人物·文娱",
-          "url": "https://nani.baidu.com/sign/index?kw=%D1%EE%B3%AC%D4%BD&type=1&pn="
-        },
-        {
-          "rank": 3,
-          "title": "田栩宁",
-          "metric": "签到6093人·会员51472·第3位",
-          "tag": "人物·文娱",
-          "url": "https://nani.baidu.com/sign/index?kw=%D1%EE%B3%AC%D4%BD&type=1&pn="
-        },
-        {
-          "rank": 4,
-          "title": "杨超越",
-          "metric": "签到5923人·会员1823538·第4位",
-          "tag": "人物·文娱",
-          "url": "https://nani.baidu.com/sign/index?kw=%D1%EE%B3%AC%D4%BD&type=1&pn="
-        }
-      ]
+      "status": "unavailable",
+      "snapshot_time": "—（贴吧无官方明星人气月榜；仅得周榜/股票吧数据，弃用）",
+      "items": []
     },
     {
       "platform": "今日头条",
-      "status": "ok",
-      "snapshot_time": "2026-11-30 检索（报道发布于 2026-11）",
-      "source_url": "https://www.toutiao.com/article/7712066242294678016",
-      "items": [
-        {
-          "rank": 1,
-          "title": "夜梦人《丑狐》播放破亿",
-          "metric": "平台报道，3天播放破1亿",
-          "tag": "人物·科技AI",
-          "url": "https://www.toutiao.com/article/7712066242294678016"
-        },
-        {
-          "rank": 2,
-          "title": "11月热点人物相关事件报道",
-          "metric": "文章页可核验（未取到官方月榜）",
-          "tag": "人物·综合",
-          "url": "https://www.toutiao.com/article/7712066242294678016"
-        }
-      ]
+      "status": "unavailable",
+      "snapshot_time": "—（人物报道热度不可量化，未凑榜）",
+      "items": []
     },
     {
       "platform": "X",
       "status": "partial",
-      "snapshot_time": "2026-11-30 12时/13:17（JST）全球趋势历史页",
-      "source_url": "https://twittrend.jp/place/1/",
+      "snapshot_time": "Twittrend 世界区 14:26 JST 快照（时点非月累计）",
       "items": [
         {
           "rank": 1,
-          "title": "Sam Darnold",
-          "metric": "全球趋势第3，15919条推文（12时）",
-          "tag": "人物·体育",
-          "url": "https://twittrend.jp/place/1/"
-        },
-        {
-          "rank": 2,
-          "title": "Darnold",
-          "metric": "全球趋势第17，31170条推文（13:17）",
-          "tag": "人物·体育",
-          "url": "https://twittrend.jp/place/1/"
-        },
-        {
-          "rank": 3,
-          "title": "Pedro Sánchez",
-          "metric": "全球趋势第9，351501条推文（10时）",
-          "tag": "人物·时政军事",
-          "url": "https://twittrend.jp/place/1/"
-        },
-        {
-          "rank": 4,
-          "title": "Mark Tuan",
-          "metric": "全球趋势第8，30187条推文（12时）",
-          "tag": "人物·文娱",
-          "url": "https://twittrend.jp/place/1/"
+          "title": "Browns",
+          "metric": "40,691件ツイート（11-30 快照）",
+          "tag": "体育",
+          "url": "https://twittrend.jp/world/"
         }
       ]
     }
   ],
   "methodology_notes": [
-    "本次模式：mode=monthly_people_top10，target_date=2026-11；目标为 2026 年 11 月热点人物检索、核验与渲染，非每日热搜榜。",
-    "7 个默认平台均已检索到 11 月可引用的人物数据；微博、抖音、知乎、B站、百度、今日头条为 L1/L2 公开来源，X 无官方公开热度榜，采用 Twittrend 全球趋势历史页，status=partial。",
-    "核验方法：每条人物至少标注 verification 字段；能找到两个及以上独立来源的标「多源交叉核验」，仅一个可核验来源的标「单源核验」并说明依据（含榜位、时间或原始数值）。",
-    "口径提醒：抖音/B站 MCNDATA 榜单「统计周期 2026-10、2026-11-02 更新」，属于 10 月月榜在 11 月发布，已在指标中显式标注周期，未冒充 11 月完整月榜。",
-    "口径提醒：新榜涨粉榜为周榜（统计周期 2026-10-26~11-01 与 2026-11-16~11-22），用于补充 11 月人物热度证据，非整月累计。",
-    "口径提醒：百度贴吧明星人气榜公布时间为 2026-11-29 23:59，指标为贴吧签到人数/会员数/签到率，偏明星粉丝社区，非全网综合热点累计。",
-    "X 局限：X 无官方公开热榜，Twittrend 全球趋势按小时快照，人物词条（如 Sam Darnold）为时点数据，不代表 11 月整月累计；仅部分词条显示推文数，未显示者不写入。",
-    "知乎局限：黄仁勋条目来自 2026-11-25 00:01 知乎官方热榜零点档追踪，按 4 条相关话题的榜位聚合，未做热度求和。",
-    "排序说明：TOP10 按「跨平台覆盖数 + 月内可核验热度证据」人工排序，严禁把不同平台原始热度相加；各条目 raw_metrics 保留平台原始字段与统计周期。",
-    "缺失说明：未找到微博/抖音/知乎/B站/今日头条官方发布的 11 月整月「热点人物」总榜，因此本榜为公开可检索证据的汇总核验结果，不等同于任何平台官方月榜。"
+    "mode=monthly_people_fetch；target_date（月度）=2026-11；generated_at=2026-11-30 13:48:19 CST",
+    "检索工具：DuckDuckGo（ddgs CLI，中文查询）每平台≤2 次；命中后 WebFetch 核验原始页面。",
+    "入榜标准：必须存在 11 月当月的真实证据（归档页/官方帖/榜单页/报道原文），禁止用记忆或旧榜补齐。",
+    "抖音 2 次检索（“2026年11月 抖音 涨粉达人 新榜 巨量算数”等）均 No results → 标注无有效数据，未凑榜。",
+    "百度贴吧无官方明星人气月榜，仅得“百度人物”微博周榜（11.09-11.15）与股票吧人气走势，明星月榜数据缺失已标注。",
+    "X 平台：Twittrend 世界区为时点快照（非整月累计）；convosight 2026-11 viral moments 以主题（Black Friday/GTA6）为主，无可靠人物级证据，未入人物榜。",
+    "verification 字段区分：多源交叉核验（≥2 独立来源）/ 单源核验（含依据说明）；搜狐个人观点号内容一律降级为佐证。"
   ]
 }
