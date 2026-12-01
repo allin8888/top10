@@ -3,7 +3,7 @@
     "version": "2.4",
     "mode": "daily_events",
     "target_date": "2026-11-30",
-    "generated_at": "2026-11-30T23:49:03+08:00",
+    "generated_at": "2026-12-01T00:40:27+08:00",
     "active_platforms": [
       "微博",
       "抖音",
@@ -19,7 +19,15 @@
     "pipeline_version": "2.4",
     "monthly_target": "2026-11",
     "view_mode": "unified_hotboard",
-    "history_window_days": 30
+    "history_window_days": 30,
+    "monthly_recheck": true,
+    "monthly_cache_target": "2026-11",
+    "schedule_times": [
+      "08:30",
+      "12:30",
+      "17:30",
+      "21:30"
+    ]
   },
   "summary": {
     "headline": "神23返回3航天员着陆；金正恩访华登抖音榜首；男篮加时负黎巴嫩官方致歉，多平台刷屏",
@@ -3488,13 +3496,13 @@
     "monthly_cumulative": {
       "month": "2026-11",
       "scope": "all_history",
-      "snapshot_days": 2,
+      "snapshot_days": 1,
       "method": "按全部历史每日快照中 daily_people_top10 的真实在榜天数统计（跨月持久累计，天数降序、最佳位次升序）；与检索式月度榜并列，不覆盖、不换算热度",
       "items": [
         {
           "rank": 1,
           "name": "金正恩",
-          "days_on_board": 2,
+          "days_on_board": 1,
           "best_rank": 1,
           "platforms": [
             "今日头条",
@@ -3508,7 +3516,7 @@
         {
           "rank": 2,
           "name": "杜兰特（勇士-快船战）",
-          "days_on_board": 2,
+          "days_on_board": 1,
           "best_rank": 2,
           "platforms": [
             "今日头条",
@@ -3523,7 +3531,7 @@
         {
           "rank": 3,
           "name": "向鹏 / 黄友政",
-          "days_on_board": 2,
+          "days_on_board": 1,
           "best_rank": 3,
           "platforms": [
             "微博",
@@ -3536,7 +3544,7 @@
         {
           "rank": 4,
           "name": "张朝阳",
-          "days_on_board": 2,
+          "days_on_board": 1,
           "best_rank": 4,
           "platforms": [
             "知乎"
@@ -3548,7 +3556,7 @@
         {
           "rank": 5,
           "name": "周琦（男篮世预赛）",
-          "days_on_board": 2,
+          "days_on_board": 1,
           "best_rank": 5,
           "platforms": [
             "今日头条",
@@ -3562,7 +3570,7 @@
         {
           "rank": 6,
           "name": "伊能静",
-          "days_on_board": 2,
+          "days_on_board": 1,
           "best_rank": 6,
           "platforms": [
             "微博"
@@ -3574,7 +3582,7 @@
         {
           "rank": 7,
           "name": "特朗普",
-          "days_on_board": 2,
+          "days_on_board": 1,
           "best_rank": 7,
           "platforms": [
             "今日头条"
@@ -3586,7 +3594,7 @@
         {
           "rank": 8,
           "name": "马天宇",
-          "days_on_board": 2,
+          "days_on_board": 1,
           "best_rank": 8,
           "platforms": [
             "百度"
@@ -3598,7 +3606,7 @@
         {
           "rank": 9,
           "name": "蔡磊",
-          "days_on_board": 2,
+          "days_on_board": 1,
           "best_rank": 9,
           "platforms": [
             "百度"
@@ -3610,7 +3618,7 @@
         {
           "rank": 10,
           "name": "马斯克 / 黄仁勋",
-          "days_on_board": 2,
+          "days_on_board": 1,
           "best_rank": 10,
           "platforms": [
             "今日头条",
