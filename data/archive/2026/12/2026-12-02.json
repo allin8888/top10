@@ -3,7 +3,7 @@
     "version": "2.4",
     "mode": "daily_events",
     "target_date": "2026-12-02",
-    "generated_at": "2026-12-02T08:59:04+08:00",
+    "generated_at": "2026-12-02T10:21:20+08:00",
     "active_platforms": [
       "抖音",
       "百度",
@@ -15,7 +15,12 @@
       "腾讯新闻",
       "X"
     ],
-    "unavailable_platforms": [],
+    "unavailable_platforms": [
+      "百度",
+      "知乎",
+      "快手",
+      "腾讯新闻"
+    ],
     "pipeline_version": "2.4",
     "monthly_target": "2026-12",
     "view_mode": "unified_hotboard",
@@ -1547,64 +1552,64 @@
       "platforms": [
         {
           "platform": "微博",
-          "days_observed": 2,
+          "days_observed": 3,
           "counts": {
             "ok": 0,
-            "partial": 2,
+            "partial": 3,
             "unavailable": 0
           },
           "availability_rate": 0.0,
-          "tier": "L2"
+          "tier": "L1"
         },
         {
           "platform": "抖音",
-          "days_observed": 2,
+          "days_observed": 3,
           "counts": {
-            "ok": 1,
+            "ok": 2,
             "partial": 1,
             "unavailable": 0
           },
-          "availability_rate": 0.5,
+          "availability_rate": 0.667,
           "tier": "L1"
         },
         {
           "platform": "知乎",
-          "days_observed": 2,
+          "days_observed": 3,
           "counts": {
             "ok": 0,
             "partial": 2,
-            "unavailable": 0
+            "unavailable": 1
           },
           "availability_rate": 0.0,
           "tier": "L2"
         },
         {
           "platform": "B站",
-          "days_observed": 2,
+          "days_observed": 3,
           "counts": {
-            "ok": 0,
+            "ok": 1,
             "partial": 2,
             "unavailable": 0
           },
-          "availability_rate": 0.0,
-          "tier": "L2"
+          "availability_rate": 0.333,
+          "tier": "L1"
         },
         {
           "platform": "百度",
-          "days_observed": 2,
+          "days_observed": 3,
           "counts": {
             "ok": 1,
             "partial": 1,
-            "unavailable": 0
+            "unavailable": 1
           },
-          "availability_rate": 0.5,
-          "tier": "L2"
+          "availability_rate": 0.333,
+          "tier": "L1"
         },
         {
           "platform": "今日头条",
-          "days_observed": 2,
+          "days_observed": 3,
           "counts": {
-            "ok": 2,
+            "ok": 3,
             "partial": 0,
             "unavailable": 0
           },
@@ -1613,32 +1618,32 @@
         },
         {
           "platform": "快手",
-          "days_observed": 2,
+          "days_observed": 3,
           "counts": {
             "ok": 0,
             "partial": 2,
-            "unavailable": 0
+            "unavailable": 1
           },
           "availability_rate": 0.0,
           "tier": "L2"
         },
         {
           "platform": "腾讯新闻",
-          "days_observed": 2,
+          "days_observed": 3,
           "counts": {
             "ok": 0,
             "partial": 2,
-            "unavailable": 0
+            "unavailable": 1
           },
           "availability_rate": 0.0,
           "tier": "L2"
         },
         {
           "platform": "X",
-          "days_observed": 2,
+          "days_observed": 3,
           "counts": {
             "ok": 0,
-            "partial": 2,
+            "partial": 3,
             "unavailable": 0
           },
           "availability_rate": 0.0,
