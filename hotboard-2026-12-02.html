@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HotBoard · 全网热点看板 | 2026-12-02</title>
+<style>
+:root[data-theme="dark"]{
+  --bg:#0b0e14; --bg2:#111620; --card:#151b26; --card2:#1b2230;
+  --text:#e8edf5; --muted:#9aa7bc; --border:#283244; --accent:#6ea8ff;
+  --accent2:#a78bfa; --ok:#3fb950; --partial:#d29922; --bad:#f85149;
+  --shadow:0 8px 28px rgba(0,0,0,.35); --chip:#1e2735;
+}
+:root[data-theme="light"]{
+  --bg:#f5f7fb; --bg2:#ffffff; --card:#ffffff; --card2:#f1f4f9;
+  --text:#1a2233; --muted:#5c6a80; --border:#dfe5ee; --accent:#2563eb;
+  --accent2:#7c3aed; --ok:#1a7f37; --partial:#b7791f; --bad:#c0392b;
+  --shadow:0 8px 24px rgba(20,30,50,.08); --chip:#eef2f8;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.6;transition:background .25s,color .25s}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1280px;margin:0 auto;padding:0 20px}
+
+/* ① 顶部栏 */
+.topbar{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:1px solid var(--border)}
+@supports (background:color-mix(in srgb,red 50%,transparent)){
+  .topbar{background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px)}
+}
+.topbar-in{display:flex;flex-wrap:wrap;align-items:center;gap:14px;padding:14px 0}
+.logo{font-size:20px;font-weight:800;letter-spacing:-.4px}
+.logo span{color:var(--accent)}
+.badge-mode{font-size:12px;padding:3px 10px;border-radius:999px;background:var(--chip);border:1px solid var(--border);color:var(--muted)}
+.spacer{flex:1}
+.meta-txt{font-size:12px;color:var(--muted)}
+.theme-btn{cursor:pointer;border:1px solid var(--border);background:var(--card2);color:var(--text);border-radius:10px;padding:7px 13px;font-size:13px;transition:.2s}
+.theme-btn:hover{border-color:var(--accent)}
+
+/* ② 摘要 */
+.hero{padding:34px 0 18px}
+.hero h1{font-size:clamp(22px,3.4vw,36px);line-height:1.35;margin:0 0 16px;letter-spacing:-.6px;max-width:900px}
+.hero-kicker{font-size:12px;color:var(--accent);font-weight:700;letter-spacing:1.6px;text-transform:uppercase;margin-bottom:10px}
+.themes{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-size:12px;padding:5px 11px;border-radius:999px;background:var(--chip);border:1px solid var(--border);color:var(--muted)}
+
+/* 通用区块 */
+section{margin-bottom:34px}
+.sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:14px;flex-wrap:wrap}
+.sec-head h2{font-size:19px;margin:0;letter-spacing:-.3px}
+.sec-head .note{font-size:12px;color:var(--muted)}
+
+/* ③ 综合榜 */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.fbtn{cursor:pointer;font-size:13px;padding:6px 13px;border-radius:9px;border:1px solid var(--border);background:var(--card);color:var(--muted);transition:.2s}
+.fbtn:hover{border-color:var(--accent);color:var(--text)}
+.fbtn.on{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}
+.toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:-4px 0 14px}
+.toolbar label{font-size:12px;color:var(--muted)}
+.toolbar .export{margin-top:0;padding:7px 12px;font-size:12px}
+.hl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:14px}
+.hl-card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:16px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:10px;transition:transform .18s,border-color .18s}
+.hl-card:hover{transform:translateY(-2px);border-color:var(--accent)}
+.hl-top{display:flex;align-items:center;gap:10px}
+.rank{width:28px;height:28px;flex:0 0 28px;display:grid;place-items:center;border-radius:8px;background:var(--accent);color:#fff;font-size:13px;font-weight:800}
+.hl-title{font-size:15px;font-weight:700;line-height:1.4;flex:1}
+.cat{font-size:11px;padding:3px 8px;border-radius:6px;white-space:nowrap;border:1px solid var(--border)}
+.hl-brief{font-size:13px;color:var(--muted);margin:0}
+.plat-row{display:flex;flex-wrap:wrap;gap:5px}
+.plat{font-size:11px;padding:2px 8px;border-radius:6px;background:var(--chip);color:var(--accent)}
+.metrics{border-top:1px dashed var(--border);padding-top:9px;display:flex;flex-direction:column;gap:4px}
+.metric-line{display:flex;justify-content:space-between;gap:10px;font-size:11.5px;color:var(--muted)}
+.metric-line b{color:var(--text);font-weight:600}
+.src-row{display:flex;flex-wrap:wrap;gap:8px;font-size:11px;color:var(--muted)}
+
+/* ③ 标签页与六列表格 */
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--border);margin-bottom:14px;overflow-x:auto}
+.tab{cursor:pointer;background:none;border:none;border-bottom:2px solid transparent;color:var(--muted);padding:9px 16px;font-size:13px;font-weight:600;white-space:nowrap;transition:.2s}
+.tab:hover{color:var(--text)}
+.tab.on{color:var(--accent);border-bottom-color:var(--accent)}
+.table-wrap{overflow-x:auto;border:1px solid var(--border);border-radius:14px;background:var(--card);box-shadow:var(--shadow)}
+.board-table{width:100%;border-collapse:collapse;min-width:920px;font-size:13px}
+.board-table th{text-align:left;padding:11px 14px;font-size:11.5px;letter-spacing:.4px;color:var(--muted);background:var(--card2);border-bottom:1px solid var(--border);white-space:nowrap}
+.board-table td{padding:12px 14px;border-bottom:1px solid var(--border);vertical-align:top}
+.board-table tr:last-child td{border-bottom:none}
+.board-table tbody tr:hover td{background:var(--card2)}
+.board-table th:nth-child(1),.board-table td:nth-child(1){width:46px;text-align:center}
+.board-table th:nth-child(2),.board-table td:nth-child(2){width:27%}
+.board-table th:nth-child(3),.board-table td:nth-child(3){width:24%}
+.board-table th:nth-child(4),.board-table td:nth-child(4){width:96px}
+.board-table th:nth-child(5),.board-table td:nth-child(5){width:15%}
+.board-table th:nth-child(6),.board-table td:nth-child(6){width:24%}
+.cell-main{font-weight:700;line-height:1.45}
+.cell-brief{display:block;color:var(--muted);font-size:11.5px;margin-top:4px;line-height:1.45}
+.cell-reason{color:var(--muted);font-size:12px;line-height:1.5}
+.cell-metrics{display:flex;flex-direction:column;gap:3px;font-size:11px;color:var(--muted)}
+.cell-metrics b{color:var(--text);font-weight:600}
+.cell-src{margin-top:5px;font-size:10px}
+.cat-dot{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:5px}
+.verify{display:inline-block;font-size:10px;padding:2px 7px;border-radius:6px;margin-top:6px;background:var(--chip);color:var(--accent2)}
+.empty-row td{text-align:center;color:var(--muted);padding:30px}
+@media(max-width:768px){
+  .board-table{min-width:0;display:block}
+  .board-table thead{display:none}
+  .board-table tbody{display:block}
+  .board-table tbody tr{display:block;border:1px solid var(--border);border-radius:12px;margin-bottom:12px;padding:6px 0;background:var(--card)}
+  .board-table tbody tr:last-child{margin-bottom:0}
+  .board-table td,.board-table th:nth-child(n){display:flex;gap:10px;width:auto!important;text-align:left!important;padding:6px 13px;border-bottom:none}
+  .board-table td::before{content:attr(data-label);flex:0 0 74px;font-size:11px;color:var(--muted);font-weight:600;line-height:1.6}
+  .board-table td:nth-child(1)::before{content:"#"}
+  .board-table td:nth-child(1){align-items:center}
+  .board-table .rank{width:24px;height:24px;flex:0 0 24px;font-size:12px}
+  .board-table tbody tr:hover td{background:transparent}
+  .empty-row td{display:block;text-align:center;padding:26px 12px}
+  .empty-row td::before{display:none}
+}
+/* 平板 769–1024px：双列布局，表格压缩避免横向滚动 */
+@media(min-width:769px) and (max-width:1024px){
+  .wrap{padding:0 16px}
+  .hl-grid,.pf-grid,.intel-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .board-table{min-width:760px;font-size:12px}
+  .board-table th,.board-table td{padding:9px 10px}
+}
+
+/* ④ 平台卡片 */
+.pf-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:16px}
+.pf-card{background:var(--card);border:1px solid var(--border);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
+.pf-head{padding:14px 16px;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:var(--card2)}
+.pf-name{font-size:16px;font-weight:800}
+.status{font-size:11px;font-weight:700;padding:3px 9px;border-radius:999px;letter-spacing:.3px}
+.status.ok{background:rgba(63,185,80,.15);color:var(--ok);border:1px solid rgba(63,185,80,.35)}
+.status.partial{background:rgba(210,153,34,.15);color:var(--partial);border:1px solid rgba(210,153,34,.35)}
+.status.unavailable{background:rgba(248,81,73,.15);color:var(--bad);border:1px solid rgba(248,81,73,.35)}
+.pf-snap{font-size:11px;color:var(--muted);margin-left:auto}
+.items{list-style:none;margin:0;padding:6px 0;max-height:620px;overflow:auto}
+.items li{display:flex;gap:10px;align-items:flex-start;padding:8px 16px;border-bottom:1px solid var(--border)}
+.items li:last-child{border-bottom:none}
+.ir{font-size:12px;font-weight:800;color:var(--muted);width:22px;flex:0 0 22px;text-align:right;padding-top:1px}
+.it{flex:1;min-width:0;font-size:13px}
+.it a{color:var(--text)}
+.it a:hover{color:var(--accent)}
+.im{font-size:11px;color:var(--muted);white-space:nowrap;text-align:right;padding-top:2px}
+.itag{font-size:10px;color:var(--accent2);margin-left:5px}
+.pf-foot{padding:10px 16px;border-top:1px solid var(--border);font-size:11px;color:var(--muted)}
+
+/* ⑤ 智能洞察：异动雷达 / 平台SLA / 月度累计 */
+.intel-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.intel-card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:18px;box-shadow:var(--shadow)}
+.intel-card h3{font-size:14px;margin:0 0 4px}
+.intel-card .sub{font-size:11px;color:var(--muted);margin-bottom:12px}
+.delta-line{font-size:12px;color:var(--muted);margin-bottom:8px}
+.delta-item{font-size:12px;padding:7px 10px;border-radius:8px;background:var(--card2);margin-bottom:6px;display:flex;gap:8px;align-items:center}
+.delta-tag{font-size:10px;font-weight:700;padding:2px 7px;border-radius:6px;white-space:nowrap}
+.delta-tag.up{background:rgba(63,185,80,.15);color:var(--ok)}
+.delta-tag.new{background:rgba(110,168,255,.15);color:var(--accent)}
+.delta-tag.down{background:rgba(248,81,73,.15);color:var(--bad)}
+.sla-row{display:flex;align-items:center;gap:8px;font-size:12px;padding:5px 0;border-bottom:1px solid var(--border)}
+.sla-row:last-child{border-bottom:none}
+.sla-name{width:64px;flex:0 0 64px}
+.sla-bar{flex:1;height:8px;border-radius:6px;background:var(--card2);overflow:hidden;display:flex}
+.sla-bar i{display:block;height:100%}
+.sla-val{font-size:11px;color:var(--muted);width:52px;text-align:right}
+.cum-row{display:flex;gap:8px;font-size:12px;padding:6px 0;border-bottom:1px solid var(--border)}
+.cum-row:last-child{border-bottom:none}
+.cum-rank{width:20px;color:var(--accent);font-weight:700}
+.cum-name{flex:1;min-width:0}
+.cum-meta{font-size:11px;color:var(--muted)}
+
+/* ⑥ 导出工具 */
+.export{cursor:pointer;background:var(--accent);color:#fff;border:none;border-radius:10px;padding:10px 18px;font-size:13px;font-weight:700;transition:.2s}
+.export:hover{filter:brightness(1.1)}
+.export-alt{background:var(--card2);color:var(--text);border:1px solid var(--border);margin-left:8px}
+.print-head{display:none}
+footer{text-align:center;font-size:11px;color:var(--muted);padding:22px 0 34px}
+.empty{padding:30px;text-align:center;color:var(--muted);font-size:13px}
+
+/* 历史回看 / 排序 / toast */
+.hist-select{cursor:pointer;font-size:12px;padding:6px 10px;border-radius:9px;border:1px solid var(--border);background:var(--card);color:var(--text);outline:none}
+.hist-select:focus{border-color:var(--accent)}
+.sort-select{cursor:pointer;font-size:12px;padding:7px 10px;border-radius:9px;border:1px solid var(--border);background:var(--card);color:var(--text);outline:none}
+.history-view{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:18px;box-shadow:var(--shadow)}
+.history-view h3{font-size:15px;margin:0 0 6px}
+.history-view .hv-sub{font-size:12px;color:var(--muted);margin-bottom:14px}
+.history-view ol{margin:0;padding-left:20px;font-size:13px}
+.history-view li{margin-bottom:6px}
+.history-view .hv-note{font-size:11px;color:var(--muted);margin-top:14px;padding-top:12px;border-top:1px dashed var(--border)}
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,16px);z-index:99;background:var(--text);color:var(--bg);font-size:13px;padding:10px 18px;border-radius:10px;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+@media(max-width:768px){
+  .hl-grid,.pf-grid{grid-template-columns:1fr}
+  .wrap{padding:0 14px}
+  .pf-snap{margin-left:0;width:100%}
+  .im{max-width:110px;white-space:normal}
+  .meta-txt{display:none}
+}
+/* 打印友好：隐藏交互控件，表格不跨页断裂 */
+@media print{
+  :root[data-theme="dark"],:root[data-theme="light"]{--bg:#fff;--card:#fff;--card2:#fff;--text:#111;--muted:#444;--border:#bbb;--accent:#111;--chip:#f2f2f2}
+  body{background:#fff;color:#111}
+  .print-head{display:block;font-size:14px;font-weight:700;margin:0 0 12px}
+  .topbar,.tabs,.filters,.toolbar,.export,.theme-btn,.hist-select,.toast{display:none!important}
+  section{break-inside:avoid;margin-bottom:18px}
+  .table-wrap,.hl-card,.pf-card,.intel-card,.audit{box-shadow:none;border:1px solid #bbb}
+  .board-table{min-width:0;font-size:11px}
+  .board-table thead{display:table-header-group}
+  .board-table tr{break-inside:avoid}
+  .hl-grid,.pf-grid,.intel-grid{grid-template-columns:1fr 1fr}
+  a{color:#111;text-decoration:underline}
+}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <div class="logo">Hot<span>Board</span> · 全网热点看板</div>
+    <span class="badge-mode">daily_events</span>
+    <div class="spacer"></div>
+    <span class="meta-txt">目标日期 2026-12-02 · 生成于 2026-12-02T08:59:04+08:00</span>
+    <select class="hist-select" id="historySelect" aria-label="历史日期回看" title="历史日期回看（读取本地归档快照）"></select>
+    <button class="theme-btn" id="themeBtn" type="button">切换浅色</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="print-head">HotBoard · 全网热点看板 · 目标日期 2026-12-02</div>
+  <section class="hero">
+    <div class="hero-kicker">DAILY EVENTS · CROSS-PLATFORM DIGEST</div>
+    <h1 id="headline"></h1>
+    <div class="themes" id="themeTags"></div>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>跨平台综合榜</h2><span class="note" id="hlCount"></span></div>
+    <div class="tabs" id="tabs">
+      <button type="button" class="tab on" data-tab="events">每日热点事件</button>
+      <button type="button" class="tab" data-tab="daily_people">每日热点人物 TOP10</button>
+      <button type="button" class="tab" data-tab="monthly_people">月度热点人物 TOP10</button>
+    </div>
+    <div class="filters" id="filters"></div>
+    <div class="toolbar">
+      <label for="sortSelect">排序</label>
+      <select class="sort-select" id="sortSelect" aria-label="排序方式" title="排序方式">
+        <option value="default">默认位次</option>
+        <option value="platforms">覆盖平台数 ↓</option>
+        <option value="rank">榜内位次 ↑</option>
+        <option value="title">名称 A→Z</option>
+      </select>
+      <button type="button" class="export export-alt" id="resetBtn" title="重置分类/排序/历史回看">重置视图</button>
+      <button type="button" class="export export-alt" id="copyMdBtn">复制 Markdown 简报</button>
+      <button type="button" class="export export-alt" id="exportBtn">导出 JSON</button>
+    </div>
+    <div class="table-wrap" style="margin-top:14px">
+      <table class="board-table">
+        <thead><tr>
+          <th>#</th><th>事件/人物与摘要</th><th>上榜原因 / 触发事件</th><th>分类</th><th>覆盖平台</th><th>原始热度 / 位次</th>
+        </tr></thead>
+        <tbody id="tableBody"></tbody>
+      </table>
+    </div>
+    <div id="historyView" style="display:none"></div>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>分平台榜单</h2><span class="note">原始标题与名次，热度口径未做跨平台换算</span></div>
+    <div class="pf-grid" id="pfGrid"></div>
+  </section>
+
+  <section id="intelSection">
+    <div class="sec-head"><h2>智能洞察</h2><span class="note">基于历史快照的异动与平台健康度</span></div>
+    <div class="intel-grid" id="intelGrid"></div>
+  </section>
+
+</main>
+
+<footer class="wrap">HotBoard Builder v2.4 · 数据均来自公开可访问页面 · 目标日期 2026-12-02</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/json" id="hbData">{"meta":{"version":"2.4","mode":"daily_events","target_date":"2026-12-02","generated_at":"2026-12-02T08:59:04+08:00","active_platforms":["抖音","百度","微博","知乎","B站","今日头条","快手","腾讯新闻","X"],"unavailable_platforms":[],"pipeline_version":"2.4","monthly_target":"2026-12","view_mode":"unified_hotboard","history_window_days":30,"monthly_recheck":false,"monthly_cache_target":"2026-12","schedule_times":["08:30","12:30","17:30","21:30"]},"summary":{"date":"2026-12-02","total_items":130,"platforms_status":{"抖音":"ok","B站":"ok","今日头条":"ok","百度":"unavailable","微博":"partial","知乎":"unavailable","快手":"unavailable","腾讯新闻":"unavailable","X":"partial"},"top_clips":[{"rank":1,"title":"U17世界杯国少2:4塞尔维亚","platform":"抖音"},{"rank":2,"title":"让世界见识到中餐的厉害","platform":"抖音"},{"rank":3,"title":"发展智能经济新形态新趋势","platform":"抖音"}],"generated_at":"2026-12-02T09:20:00+08:00","headline":"U17国少2:4塞尔维亚登抖音榜首；巴菲特去世引关注；中餐申遗成功获热议"},"cross_platform_highlights":[{"rank":1,"brief":"U17世界杯小组赛，中国国少2:4不敌塞尔维亚，继续争夺出线主动权","reason":"抖音#1（1217万热度），体育类头条事件","category":"体育","platforms":["抖音"],"raw_metrics":[{"platform":"抖音","metric":"抖音1217万热度(#1)"}],"sources":["https://www.iesdouyin.com/web/api/v2/hotsearch/billboard/word/"],"url":"https://www.douyin.com/search/U17世界杯","title_or_person":"U17世界杯国少2:4塞尔维亚"},{"rank":2,"brief":"中国美食在海外引发关注，中餐文化获国际认可","reason":"抖音#2（952万热度）","category":"社会民生","platforms":["抖音"],"raw_metrics":[{"platform":"抖音","metric":"抖音952万热度(#2)"}],"sources":["https://www.iesdouyin.com/web/api/v2/hotsearch/billboard/word/"],"url":"https://www.douyin.com/search/中餐","title_or_person":"让世界见识到中餐的厉害"},{"rank":3,"brief":"沃伦·巴菲特逝世，全球资本市场震动","reason":"抖音#16、百度参考，财经头条事件","category":"财经","platforms":["抖音","百度热榜参考"],"raw_metrics":[{"platform":"抖音","metric":"抖音767万热度(#16)"}],"sources":["https://www.iesdouyin.com/web/api/v2/hotsearch/billboard/word/"],"url":"","title_or_person":"股神巴菲特去世"}],"daily_people_top10":[],"monthly_people_top10":[{"rank":1,"title_or_person":"金正恩","brief":"朝鲜最高领导人，启程乘专列访问中国","reason":"2026-12-01 头条榜#1、百度#2、快手#2，跨平台时政焦点","category":"时政军事","platforms":["今日头条","百度","快手","抖音"],"raw_metrics":[{"platform":"今日头条","metric":"2872.8万（#1，2026-12-01 实时快照）"},{"platform":"百度","metric":"780.8万（#2新，2026-12-01）"},{"platform":"快手","metric":"1171.5万（#2，2026-12-01 whatshot L2）"}],"sources":["https://apnews.com/article/north-korea-china-kim-jong-un-xi-jinping-d9b01e30b718a21fc57fc0971faea288","https://www.reuters.com/world/china/north-koreas-kim-jong-un-visit-china-xis-invitation-2026-11-30/","https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping"],"verification":"多源交叉核验：AP+Reuters+Guardian 证实访华；无官方月榜，本条为 2026-12-01 首日时点快照"},{"rank":2,"title_or_person":"丁俊晖","brief":"斯诺克选手，6-5逆转卡特进16强","reason":"2026-12-01 抖音榜#1热、快手#5、百度#32","category":"体育","platforms":["抖音","快手","百度"],"raw_metrics":[{"platform":"抖音","metric":"1210.4万（#1热，2026-12-01）"},{"platform":"快手","metric":"1170.6万（#5，2026-12-01 whatshot L2）"}],"sources":["https://www.flashscore.co.uk/match/snooker/carter-ali-xxhHOILu/ding-junhui-4rvbyMHf/","https://en.wikipedia.org/wiki/Ding_Junhui"],"verification":"多源交叉核验：Flashscore+维基证实赛事；首日时点快照"},{"rank":3,"title_or_person":"吴宜泽","brief":"斯诺克新星，6-5胜霍尔特晋级","reason":"2026-12-01 抖音榜#2热","category":"体育","platforms":["抖音"],"raw_metrics":[{"platform":"抖音","metric":"1165.7万（#2热，2026-12-01）"}],"sources":["https://www.flashscore.com.au/match/snooker/holt-michael-x4I4la10/yize-wu-vJEMCABl/"],"verification":"单源核验：Flashscore 赛事页证实；首日时点快照"},{"rank":4,"title_or_person":"黎家盈","brief":"神舟二十三号航天员，首次中外联合飞行平安出舱","reason":"2026-12-01 头条多方祝贺#26、家乡村民称赞#9","category":"科技AI","platforms":["今日头条","知乎"],"raw_metrics":[{"platform":"今日头条","metric":"1290.8万（家乡村民称赞#9，2026-12-01）"}],"sources":["https://en.wikipedia.org/wiki/Lai_Ka-ying","https://news.cgtn.com/news/2026-11-30/VHJhbnNjcmlwdDkzNTA3/index.html"],"verification":"多源交叉核验：维基+CGTN 证实神舟23返回；首日时点快照"},{"rank":5,"title_or_person":"张志远","brief":"神舟二十三号航天员，与巴基斯坦航天员联合飞行","reason":"2026-12-01 头条多方祝贺#26、抖音神舟返回画面#4","category":"科技AI","platforms":["今日头条","抖音"],"raw_metrics":[{"platform":"今日头条","metric":"235.8万（多方祝贺#26，2026-12-01）"}],"sources":["https://en.wikipedia.org/wiki/Zhang_Zhiyuan_(astronaut)","https://apnews.com/article/china-space-pakistani-shenzhou-23-01fdf6582594fb7a673fdc0f8da2b807"],"verification":"多源交叉核验：维基+AP 证实神舟23返回；首日时点快照"},{"rank":6,"title_or_person":"王力宏","brief":"离婚官司出庭，法院内部通道引特权争议","reason":"2026-12-01 百度#8#13双词条、头条#17","category":"文娱","platforms":["百度","今日头条"],"raw_metrics":[{"platform":"百度","metric":"723.6万（内部通道#8热，2026-12-01）"}],"sources":["https://min.news/en/entertainment/096470ac91c4a15ed323ff52d78bdf4b.html","https://min.news/en/entertainment/e8ddf7900a893a0054ef6e311a047fea.html"],"verification":"多源交叉核验：min.news 两条报道证实出庭；首日时点快照"},{"rank":7,"title_or_person":"李靓蕾","brief":"与王力宏离婚案出庭调解零交流","reason":"2026-12-01 百度#13、头条#17","category":"文娱","platforms":["百度","今日头条"],"raw_metrics":[{"platform":"百度","metric":"676.0万（零交流#13，2026-12-01）"}],"sources":["https://min.news/en/entertainment/096470ac91c4a15ed323ff52d78bdf4b.html"],"verification":"单源核验：min.news 报道证实；首日时点快照"},{"rank":8,"title_or_person":"黄仁勋","brief":"英伟达CEO，将接受美国国会闭门质询","reason":"2026-12-01 微博#7、百度#36","category":"科技AI","platforms":["微博","百度"],"raw_metrics":[{"platform":"百度","metric":"457.0万（#36热，2026-12-01）"}],"sources":["https://www.theguardian.com/technology/2026/nov/30/nvidia-jensen-huang-house-panels","https://www.cbsnews.com/news/nvidia-jensen-huang-closed-door-testimony-house-committees/","https://www.axios.com/2026/11/30/nvidia-gtc-jensen-huang-congress-testimony"],"verification":"多源交叉核验：Guardian+CBS+Axios 证实国会质询；首日时点快照"},{"rank":9,"title_or_person":"王楚钦","brief":"国乒选手，3:0胜关文皓、国乒唯一入围体坛榜样男选手","reason":"2026-12-01 抖音#6、微博#9","category":"体育","platforms":["抖音","微博"],"raw_metrics":[{"platform":"抖音","metric":"1062.3万（#6，2026-12-01）"}],"sources":["https://en.wikipedia.org/wiki/Wang_Chuqin"],"verification":"单源核验：维基/ITTF 证实人物；首日时点快照"},{"rank":10,"title_or_person":"那英","brief":"歌手，自曝曾被带状疱疹折磨难以入睡","reason":"2026-12-01 百度#9热，文娱健康话题","category":"文娱","platforms":["百度"],"raw_metrics":[{"platform":"百度","metric":"714.2万（#9热，2026-12-01）"}],"sources":["https://top.baidu.com/board?tab=realtime"],"verification":"单源核验：百度实时热榜#9；首日时点快照"}],"platform_boards":[{"platform":"抖音","status":"ok","snapshot_time":"2026-12-02 09:05 CST","source_url":"https://www.iesdouyin.com/web/api/v2/hotsearch/billboard/word/","items":[{"rank":1,"title":"“股神”巴菲特去世","metric":"1217万热度","url":"https://www.douyin.com/search/“股神”巴菲特去世","tag":""},{"rank":2,"title":"U17世界杯国少2:4塞尔维亚","metric":"938万热度","url":"https://www.douyin.com/search/U17世界杯国少2:4塞尔维亚","tag":""},{"rank":3,"title":"发展智能经济新形态新趋势","metric":"919万热度","url":"https://www.douyin.com/search/发展智能经济新形态新趋势","tag":""},{"rank":4,"title":"让世界见识到中餐的厉害","metric":"914万热度","url":"https://www.douyin.com/search/让世界见识到中餐的厉害","tag":""},{"rank":5,"title":"被泉州提线木偶戏惊艳到了","metric":"868万热度","url":"https://www.douyin.com/search/被泉州提线木偶戏惊艳到了","tag":""},{"rank":6,"title":"又一年的12月到了","metric":"867万热度","url":"https://www.douyin.com/search/又一年的12月到了","tag":"新"},{"rank":7,"title":"12月必跳的丁程鑫舞蹈挑战","metric":"775万热度","url":"https://www.douyin.com/search/12月必跳的丁程鑫舞蹈挑战","tag":"新"},{"rank":8,"title":"2026旅行最快乐瞬间","metric":"774万热度","url":"https://www.douyin.com/search/2026旅行最快乐瞬间","tag":""},{"rank":9,"title":"通勤羽绒服实用穿搭","metric":"771万热度","url":"https://www.douyin.com/search/通勤羽绒服实用穿搭","tag":""},{"rank":10,"title":"请选择你的入冬穿搭","metric":"770万热度","url":"https://www.douyin.com/search/请选择你的入冬穿搭","tag":""},{"rank":11,"title":"刘德华上海连开九场演唱会","metric":"770万热度","url":"https://www.douyin.com/search/刘德华上海连开九场演唱会","tag":""},{"rank":12,"title":"虞书欣云初令切换狠人主母人格","metric":"768万热度","url":"https://www.douyin.com/search/虞书欣云初令切换狠人主母人格","tag":""},{"rank":13,"title":"“湖南石门桔子含致癌物”不实","metric":"768万热度","url":"https://www.douyin.com/search/“湖南石门桔子含致癌物”不实","tag":""},{"rank":14,"title":"我做表情你配音挑战","metric":"768万热度","url":"https://www.douyin.com/search/我做表情你配音挑战","tag":"新"},{"rank":15,"title":"“中餐”申遗成功","metric":"767万热度","url":"https://www.douyin.com/search/“中餐”申遗成功","tag":""},{"rank":16,"title":"云初令定档","metric":"767万热度","url":"https://www.douyin.com/search/云初令定档","tag":""},{"rank":17,"title":"此刻的生活好多修罗场","metric":"766万热度","url":"https://www.douyin.com/search/此刻的生活好多修罗场","tag":""},{"rank":18,"title":"这婚盲选出来还结不结","metric":"766万热度","url":"https://www.douyin.com/search/这婚盲选出来还结不结","tag":"新"},{"rank":19,"title":"孙亚洲没想到55岁有一劫","metric":"766万热度","url":"https://www.douyin.com/search/孙亚洲没想到55岁有一劫","tag":""},{"rank":20,"title":"无畏契约12月3日更新","metric":"766万热度","url":"https://www.douyin.com/search/无畏契约12月3日更新","tag":""},{"rank":21,"title":"雪化作泪滴","metric":"765万热度","url":"https://www.douyin.com/search/雪化作泪滴","tag":""},{"rank":22,"title":"两京十五日12处暗线解析","metric":"765万热度","url":"https://www.douyin.com/search/两京十五日12处暗线解析","tag":""},{"rank":23,"title":"天赐杯子默队战胜TCG","metric":"765万热度","url":"https://www.douyin.com/search/天赐杯子默队战胜TCG","tag":""},{"rank":24,"title":"现发团贾冰版冷面教程点赞超千万","metric":"765万热度","url":"https://www.douyin.com/search/现发团贾冰版冷面教程点赞超千万","tag":""},{"rank":25,"title":"用灰雾滤镜开启冷都女模式","metric":"765万热度","url":"https://www.douyin.com/search/用灰雾滤镜开启冷都女模式","tag":"新"},{"rank":26,"title":"白小纯的嘉年华变成了公益基金","metric":"764万热度","url":"https://www.douyin.com/search/白小纯的嘉年华变成了公益基金","tag":""},{"rank":27,"title":"准备给现发团上点才艺","metric":"764万热度","url":"https://www.douyin.com/search/准备给现发团上点才艺","tag":""},{"rank":28,"title":"谁能召唤雷神之锤","metric":"764万热度","url":"https://www.douyin.com/search/谁能召唤雷神之锤","tag":"新"},{"rank":29,"title":"陀思妥耶夫斯基简直在写我","metric":"764万热度","url":"https://www.douyin.com/search/陀思妥耶夫斯基简直在写我","tag":""},{"rank":30,"title":"张杰跨年演唱会官宣","metric":"764万热度","url":"https://www.douyin.com/search/张杰跨年演唱会官宣","tag":""},{"rank":31,"title":"耐穿耐看的冬日穿搭","metric":"764万热度","url":"https://www.douyin.com/search/耐穿耐看的冬日穿搭","tag":""},{"rank":32,"title":"七颗猩猩王妈正式进军AI短剧界","metric":"764万热度","url":"https://www.douyin.com/search/七颗猩猩王妈正式进军AI短剧界","tag":""},{"rank":33,"title":"秋冬离不开韩系低饱和穿搭","metric":"764万热度","url":"https://www.douyin.com/search/秋冬离不开韩系低饱和穿搭","tag":""},{"rank":34,"title":"明星们就这样暴力长开","metric":"764万热度","url":"https://www.douyin.com/search/明星们就这样暴力长开","tag":"新"},{"rank":35,"title":"开封大爷的炸萝卜丸子到底多好吃","metric":"764万热度","url":"https://www.douyin.com/search/开封大爷的炸萝卜丸子到底多好吃","tag":""},{"rank":36,"title":"在日中国留学生将人推下站台致死","metric":"763万热度","url":"https://www.douyin.com/search/在日中国留学生将人推下站台致死","tag":""},{"rank":37,"title":"2026星光大赏首批阵容名单","metric":"763万热度","url":"https://www.douyin.com/search/2026星光大赏首批阵容名单","tag":""},{"rank":38,"title":"十万狂花入梦来大结局","metric":"763万热度","url":"https://www.douyin.com/search/十万狂花入梦来大结局","tag":""},{"rank":39,"title":"等待紫金3.0的我belike","metric":"763万热度","url":"https://www.douyin.com/search/等待紫金3.0的我belike","tag":""},{"rank":40,"title":"王者荣耀孙膑玩法升级","metric":"763万热度","url":"https://www.douyin.com/search/王者荣耀孙膑玩法升级","tag":""},{"rank":41,"title":"我要上抖音非遗博物馆","metric":"763万热度","url":"https://www.douyin.com/search/我要上抖音非遗博物馆","tag":""},{"rank":42,"title":"冬季要把可可系大衣焊在身上","metric":"762万热度","url":"https://www.douyin.com/search/冬季要把可可系大衣焊在身上","tag":""},{"rank":43,"title":"凭手气拆今日妆容盲盒","metric":"762万热度","url":"https://www.douyin.com/search/凭手气拆今日妆容盲盒","tag":"新"},{"rank":44,"title":"风生水起全女狠人绝境自救","metric":"761万热度","url":"https://www.douyin.com/search/风生水起全女狠人绝境自救","tag":""},{"rank":45,"title":"固体草莓奶茶挖着吃好上头","metric":"761万热度","url":"https://www.douyin.com/search/固体草莓奶茶挖着吃好上头","tag":""},{"rank":46,"title":"疾风劲草现任旧爱修罗场","metric":"761万热度","url":"https://www.douyin.com/search/疾风劲草现任旧爱修罗场","tag":""},{"rank":47,"title":"于航点评新声代网友大合唱","metric":"761万热度","url":"https://www.douyin.com/search/于航点评新声代网友大合唱","tag":""},{"rank":48,"title":"偶然回来的一天定档","metric":"761万热度","url":"https://www.douyin.com/search/偶然回来的一天定档","tag":""},{"rank":49,"title":"EXO KASE小分队新歌上线","metric":"761万热度","url":"https://www.douyin.com/search/EXO KASE小分队新歌上线","tag":""},{"rank":50,"title":"12月等来边伯贤更新抖音cha了","metric":"761万热度","url":"https://www.douyin.com/search/12月等来边伯贤更新抖音cha了","tag":""}]},{"platform":"百度","status":"unavailable","snapshot_time":"2026-12-02 09:05 CST","source_url":"https://top.baidu.com/a","items":[]},{"platform":"微博","status":"partial","snapshot_time":"2026-12-02 09:05 CST","source_url":"https://s.weibo.com/top/summary?cate=realtimehot","items":[]},{"platform":"知乎","status":"unavailable","snapshot_time":"2026-12-02 09:05 CST","source_url":"https://rebang.today/?tab=zhihu","items":[]},{"platform":"B站","status":"ok","snapshot_time":"2026-12-02 09:05 CST","source_url":"https://api.bilibili.com/x/web-interface/ranking/v2?rid=0&type=all","items":[{"rank":1,"title":"《绝区零》知更鸟角色展示 | 幕间飞行","metric":"3089839播放","url":"https://www.bilibili.com/video/BV1oa1SzYESK","tag":""},{"rank":2,"title":"《你大爷还是你大爷》【bilibili次元干杯】","metric":"6029442播放","url":"https://www.bilibili.com/video/BV13f12zEERX","tag":""},{"rank":3,"title":"我不仅用了屏障，还修改了Minecraft","metric":"3153710播放","url":"https://www.bilibili.com/video/BV1wM1uzZEKe","tag":""},{"rank":4,"title":"《少女前线：蓝蝶契约》「破茧测试」PV | 锋芒之间，裂茧成蝶","metric":"5170298播放","url":"https://www.bilibili.com/video/BV1Xf1xzoEiG","tag":""},{"rank":5,"title":"学玩这首西班牙蜘蛛歌，超越1225%的西语初学者！","metric":"1554328播放","url":"https://www.bilibili.com/video/BV1Ha1gzcEti","tag":""},{"rank":6,"title":"【漫士】所以，到底啥是黎曼猜想？怎么解决的？","metric":"2151958播放","url":"https://www.bilibili.com/video/BV1pB15zkET9","tag":""},{"rank":7,"title":"羊的驯化：如何同时征服人类的胃和虚荣心？","metric":"4559446播放","url":"https://www.bilibili.com/video/BV1HY1GzMEBB","tag":""},{"rank":8,"title":"“有些缘分命中注定”","metric":"5185524播放","url":"https://www.bilibili.com/video/BV1KW1HzKENK","tag":""},{"rank":9,"title":"当灭世灾异降临修仙世界，文明会如何发展？（1）","metric":"1523635播放","url":"https://www.bilibili.com/video/BV1q91DzMEDw","tag":""},{"rank":10,"title":"⚡对 对 子 战 神 10⚡","metric":"2944342播放","url":"https://www.bilibili.com/video/BV1rc1jz1EdM","tag":""},{"rank":11,"title":"7秒半的视频做1年？陶阿狗君的幕后有多离谱？","metric":"5411680播放","url":"https://www.bilibili.com/video/BV1Ci1Az5EsP","tag":""},{"rank":12,"title":"「第一人称」真实的《狮驼岭》有多恐怖？【AI全民制作人】","metric":"3591942播放","url":"https://www.bilibili.com/video/BV1dw1gzDErU","tag":""},{"rank":13,"title":"👩‍⚕️当皮医生是广西人~难搞哦","metric":"2643030播放","url":"https://www.bilibili.com/video/BV1dL1Tz5EJv","tag":""},{"rank":14,"title":"《毕业是你的谎言》","metric":"2254134播放","url":"https://www.bilibili.com/video/BV1db1VzfEw8","tag":""},{"rank":15,"title":"我得到了可以变身的手环丨ARCHETYPE｜原型05","metric":"2026438播放","url":"https://www.bilibili.com/video/BV1MR1MzqEqU","tag":""},{"rank":16,"title":"Hello大家好，我是来自XLG的ZmjjKK","metric":"1516536播放","url":"https://www.bilibili.com/video/BV1FM1XzmEep","tag":""},{"rank":17,"title":"⚡逆 天 擎 天 柱⚡","metric":"1507147播放","url":"https://www.bilibili.com/video/BV1Ua1XzcEdN","tag":""},{"rank":18,"title":"影史第三！最强超英片！万字解析《蜘蛛侠4》！","metric":"1241931播放","url":"https://www.bilibili.com/video/BV1Zt1LzME2h","tag":""},{"rank":19,"title":"遗憾吗","metric":"1209618播放","url":"https://www.bilibili.com/video/BV1gU1QzhENc","tag":""},{"rank":20,"title":"德国正面临最大危机","metric":"1343341播放","url":"https://www.bilibili.com/video/BV1g31hzKE31","tag":""},{"rank":21,"title":"【星铁校园篇合集1-5】校园生活，怎么全是修罗场？","metric":"1215165播放","url":"https://www.bilibili.com/video/BV1Sy1LztEJ8","tag":""},{"rank":22,"title":"过日子型霸总第二集，许飞新课件，厉娜新形态。超长七期reaction！","metric":"1120670播放","url":"https://www.bilibili.com/video/BV14t15zJEis","tag":""},{"rank":23,"title":"不看后悔！成都这物价疯了！","metric":"1979638播放","url":"https://www.bilibili.com/video/BV1Xy17zNEw7","tag":""},{"rank":24,"title":"《顶蜂作案》","metric":"3246316播放","url":"https://www.bilibili.com/video/BV1BE1pztEjd","tag":""},{"rank":25,"title":"快逃！那个动画又来了！2027年一月新番扫雷推荐【瓶子君152】","metric":"1158399播放","url":"https://www.bilibili.com/video/BV16f1VzgEfu","tag":""},{"rank":26,"title":"嘿！死鬼！","metric":"2811997播放","url":"https://www.bilibili.com/video/BV1ZW11zpE4u","tag":""},{"rank":27,"title":"《绝区零》挽昼EP | 妈妈","metric":"933323播放","url":"https://www.bilibili.com/video/BV1V41uz1EG5","tag":""},{"rank":28,"title":"地牢酒馆-36《夯克的新房间与酒桌游戏》","metric":"1176532播放","url":"https://www.bilibili.com/video/BV1Ku1LzHEpW","tag":""},{"rank":29,"title":"狗熊岭决战","metric":"2447939播放","url":"https://www.bilibili.com/video/BV18m1KzeEbi","tag":""},{"rank":30,"title":"把宇宙对半切分，直到普朗克长度 - Quantum Slice","metric":"2799137播放","url":"https://www.bilibili.com/video/BV1LC1gzXEN4","tag":""}]},{"platform":"今日头条","status":"ok","snapshot_time":"2026-12-02 09:05 CST","source_url":"https://www.toutiao.com/hot-event/hot-board/?origin=toutiao_pc","items":[{"rank":1,"title":"中国大使分享美国人用三蹦子接娃视频","metric":"3134热度","url":"https://www.toutiao.com/trending/7713558445336756243/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713558445336756243%22%2C%22hot_board_impr_id%22%3A%22202612020853014E75D723D86DED086888%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E5%9B%BD%E5%A4%A7%E4%BD%BF%E5%88%86%E4%BA%AB%E7%BE%8E%E5%9B%BD%E4%BA%BA%E7%94%A8%E4%B8%89%E8%B9%A6%E5%AD%90%E6%8E%A5%E5%A8%83%E8%A7%86%E9%A2%91%22%7D&rank=&style_id=40132&topic_id=7713558445336756243","tag":""},{"rank":2,"title":"巴菲特曾被曝48年不喝白开水","metric":"2835热度","url":"https://www.toutiao.com/trending/7713557161984511542/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713557161984511542%22%2C%22hot_board_impr_id%22%3A%22202612020853014E75D723D86DED086888%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%B7%B4%E8%8F%B2%E7%89%B9%E6%9B%BE%E8%A2%AB%E6%9B%9D48%E5%B9%B4%E4%B8%8D%E5%96%9D%E7%99%BD%E5%BC%80%E6%B0%B4%22%7D&rank=&style_id=40132&topic_id=7713557161984511542","tag":""},{"rank":3,"title":"“中餐”申遗成功 带你解码中式生活","metric":"2565热度","url":"https://www.toutiao.com/trending/7714222383502069298/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714222383502069298%22%2C%22hot_board_impr_id%22%3A%22202612020853014E75D723D86DED086888%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E2%80%9C%E4%B8%AD%E9%A4%90%E2%80%9D%E7%94%B3%E9%81%97%E6%88%90%E5%8A%9F+%E5%B8%A6%E4%BD%A0%E8%A7%A3%E7%A0%81%E4%B8%AD%E5%BC%8F%E7%94%9F%E6%B4%BB%22%7D&rank=&style_id=40132&topic_id=7714222383502069298","tag":""},{"rank":4,"title":"金正恩：发展朝中关系作为最坚定战略","metric":"2321热度","url":"https://www.toutiao.com/trending/7713502050205716004/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713502050205716004%22%2C%22hot_board_impr_id%22%3A%22202612020853014E75D723D86DED086888%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%87%91%E6%AD%A3%E6%81%A9%EF%BC%9A%E5%8F%91%E5%B1%95%E6%9C%9D%E4%B8%AD%E5%85%B3%E7%B3%BB%E4%BD%9C%E4%B8%BA%E6%9C%80%E5%9D%9A%E5%AE%9A%E6%88%98%E7%95%A5%22%7D&rank=&style_id=40132&topic_id=7713502050205716004","tag":""},{"rank":5,"title":"接班人悼念巴菲特","metric":"2100热度","url":"https://www.toutiao.com/trending/7714491615779343898/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714491615779343898%22%2C%22hot_board_impr_id%22%3A%22202612020853014E75D723D86DED086888%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%8E%A5%E7%8F%AD%E4%BA%BA%E6%82%BC%E5%BF%B5%E5%B7%B4%E8%8F%B2%E7%89%B9%22%7D&rank=&style_id=40132&topic_id=7714491615779343898","tag":""},{"rank":6,"title":"华为首款鸿蒙台式机开卖","metric":"1900热度","url":"https://www.toutiao.com/trending/7713995664858448410/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713995664858448410%22%2C%22hot_board_impr_id%22%3A%22202612020853014E75D723D86DED086888%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%8D%8E%E4%B8%BA%E9%A6%96%E6%AC%BE%E9%B8%BF%E8%92%99%E5%8F%B0%E5%BC%8F%E6%9C%BA%E5%BC%80%E5%8D%96%22%7D&rank=&style_id=40132&topic_id=7713995664858448410","tag":""},{"rank":7,"title":"金正恩访华孩童演唱《北京欢迎你》","metric":"1719热度","url":"https://www.toutiao.com/trending/7713036739140701750/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713036739140701750%22%2C%22hot_board_impr_id%22%3A%22202612020853014E75D723D86DED086888%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%87%91%E6%AD%A3%E6%81%A9%E8%AE%BF%E5%8D%8E%E5%AD%A9%E7%AB%A5%E6%BC%94%E5%94%B1%E3%80%8A%E5%8C%97%E4%BA%AC%E6%AC%A2%E8%BF%8E%E4%BD%A0%E3%80%8B%22%7D&rank=&style_id=40132&topic_id=7713036739140701750","tag":""},{"rank":8,"title":"巴菲特曾重仓比亚迪获利超40倍","metric":"1556热度","url":"https://www.toutiao.com/trending/7714493612222008870/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714493612222008870%22%2C%22hot_board_impr_id%22%3A%22202612020853014E75D723D86DED086888%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%B7%B4%E8%8F%B2%E7%89%B9%E6%9B%BE%E9%87%8D%E4%BB%93%E6%AF%94%E4%BA%9A%E8%BF%AA%E8%8E%B7%E5%88%A9%E8%B6%8540%E5%80%8D%22%7D&rank=&style_id=40132&topic_id=7714493612222008870","tag":""},{"rank":9,"title":"U17国足2-4塞尔维亚止步32强","metric":"1408热度","url":"https://www.toutiao.com/trending/7714474803473681961/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714474803473681961%22%2C%22hot_board_impr_id%22%3A%22202612020853014E75D723D86DED086888%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22U17%E5%9B%BD%E8%B6%B32-4%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E6%AD%A2%E6%AD%A532%E5%BC%BA%22%7D&rank=&style_id=40132&topic_id=7714474803473681961","tag":""},{"rank":10,"title":"金正恩：坚定支持一个中国政策","metric":"1274热度","url":"https://www.toutiao.com/trending/7713557161984478774/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713557161984478774%22%2C%22hot_board_impr_id%22%3A%22202612020853014E75D723D86DED086888%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%87%91%E6%AD%A3%E6%81%A9%EF%BC%9A%E5%9D%9A%E5%AE%9A%E6%94%AF%E6%8C%81%E4%B8%80%E4%B8%AA%E4%B8%AD%E5%9B%BD%E6%94%BF%E7%AD%96%22%7D&rank=&style_id=40132&topic_id=7713557161984478774","tag":""},{"rank":11,"title":"湖南石门桔子含致癌物？假的","metric":"1152热度","url":"https://www.toutiao.com/trending/7714160753841930278/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714160753841930278%22%2C%22hot_board_impr_id%22%3A%22202612020853014E75D723D86DED086888%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%B9%96%E5%8D%97%E7%9F%B3%E9%97%A8%E6%A1%94%E5%AD%90%E5%90%AB%E8%87%B4%E7%99%8C%E7%89%A9%EF%BC%9F%E5%81%87%E7%9A%84%22%7D&rank=&style_id=40132&topic_id=7714160753841930278","tag":""},{"rank":12,"title":"王力宏子女近况惹人担忧","metric":"1043热度","url":"https://www.toutiao.com/trending/7714370881792246298/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%220%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714370881792246298%22%2C%22hot_board_impr_id%22%3A%22202612020853014E75D723D86DED086888%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%8E%8B%E5%8A%9B%E5%AE%8F%E5%AD%90%E5%A5%B3%E8%BF%91%E5%86%B5%E6%83%B9%E4%BA%BA%E6%8B%85%E5%BF%A7%22%7D&rank=&style_id=40132&topic_id=7714370881792246298","tag":""},{"rank":13,"title":"巴菲特4大投资忠告","metric":"943热度","url":"https://www.toutiao.com/trending/7714494681119264265/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714494681119264265%22%2C%22hot_board_impr_id%22%3A%22202612020853014E75D723D86DED086888%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%B7%B4%E8%8F%B2%E7%89%B94%E5%A4%A7%E6%8A%95%E8%B5%84%E5%BF%A0%E5%91%8A%22%7D&rank=&style_id=40132&topic_id=7714494681119264265","tag":""},{"rank":14,"title":"U17世界杯改为一年一届","metric":"854热度","url":"https://www.toutiao.com/trending/7712561583205876275/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%229%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227712561583205876275%22%2C%22hot_board_impr_id%22%3A%22202612020853014E75D723D86DED086888%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22U17%E4%B8%96%E7%95%8C%E6%9D%AF%E6%94%B9%E4%B8%BA%E4%B8%80%E5%B9%B4%E4%B8%80%E5%B1%8A%22%7D&rank=&style_id=40132&topic_id=7712561583205876275","tag":""},{"rank":15,"title":"美股三大指数集体收涨AI概念股走高","metric":"772热度","url":"https://www.toutiao.com/trending/7714478219662986762/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714478219662986762%22%2C%22hot_board_impr_id%22%3A%22202612020853014E75D723D86DED086888%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%BE%8E%E8%82%A1%E4%B8%89%E5%A4%A7%E6%8C%87%E6%95%B0%E9%9B%86%E4%BD%93%E6%94%B6%E6%B6%A8AI%E6%A6%82%E5%BF%B5%E8%82%A1%E8%B5%B0%E9%AB%98%22%7D&rank=&style_id=40132&topic_id=7714478219662986762","tag":""},{"rank":16,"title":"比尔盖茨称巴菲特如父亲般存在","metric":"699热度","url":"https://www.toutiao.com/trending/7714498797866520073/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714498797866520073%22%2C%22hot_board_impr_id%22%3A%22202612020853014E75D723D86DED086888%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%AF%94%E5%B0%94%E7%9B%96%E8%8C%A8%E7%A7%B0%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%A6%82%E7%88%B6%E4%BA%B2%E8%88%AC%E5%AD%98%E5%9C%A8%22%7D&rank=&style_id=40132&topic_id=7714498797866520073","tag":""},{"rank":17,"title":"美商务部长不再愿意出席英伟达听证会","metric":"632热度","url":"https://www.toutiao.com/trending/7714432366345585161/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%220%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714432366345585161%22%2C%22hot_board_impr_id%22%3A%22202612020853014E75D723D86DED086888%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%BE%8E%E5%95%86%E5%8A%A1%E9%83%A8%E9%95%BF%E4%B8%8D%E5%86%8D%E6%84%BF%E6%84%8F%E5%87%BA%E5%B8%AD%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%90%AC%E8%AF%81%E4%BC%9A%22%7D&rank=&style_id=40132&topic_id=7714432366345585161","tag":""},{"rank":18,"title":"谢霆锋如何把卖烤肠做成十几亿的生意","metric":"572热度","url":"https://www.toutiao.com/trending/7714282284060249610/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714282284060249610%22%2C%22hot_board_impr_id%22%3A%22202612020853014E75D723D86DED086888%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%B0%A2%E9%9C%86%E9%94%8B%E5%A6%82%E4%BD%95%E6%8A%8A%E5%8D%96%E7%83%A4%E8%82%A0%E5%81%9A%E6%88%90%E5%8D%81%E5%87%A0%E4%BA%BF%E7%9A%84%E7%94%9F%E6%84%8F%22%7D&rank=&style_id=40132&topic_id=7714282284060249610","tag":""},{"rank":19,"title":"巴菲特最后一封股东信投资忠告","metric":"518热度","url":"https://www.toutiao.com/trending/7714499088145796646/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714499088145796646%22%2C%22hot_board_impr_id%22%3A%22202612020853014E75D723D86DED086888%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%B7%B4%E8%8F%B2%E7%89%B9%E6%9C%80%E5%90%8E%E4%B8%80%E5%B0%81%E8%82%A1%E4%B8%9C%E4%BF%A1%E6%8A%95%E8%B5%84%E5%BF%A0%E5%91%8A%22%7D&rank=&style_id=40132&topic_id=7714499088145796646","tag":""},{"rank":20,"title":"俄指责北约备战是丧失理智","metric":"468热度","url":"https://www.toutiao.com/trending/7714304788271514150/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714304788271514150%22%2C%22hot_board_impr_id%22%3A%22202612020853014E75D723D86DED086888%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%BF%84%E6%8C%87%E8%B4%A3%E5%8C%97%E7%BA%A6%E5%A4%87%E6%88%98%E6%98%AF%E4%B8%A7%E5%A4%B1%E7%90%86%E6%99%BA%22%7D&rank=&style_id=40132&topic_id=7714304788271514150","tag":""},{"rank":21,"title":"中方驳斥日方改称“南京事件”","metric":"424热度","url":"https://www.toutiao.com/trending/7713826616987942931/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713826616987942931%22%2C%22hot_board_impr_id%22%3A%22202612020853014E75D723D86DED086888%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E6%96%B9%E9%A9%B3%E6%96%A5%E6%97%A5%E6%96%B9%E6%94%B9%E7%A7%B0%E2%80%9C%E5%8D%97%E4%BA%AC%E4%BA%8B%E4%BB%B6%E2%80%9D%22%7D&rank=&style_id=40132&topic_id=7713826616987942931","tag":""},{"rank":22,"title":"苹果CEO特努斯悼念巴菲特","metric":"383热度","url":"https://www.toutiao.com/trending/7714488491941416474/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714488491941416474%22%2C%22hot_board_impr_id%22%3A%22202612020853014E75D723D86DED086888%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%8B%B9%E6%9E%9CCEO%E7%89%B9%E5%8A%AA%E6%96%AF%E6%82%BC%E5%BF%B5%E5%B7%B4%E8%8F%B2%E7%89%B9%22%7D&rank=&style_id=40132&topic_id=7714488491941416474","tag":""},{"rank":23,"title":"日本被美国敲了一笔大竹杠","metric":"347热度","url":"https://www.toutiao.com/trending/7713742240526647337/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713742240526647337%22%2C%22hot_board_impr_id%22%3A%22202612020853014E75D723D86DED086888%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%97%A5%E6%9C%AC%E8%A2%AB%E7%BE%8E%E5%9B%BD%E6%95%B2%E4%BA%86%E4%B8%80%E7%AC%94%E5%A4%A7%E7%AB%B9%E6%9D%A0%22%7D&rank=&style_id=40132&topic_id=7713742240526647337","tag":""},{"rank":24,"title":"业内：A股反弹行情已逐步展开","metric":"314热度","url":"https://www.toutiao.com/trending/7714269556667875890/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714269556667875890%22%2C%22hot_board_impr_id%22%3A%22202612020853014E75D723D86DED086888%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%9A%E5%86%85%EF%BC%9AA%E8%82%A1%E5%8F%8D%E5%BC%B9%E8%A1%8C%E6%83%85%E5%B7%B2%E9%80%90%E6%AD%A5%E5%B1%95%E5%BC%80%22%7D&rank=&style_id=40132&topic_id=7714269556667875890","tag":""},{"rank":25,"title":"武警一级警士长过孝华深情告别军营","metric":"284热度","url":"https://www.toutiao.com/trending/7714062089740862003/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714062089740862003%22%2C%22hot_board_impr_id%22%3A%22202612020853014E75D723D86DED086888%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%AD%A6%E8%AD%A6%E4%B8%80%E7%BA%A7%E8%AD%A6%E5%A3%AB%E9%95%BF%E8%BF%87%E5%AD%9D%E5%8D%8E%E6%B7%B1%E6%83%85%E5%91%8A%E5%88%AB%E5%86%9B%E8%90%A5%22%7D&rank=&style_id=40132&topic_id=7714062089740862003","tag":""},{"rank":26,"title":"河南99%以上艾滋感染为性传播","metric":"257热度","url":"https://www.toutiao.com/trending/7713771175663321610/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713771175663321610%22%2C%22hot_board_impr_id%22%3A%22202612020853014E75D723D86DED086888%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%B2%B3%E5%8D%9799%25%E4%BB%A5%E4%B8%8A%E8%89%BE%E6%BB%8B%E6%84%9F%E6%9F%93%E4%B8%BA%E6%80%A7%E4%BC%A0%E6%92%AD%22%7D&rank=&style_id=40132&topic_id=7713771175663321610","tag":""},{"rank":27,"title":"中央决定任职 省委书记为何还要选举","metric":"232热度","url":"https://www.toutiao.com/trending/7714301361017766451/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714301361017766451%22%2C%22hot_board_impr_id%22%3A%22202612020853014E75D723D86DED086888%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E5%A4%AE%E5%86%B3%E5%AE%9A%E4%BB%BB%E8%81%8C+%E7%9C%81%E5%A7%94%E4%B9%A6%E8%AE%B0%E4%B8%BA%E4%BD%95%E8%BF%98%E8%A6%81%E9%80%89%E4%B8%BE%22%7D&rank=&style_id=40132&topic_id=7714301361017766451","tag":""},{"rank":28,"title":"机构：市场超跌后将迎大级别反弹","metric":"210热度","url":"https://www.toutiao.com/trending/7714301489585619466/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714301489585619466%22%2C%22hot_board_impr_id%22%3A%22202612020853014E75D723D86DED086888%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%9C%BA%E6%9E%84%EF%BC%9A%E5%B8%82%E5%9C%BA%E8%B6%85%E8%B7%8C%E5%90%8E%E5%B0%86%E8%BF%8E%E5%A4%A7%E7%BA%A7%E5%88%AB%E5%8F%8D%E5%BC%B9%22%7D&rank=&style_id=40132&topic_id=7714301489585619466","tag":""},{"rank":29,"title":"印度宇航员谈太空雄心","metric":"190热度","url":"https://www.toutiao.com/trending/7714336279475356170/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714336279475356170%22%2C%22hot_board_impr_id%22%3A%22202612020853014E75D723D86DED086888%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%8D%B0%E5%BA%A6%E5%AE%87%E8%88%AA%E5%91%98%E8%B0%88%E5%A4%AA%E7%A9%BA%E9%9B%84%E5%BF%83%22%7D&rank=&style_id=40132&topic_id=7714336279475356170","tag":""},{"rank":30,"title":"中国航天解锁了什么新能力","metric":"172热度","url":"https://www.toutiao.com/trending/7714246721148030483/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714246721148030483%22%2C%22hot_board_impr_id%22%3A%22202612020853014E75D723D86DED086888%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%A4%A9%E8%A7%A3%E9%94%81%E4%BA%86%E4%BB%80%E4%B9%88%E6%96%B0%E8%83%BD%E5%8A%9B%22%7D&rank=&style_id=40132&topic_id=7714246721148030483","tag":""},{"rank":31,"title":"夫妻先后确诊肠癌 医生这样解释","metric":"156热度","url":"https://www.toutiao.com/trending/7714312500770160683/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714312500770160683%22%2C%22hot_board_impr_id%22%3A%22202612020853014E75D723D86DED086888%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%A4%AB%E5%A6%BB%E5%85%88%E5%90%8E%E7%A1%AE%E8%AF%8A%E8%82%A0%E7%99%8C+%E5%8C%BB%E7%94%9F%E8%BF%99%E6%A0%B7%E8%A7%A3%E9%87%8A%22%7D&rank=&style_id=40132&topic_id=7714312500770160683","tag":""},{"rank":32,"title":"张雪公布公司年货年终奖","metric":"141热度","url":"https://www.toutiao.com/trending/7714331052781847090/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714331052781847090%22%2C%22hot_board_impr_id%22%3A%22202612020853014E75D723D86DED086888%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%BC%A0%E9%9B%AA%E5%85%AC%E5%B8%83%E5%85%AC%E5%8F%B8%E5%B9%B4%E8%B4%A7%E5%B9%B4%E7%BB%88%E5%A5%96%22%7D&rank=&style_id=40132&topic_id=7714331052781847090","tag":""},{"rank":33,"title":"足坛名宿谈U17国足","metric":"127热度","url":"https://www.toutiao.com/trending/7714427757635289626/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714427757635289626%22%2C%22hot_board_impr_id%22%3A%22202612020853014E75D723D86DED086888%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%B6%B3%E5%9D%9B%E5%90%8D%E5%AE%BF%E8%B0%88U17%E5%9B%BD%E8%B6%B3%22%7D&rank=&style_id=40132&topic_id=7714427757635289626","tag":""},{"rank":34,"title":"电动自行车“远光刺客”成出行隐患","metric":"115热度","url":"https://www.toutiao.com/trending/7714285266228249126/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714285266228249126%22%2C%22hot_board_impr_id%22%3A%22202612020853014E75D723D86DED086888%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%94%B5%E5%8A%A8%E8%87%AA%E8%A1%8C%E8%BD%A6%E2%80%9C%E8%BF%9C%E5%85%89%E5%88%BA%E5%AE%A2%E2%80%9D%E6%88%90%E5%87%BA%E8%A1%8C%E9%9A%90%E6%82%A3%22%7D&rank=&style_id=40132&topic_id=7714285266228249126","tag":""},{"rank":35,"title":"馄饨店工作人员给狗擦完屁股擦台面","metric":"104热度","url":"https://www.toutiao.com/trending/7714263559887045146/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714263559887045146%22%2C%22hot_board_impr_id%22%3A%22202612020853014E75D723D86DED086888%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%A6%84%E9%A5%A8%E5%BA%97%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%91%98%E7%BB%99%E7%8B%97%E6%93%A6%E5%AE%8C%E5%B1%81%E8%82%A1%E6%93%A6%E5%8F%B0%E9%9D%A2%22%7D&rank=&style_id=40132&topic_id=7714263559887045146","tag":""},{"rank":36,"title":"12月的31℃不是“热闹”是信号","metric":"94热度","url":"https://www.toutiao.com/trending/7713937110855975450/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713937110855975450%22%2C%22hot_board_impr_id%22%3A%22202612020853014E75D723D86DED086888%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%2212%E6%9C%88%E7%9A%8431%E2%84%83%E4%B8%8D%E6%98%AF%E2%80%9C%E7%83%AD%E9%97%B9%E2%80%9D%E6%98%AF%E4%BF%A1%E5%8F%B7%22%7D&rank=&style_id=40132&topic_id=7713937110855975450","tag":""},{"rank":37,"title":"亚足联5队世少赛淘汰赛全灭","metric":"85热度","url":"https://www.toutiao.com/trending/7714394253439386122/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714394253439386122%22%2C%22hot_board_impr_id%22%3A%22202612020853014E75D723D86DED086888%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%BA%9A%E8%B6%B3%E8%81%945%E9%98%9F%E4%B8%96%E5%B0%91%E8%B5%9B%E6%B7%98%E6%B1%B0%E8%B5%9B%E5%85%A8%E7%81%AD%22%7D&rank=&style_id=40132&topic_id=7714394253439386122","tag":""},{"rank":38,"title":"男子恋爱被骗还被感染艾滋","metric":"77热度","url":"https://www.toutiao.com/trending/7714267567612150282/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714267567612150282%22%2C%22hot_board_impr_id%22%3A%22202612020853014E75D723D86DED086888%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%94%B7%E5%AD%90%E6%81%8B%E7%88%B1%E8%A2%AB%E9%AA%97%E8%BF%98%E8%A2%AB%E6%84%9F%E6%9F%93%E8%89%BE%E6%BB%8B%22%7D&rank=&style_id=40132&topic_id=7714267567612150282","tag":""},{"rank":39,"title":"美媒：中国大飞机全线进击","metric":"70热度","url":"https://www.toutiao.com/trending/7714184153801867785/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%220%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714184153801867785%22%2C%22hot_board_impr_id%22%3A%22202612020853014E75D723D86DED086888%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%BE%8E%E5%AA%92%EF%BC%9A%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%A3%9E%E6%9C%BA%E5%85%A8%E7%BA%BF%E8%BF%9B%E5%87%BB%22%7D&rank=&style_id=40132&topic_id=7714184153801867785","tag":""},{"rank":40,"title":"天罡系统与北斗有何不同","metric":"63热度","url":"https://www.toutiao.com/trending/7714314179246558774/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714314179246558774%22%2C%22hot_board_impr_id%22%3A%22202612020853014E75D723D86DED086888%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%A4%A9%E7%BD%A1%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%8C%97%E6%96%97%E6%9C%89%E4%BD%95%E4%B8%8D%E5%90%8C%22%7D&rank=&style_id=40132&topic_id=7714314179246558774","tag":""},{"rank":41,"title":"菲律宾防长叫板总统有何意图","metric":"57热度","url":"https://www.toutiao.com/trending/7714100759855383091/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%220%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714100759855383091%22%2C%22hot_board_impr_id%22%3A%22202612020853014E75D723D86DED086888%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%8F%B2%E5%BE%8B%E5%AE%BE%E9%98%B2%E9%95%BF%E5%8F%AB%E6%9D%BF%E6%80%BB%E7%BB%9F%E6%9C%89%E4%BD%95%E6%84%8F%E5%9B%BE%22%7D&rank=&style_id=40132&topic_id=7714100759855383091","tag":""},{"rank":42,"title":"詹俊评U17国足：拼劲值得肯定","metric":"51热度","url":"https://www.toutiao.com/trending/7714339153933058598/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2216%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714339153933058598%22%2C%22hot_board_impr_id%22%3A%22202612020853014E75D723D86DED086888%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%A9%B9%E4%BF%8A%E8%AF%84U17%E5%9B%BD%E8%B6%B3%EF%BC%9A%E6%8B%BC%E5%8A%B2%E5%80%BC%E5%BE%97%E8%82%AF%E5%AE%9A%22%7D&rank=&style_id=40132&topic_id=7714339153933058598","tag":""},{"rank":43,"title":"青年学生每年新发艾滋超3000例","metric":"46热度","url":"https://www.toutiao.com/trending/7713967061341356594/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713967061341356594%22%2C%22hot_board_impr_id%22%3A%22202612020853014E75D723D86DED086888%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%9D%92%E5%B9%B4%E5%AD%A6%E7%94%9F%E6%AF%8F%E5%B9%B4%E6%96%B0%E5%8F%91%E8%89%BE%E6%BB%8B%E8%B6%853000%E4%BE%8B%22%7D&rank=&style_id=40132&topic_id=7713967061341356594","tag":""},{"rank":44,"title":"纽约股市三大股指1日显著上涨","metric":"42热度","url":"https://www.toutiao.com/trending/7714450930394120730/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714450930394120730%22%2C%22hot_board_impr_id%22%3A%22202612020853014E75D723D86DED086888%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%BA%BD%E7%BA%A6%E8%82%A1%E5%B8%82%E4%B8%89%E5%A4%A7%E8%82%A1%E6%8C%871%E6%97%A5%E6%98%BE%E8%91%97%E4%B8%8A%E6%B6%A8%22%7D&rank=&style_id=40132&topic_id=7714450930394120730","tag":""},{"rank":45,"title":"滴滴充电已成为更多车主的首选了吗","metric":"38热度","url":"https://www.toutiao.com/trending/7714301918138338870/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714301918138338870%22%2C%22hot_board_impr_id%22%3A%22202612020853014E75D723D86DED086888%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%BB%B4%E6%BB%B4%E5%85%85%E7%94%B5%E5%B7%B2%E6%88%90%E4%B8%BA%E6%9B%B4%E5%A4%9A%E8%BD%A6%E4%B8%BB%E7%9A%84%E9%A6%96%E9%80%89%E4%BA%86%E5%90%97%22%7D&rank=&style_id=40132&topic_id=7714301918138338870","tag":""},{"rank":46,"title":"U17世界杯16强对阵出炉","metric":"34热度","url":"https://www.toutiao.com/trending/7714133513629024292/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%228%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714133513629024292%22%2C%22hot_board_impr_id%22%3A%22202612020853014E75D723D86DED086888%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22U17%E4%B8%96%E7%95%8C%E6%9D%AF16%E5%BC%BA%E5%AF%B9%E9%98%B5%E5%87%BA%E7%82%89%22%7D&rank=&style_id=40132&topic_id=7714133513629024292","tag":""},{"rank":47,"title":"伏羊食俗入选中餐申遗子项","metric":"31热度","url":"https://www.toutiao.com/trending/7714249637712134665/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714249637712134665%22%2C%22hot_board_impr_id%22%3A%22202612020853014E75D723D86DED086888%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%BC%8F%E7%BE%8A%E9%A3%9F%E4%BF%97%E5%85%A5%E9%80%89%E4%B8%AD%E9%A4%90%E7%94%B3%E9%81%97%E5%AD%90%E9%A1%B9%22%7D&rank=&style_id=40132&topic_id=7714249637712134665","tag":""},{"rank":48,"title":"海军三型舰载机抵达佛山机场","metric":"28热度","url":"https://www.toutiao.com/trending/7714315645143663113/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714315645143663113%22%2C%22hot_board_impr_id%22%3A%22202612020853014E75D723D86DED086888%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%B5%B7%E5%86%9B%E4%B8%89%E5%9E%8B%E8%88%B0%E8%BD%BD%E6%9C%BA%E6%8A%B5%E8%BE%BE%E4%BD%9B%E5%B1%B1%E6%9C%BA%E5%9C%BA%22%7D&rank=&style_id=40132&topic_id=7714315645143663113","tag":""},{"rank":49,"title":"大量铜板被运往中国只为套利吗","metric":"25热度","url":"https://www.toutiao.com/trending/7714333002263694889/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714333002263694889%22%2C%22hot_board_impr_id%22%3A%22202612020853014E75D723D86DED086888%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%A4%A7%E9%87%8F%E9%93%9C%E6%9D%BF%E8%A2%AB%E8%BF%90%E5%BE%80%E4%B8%AD%E5%9B%BD%E5%8F%AA%E4%B8%BA%E5%A5%97%E5%88%A9%E5%90%97%22%7D&rank=&style_id=40132&topic_id=7714333002263694889","tag":""},{"rank":50,"title":"俄炸塌乌战略大桥意味着什么","metric":"23热度","url":"https://www.toutiao.com/trending/7714386365902753334/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714386365902753334%22%2C%22hot_board_impr_id%22%3A%22202612020853014E75D723D86DED086888%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%BF%84%E7%82%B8%E5%A1%8C%E4%B9%8C%E6%88%98%E7%95%A5%E5%A4%A7%E6%A1%A5%E6%84%8F%E5%91%B3%E7%9D%80%E4%BB%80%E4%B9%88%22%7D&rank=&style_id=40132&topic_id=7714386365902753334","tag":""}]},{"platform":"快手","status":"unavailable","snapshot_time":"2026-12-02 09:05 CST","source_url":"https://whatshot.top/news/kuaishou?view=detail","items":[]},{"platform":"腾讯新闻","status":"unavailable","snapshot_time":"2026-12-02 09:05 CST","source_url":"https://whatshot.top/news/qq-news?view=detail","items":[]},{"platform":"X","status":"partial","snapshot_time":"2026-12-02 09:05 CST","source_url":"https://twittrend.jp/world/","items":[]}],"methodology_notes":["date","fetch_time","status_summary","issues","管道化说明（方案 B）：构建层从 data/raw/2026-12-02/ 标准输入组装，脚本不含任何词条字面量；异动雷达/平台 SLA/月度累计由历史快照计算。"],"intelligence":{"delta":{"comparison_date":"2026-12-01","available":true,"new_events":[{"title":"U17世界杯国少2:4塞尔维亚","category":"体育","platforms":["抖音"],"rank":1},{"title":"让世界见识到中餐的厉害","category":"社会民生","platforms":["抖音"],"rank":2},{"title":"股神巴菲特去世","category":"财经","platforms":["抖音","百度热榜参考"],"rank":3}],"gone_events":[{"title":"金正恩启程访问中国","category":"时政军事","platforms":["今日头条","百度","快手","知乎","抖音"]},{"title":"火箭110:105战胜湖人","category":"体育","platforms":["抖音","百度","今日头条"]},{"title":"小米YU7GT官宣将涨价","category":"财经","platforms":["抖音","百度","今日头条","微博"]},{"title":"神舟二十三号返回·航天70周年","category":"科技AI","platforms":["抖音","快手","腾讯新闻"]},{"title":"中国留学生将日本女子推下站台撞死","category":"社会民生","platforms":["今日头条"]},{"title":"官方通报12名师范生被口头解聘","category":"社会民生","platforms":["今日头条"]},{"title":"丁俊晖6-5逆转卡特晋级16强","category":"体育","platforms":["抖音","快手"]},{"title":"王耀庆已离婚","category":"文娱","platforms":["微博","百度","今日头条"]},{"title":"汪海林谈影视市场·黄渤接不到戏","category":"文娱","platforms":["知乎","百度"]},{"title":"A股午评：创业板指半日跌超2%","category":"财经","platforms":["百度","微博"]},{"title":"王楚钦3:0战胜关文皓","category":"体育","platforms":["抖音"]},{"title":"孩子出生没生殖器医院判赔11万","category":"社会民生","platforms":["微博","快手"]},{"title":"60岁以上老年人艾滋感染率攀升","category":"社会民生","platforms":["快手"]},{"title":"高市早苗花天价搞妆造挨批","category":"时政军事","platforms":["今日头条"]},{"title":"12月起新规将影响你我生活","category":"财经","platforms":["腾讯新闻"]}],"rank_moves":[],"platform_new_entries":{"抖音":["12月必跳的丁程鑫舞蹈挑战","12月等来边伯贤更新抖音cha了","2026旅行最快乐瞬间","2026星光大赏首批阵容名单","EXO KASE小分队新歌上线","U17世界杯国少2:4塞尔维亚","“中餐”申遗成功","“湖南石门桔子含致癌物”不实","“股神”巴菲特去世","七颗猩猩王妈正式进军AI短剧界"],"B站":["7秒半的视频做1年？陶阿狗君的幕后有多离谱？","Hello大家好，我是来自XLG的ZmjjKK","“有些缘分命中注定”","⚡对 对 子 战 神 10⚡","⚡逆 天 擎 天 柱⚡","《少女前线：蓝蝶契约》「破茧测试」PV | 锋芒之间，裂茧成蝶","《毕业是你的谎言》","《绝区零》挽昼EP | 妈妈","《顶蜂作案》","「第一人称」真实的《狮驼岭》有多恐怖？【AI全民制作人】"],"今日头条":["12月的31℃不是“热闹”是信号","U17世界杯16强对阵出炉","U17世界杯改为一年一届","U17国足2-4塞尔维亚止步32强","“中餐”申遗成功 带你解码中式生活","业内：A股反弹行情已逐步展开","中国大使分享美国人用三蹦子接娃视频","中国航天解锁了什么新能力","中央决定任职 省委书记为何还要选举","中方驳斥日方改称“南京事件”"]},"summary":"较昨日新增 3 条事件、15 条退出、0 条位次变动；平台新增词条合计 30 条。"},"sla":{"window_start":"2026-11-03","window_end":"2026-12-02","platforms":[{"platform":"微博","days_observed":2,"counts":{"ok":0,"partial":2,"unavailable":0},"availability_rate":0.0,"tier":"L2"},{"platform":"抖音","days_observed":2,"counts":{"ok":1,"partial":1,"unavailable":0},"availability_rate":0.5,"tier":"L1"},{"platform":"知乎","days_observed":2,"counts":{"ok":0,"partial":2,"unavailable":0},"availability_rate":0.0,"tier":"L2"},{"platform":"B站","days_observed":2,"counts":{"ok":0,"partial":2,"unavailable":0},"availability_rate":0.0,"tier":"L2"},{"platform":"百度","days_observed":2,"counts":{"ok":1,"partial":1,"unavailable":0},"availability_rate":0.5,"tier":"L2"},{"platform":"今日头条","days_observed":2,"counts":{"ok":2,"partial":0,"unavailable":0},"availability_rate":1.0,"tier":"L1"},{"platform":"快手","days_observed":2,"counts":{"ok":0,"partial":2,"unavailable":0},"availability_rate":0.0,"tier":"L2"},{"platform":"腾讯新闻","days_observed":2,"counts":{"ok":0,"partial":2,"unavailable":0},"availability_rate":0.0,"tier":"L2"},{"platform":"X","days_observed":2,"counts":{"ok":0,"partial":2,"unavailable":0},"availability_rate":0.0,"tier":"L2"}]},"monthly_cumulative":{"month":"2026-12","scope":"all_history","snapshot_days":3,"method":"按全部历史每日快照中 daily_people_top10 的真实在榜天数统计（跨月持久累计，天数降序、最佳位次升序）；与检索式月度榜并列，不覆盖、不换算热度","items":[{"rank":1,"name":"金正恩","days_on_board":2,"best_rank":1,"platforms":["今日头条","微博","快手","抖音","百度","知乎"],"dates":["2026-11-30","2026-12-01"]},{"rank":2,"name":"杜兰特（勇士-快船战）","days_on_board":1,"best_rank":2,"platforms":["今日头条","微博","抖音","百度"],"dates":["2026-11-30"]},{"rank":3,"name":"丁俊晖","days_on_board":1,"best_rank":2,"platforms":["快手","抖音"],"dates":["2026-12-01"]},{"rank":4,"name":"向鹏 / 黄友政","days_on_board":1,"best_rank":3,"platforms":["微博","抖音"],"dates":["2026-11-30"]},{"rank":5,"name":"王耀庆","days_on_board":1,"best_rank":3,"platforms":["今日头条","微博","百度"],"dates":["2026-12-01"]},{"rank":6,"name":"张朝阳","days_on_board":1,"best_rank":4,"platforms":["知乎"],"dates":["2026-11-30"]},{"rank":7,"name":"王楚钦","days_on_board":1,"best_rank":4,"platforms":["抖音"],"dates":["2026-12-01"]},{"rank":8,"name":"周琦（男篮世预赛）","days_on_board":1,"best_rank":5,"platforms":["今日头条","抖音","知乎"],"dates":["2026-11-30"]},{"rank":9,"name":"雷军","days_on_board":1,"best_rank":5,"platforms":["微博","抖音","百度"],"dates":["2026-12-01"]},{"rank":10,"name":"伊能静","days_on_board":1,"best_rank":6,"platforms":["微博"],"dates":["2026-11-30"]}]},"history_index":{"2026-11-30":{"headline":"神23返回3航天员着陆；金正恩访华登抖音榜首；男篮加时负黎巴嫩官方致歉，多平台刷屏","cross_platform_highlights":[{"title_or_person":"神舟二十三号返回，3 名航天员着陆","category":"科技AI"},{"title_or_person":"金正恩将访华","category":"时政军事"},{"title_or_person":"中国男篮加时 100:101 不敌黎巴嫩，官方向球迷致歉","category":"体育"},{"title_or_person":"勇士主场战胜快船，快船 7 连败","category":"体育"},{"title_or_person":"巴基斯坦航天员顺利出舱","category":"科技AI"},{"title_or_person":"今晚国内油价下调 / 新一轮调整或上涨","category":"财经"},{"title_or_person":"34 米人行横道绿灯仅 12 秒致残疾人过街身亡","category":"社会民生"},{"title_or_person":"阿斯麦 CEO 提议对华出售老一代设备","category":"科技AI"},{"title_or_person":"张朝阳：庆幸搜狐没做大模型","category":"科技AI"},{"title_or_person":"特朗普回应泽连斯基重大妥协","category":"时政军事"},{"title_or_person":"马斯克、黄仁勋等被曝利用漏洞避税","category":"财经"},{"title_or_person":"向鹏、黄友政确认加盟德甲联赛","category":"体育"},{"title_or_person":"阿森纳 2:2 曼城","category":"体育"},{"title_or_person":"X（推特）全球时点趋势：Browns / Raiders / Chivas","category":"体育"},{"title_or_person":"A股继续爆发大涨 / 央行 26 年来首次大修存贷款利率","category":"财经"}],"platform_status":{"微博":"partial","抖音":"partial","知乎":"partial","B站":"partial","百度":"ok","今日头条":"ok","快手":"partial","腾讯新闻":"partial","X":"partial"}},"2026-12-01":{"headline":"金正恩启程访华登头条/百度/快手榜首；火箭110:105胜湖人；小米YU7GT官宣涨价多平台刷屏","cross_platform_highlights":[{"title_or_person":"金正恩启程访问中国","category":"时政军事"},{"title_or_person":"火箭110:105战胜湖人","category":"体育"},{"title_or_person":"小米YU7GT官宣将涨价","category":"财经"},{"title_or_person":"神舟二十三号返回·航天70周年","category":"科技AI"},{"title_or_person":"中国留学生将日本女子推下站台撞死","category":"社会民生"},{"title_or_person":"官方通报12名师范生被口头解聘","category":"社会民生"},{"title_or_person":"丁俊晖6-5逆转卡特晋级16强","category":"体育"},{"title_or_person":"王耀庆已离婚","category":"文娱"},{"title_or_person":"汪海林谈影视市场·黄渤接不到戏","category":"文娱"},{"title_or_person":"A股午评：创业板指半日跌超2%","category":"财经"},{"title_or_person":"王楚钦3:0战胜关文皓","category":"体育"},{"title_or_person":"孩子出生没生殖器医院判赔11万","category":"社会民生"},{"title_or_person":"60岁以上老年人艾滋感染率攀升","category":"社会民生"},{"title_or_person":"高市早苗花天价搞妆造挨批","category":"时政军事"},{"title_or_person":"12月起新规将影响你我生活","category":"财经"}],"platform_status":{"微博":"partial","抖音":"ok","知乎":"partial","B站":"partial","百度":"partial","今日头条":"ok","快手":"partial","腾讯新闻":"partial","X":"partial"}},"2026-12-02":{"headline":"U17国少2:4塞尔维亚登抖音榜首；巴菲特去世引关注；中餐申遗成功获热议","cross_platform_highlights":[{"title_or_person":"U17世界杯国少2:4塞尔维亚","category":"体育"},{"title_or_person":"让世界见识到中餐的厉害","category":"社会民生"},{"title_or_person":"股神巴菲特去世","category":"财经"}],"platform_status":{"抖音":"ok","百度":"unavailable","微博":"partial","知乎":"unavailable","B站":"ok","今日头条":"ok","快手":"unavailable","腾讯新闻":"unavailable","X":"partial"}}}}}</script>
+<script type="application/json" id="hbHistory">{"2026-11-30":{"headline":"神23返回3航天员着陆；金正恩访华登抖音榜首；男篮加时负黎巴嫩官方致歉，多平台刷屏","cross_platform_highlights":[{"title_or_person":"神舟二十三号返回，3 名航天员着陆","category":"科技AI"},{"title_or_person":"金正恩将访华","category":"时政军事"},{"title_or_person":"中国男篮加时 100:101 不敌黎巴嫩，官方向球迷致歉","category":"体育"},{"title_or_person":"勇士主场战胜快船，快船 7 连败","category":"体育"},{"title_or_person":"巴基斯坦航天员顺利出舱","category":"科技AI"},{"title_or_person":"今晚国内油价下调 / 新一轮调整或上涨","category":"财经"},{"title_or_person":"34 米人行横道绿灯仅 12 秒致残疾人过街身亡","category":"社会民生"},{"title_or_person":"阿斯麦 CEO 提议对华出售老一代设备","category":"科技AI"},{"title_or_person":"张朝阳：庆幸搜狐没做大模型","category":"科技AI"},{"title_or_person":"特朗普回应泽连斯基重大妥协","category":"时政军事"},{"title_or_person":"马斯克、黄仁勋等被曝利用漏洞避税","category":"财经"},{"title_or_person":"向鹏、黄友政确认加盟德甲联赛","category":"体育"},{"title_or_person":"阿森纳 2:2 曼城","category":"体育"},{"title_or_person":"X（推特）全球时点趋势：Browns / Raiders / Chivas","category":"体育"},{"title_or_person":"A股继续爆发大涨 / 央行 26 年来首次大修存贷款利率","category":"财经"}],"platform_status":{"微博":"partial","抖音":"partial","知乎":"partial","B站":"partial","百度":"ok","今日头条":"ok","快手":"partial","腾讯新闻":"partial","X":"partial"}},"2026-12-01":{"headline":"金正恩启程访华登头条/百度/快手榜首；火箭110:105胜湖人；小米YU7GT官宣涨价多平台刷屏","cross_platform_highlights":[{"title_or_person":"金正恩启程访问中国","category":"时政军事"},{"title_or_person":"火箭110:105战胜湖人","category":"体育"},{"title_or_person":"小米YU7GT官宣将涨价","category":"财经"},{"title_or_person":"神舟二十三号返回·航天70周年","category":"科技AI"},{"title_or_person":"中国留学生将日本女子推下站台撞死","category":"社会民生"},{"title_or_person":"官方通报12名师范生被口头解聘","category":"社会民生"},{"title_or_person":"丁俊晖6-5逆转卡特晋级16强","category":"体育"},{"title_or_person":"王耀庆已离婚","category":"文娱"},{"title_or_person":"汪海林谈影视市场·黄渤接不到戏","category":"文娱"},{"title_or_person":"A股午评：创业板指半日跌超2%","category":"财经"},{"title_or_person":"王楚钦3:0战胜关文皓","category":"体育"},{"title_or_person":"孩子出生没生殖器医院判赔11万","category":"社会民生"},{"title_or_person":"60岁以上老年人艾滋感染率攀升","category":"社会民生"},{"title_or_person":"高市早苗花天价搞妆造挨批","category":"时政军事"},{"title_or_person":"12月起新规将影响你我生活","category":"财经"}],"platform_status":{"微博":"partial","抖音":"ok","知乎":"partial","B站":"partial","百度":"partial","今日头条":"ok","快手":"partial","腾讯新闻":"partial","X":"partial"}},"2026-12-02":{"headline":"U17国少2:4塞尔维亚登抖音榜首；巴菲特去世引关注；中餐申遗成功获热议","cross_platform_highlights":[{"title_or_person":"U17世界杯国少2:4塞尔维亚","category":"体育"},{"title_or_person":"让世界见识到中餐的厉害","category":"社会民生"},{"title_or_person":"股神巴菲特去世","category":"财经"}],"platform_status":{"抖音":"ok","百度":"unavailable","微博":"partial","知乎":"unavailable","B站":"ok","今日头条":"ok","快手":"unavailable","腾讯新闻":"unavailable","X":"partial"}}}</script>
+<script>
+(function(){
+  "use strict";
+  var DATA = JSON.parse(document.getElementById("hbData").textContent);
+  function escapeHtml(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){
+    return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+  var esc = escapeHtml;
+  // URL 协议白名单：只放行 http(s)，阻断 javascript:/data:/vbscript: 等注入
+  function safeUrl(u){
+    try{
+      var s=String(u==null?"":u).trim();
+      if(!/^https?:\/\//i.test(s)) return "";
+      var x=new URL(s);
+      return (x.protocol==="http:"||x.protocol==="https:") ? x.href : "";
+    }catch(e){return "";}
+  }
+  var TABS = {
+    events: {key:"cross_platform_highlights", label:"每日热点事件"},
+    daily_people: {key:"daily_people_top10", label:"每日热点人物 TOP10"},
+    monthly_people: {key:"monthly_people_top10", label:"月度热点人物 TOP10"}
+  };
+  var HISTORY = JSON.parse(document.getElementById("hbHistory").textContent || "{}");
+  var CAT_COLOR = {"科技AI":"#6ea8ff","财经":"#a78bfa","社会民生":"#8b9bb4","体育":"#d29922","文娱":"#e879a8","时政军事":"#e07a5f"};
+  var curTab = "events", cur = "全部", sortBy = "default", histDate = "";
+  function toast(msg){
+    var t=document.getElementById("toast"); t.textContent=msg; t.classList.add("on");
+    clearTimeout(toast._t); toast._t=setTimeout(function(){t.classList.remove("on");},2200);
+  }
+  document.getElementById("headline").textContent = DATA.summary.headline;
+  document.getElementById("themeTags").innerHTML = DATA.summary.key_themes.map(function(t){
+    return '<span class="chip">'+esc(t)+'</span>';}).join("");
+
+  function shortHost(u){var s=safeUrl(u);try{return new URL(s).hostname.replace(/^www\./,"");}catch(e){return "来源";}}
+
+  function catsFor(key){
+    var seen={},out=[];
+    DATA[key].forEach(function(x){if(!seen[x.category]){seen[x.category]=1;out.push(x.category);}});
+    return ["全部"].concat(out);
+  }
+  function updateFilters(){
+    var cats=catsFor(TABS[curTab].key);
+    if(cats.indexOf(cur)<0) cur="全部";
+    document.getElementById("filters").innerHTML=cats.map(function(c){
+      return '<button type="button" class="fbtn'+(c===cur?" on":"")+'" data-cat="'+esc(c)+'">'+esc(c)+'</button>';
+    }).join("");
+  }
+  function sortList(list){
+    var a=list.slice();
+    if(sortBy==="platforms") a.sort(function(x,y){return (y.platforms||[]).length-(x.platforms||[]).length||(x.rank||99)-(y.rank||99);});
+    else if(sortBy==="rank") a.sort(function(x,y){return (x.rank||99)-(y.rank||99);});
+    else if(sortBy==="title") a.sort(function(x,y){return String(x.title_or_person).localeCompare(String(y.title_or_person),"zh");});
+    else a.sort(function(x,y){return (x.rank||99)-(y.rank||99);});
+    return a;
+  }
+  function renderTable(){
+    if(histDate){renderHistory();return;}
+    var list=sortList(DATA[TABS[curTab].key].filter(function(x){
+      return cur==="全部"||x.category===cur;
+    }));
+    document.getElementById("hlCount").textContent=TABS[curTab].label+"：共 "+list.length+" 条";
+    var body=document.getElementById("tableBody");
+    if(!list.length){body.innerHTML='<tr class="empty-row"><td colspan="6">该分类暂无条目。</td></tr>';return;}
+    body.innerHTML=list.map(function(x){
+      var cc=CAT_COLOR[x.category]||"var(--accent)";
+      var metrics=(x.raw_metrics||[]).map(function(mm){
+        return '<div><b>'+esc(mm.platform)+'</b> '+esc(mm.metric)+'</div>';
+      }).join("");
+      var srcs=(x.sources||[]).map(function(u){
+        var safe=safeUrl(u), host=esc(shortHost(u));
+        return safe?'<a href="'+esc(safe)+'" target="_blank" rel="noopener noreferrer">'+host+' ↗</a>':host;
+      }).join(" · ");
+      return '<tr>'
+        +'<td data-label="位次"><span class="rank">'+esc(x.rank)+'</span></td>'
+        +'<td data-label="事件/人物"><span class="cell-main">'+esc(x.title_or_person)+'</span><span class="cell-brief">'+esc(x.brief)+'</span></td>'
+        +'<td data-label="上榜原因"><div class="cell-reason">'+esc(x.reason)+'</div>'
+        +(x.verification?'<span class="verify">'+esc(x.verification)+'</span>':'')
+        +'<div class="cell-src">'+srcs+'</div></td>'
+        +'<td data-label="分类"><span class="cat" style="color:'+cc+';border-color:'+cc+'"><i class="cat-dot" style="background:'+cc+'"></i>'+esc(x.category)+'</span></td>'
+        +'<td data-label="覆盖平台">'+x.platforms.map(function(p){return '<span class="plat">'+esc(p)+'</span>';}).join(" ")+'</td>'
+        +'<td data-label="原始热度"><div class="cell-metrics">'+metrics+'</div></td>'
+        +'</tr>';
+    }).join("");
+  }
+  document.getElementById("tabs").addEventListener("click",function(e){
+    var b=e.target.closest(".tab");if(!b)return;
+    curTab=b.getAttribute("data-tab");cur="全部";
+    Array.prototype.forEach.call(this.querySelectorAll(".tab"),function(x){x.classList.toggle("on",x===b);});
+    updateFilters();renderTable();
+  });
+  document.getElementById("filters").addEventListener("click",function(e){
+    var b=e.target.closest(".fbtn");if(!b)return;
+    cur=b.getAttribute("data-cat");
+    Array.prototype.forEach.call(this.querySelectorAll(".fbtn"),function(x){x.classList.toggle("on",x===b);});
+    renderTable();
+  });
+  document.getElementById("sortSelect").addEventListener("change",function(e){sortBy=e.target.value;renderTable();});
+  function resetView(){
+    cur="全部"; sortBy="default"; histDate="";
+    document.getElementById("sortSelect").value="default";
+    var sel=document.getElementById("historySelect"); if(sel) sel.value="";
+    document.getElementById("historyView").style.display="none";
+    document.querySelector(".table-wrap").style.display="";
+    updateFilters(); renderTable(); toast("已重置分类/排序/历史回看");
+  }
+  document.getElementById("resetBtn").addEventListener("click",resetView);
+
+  function renderBoards(){
+    document.getElementById("pfGrid").innerHTML = DATA.platform_boards.map(function(b){
+      var items = (b.items||[]).map(function(it){
+        var u=safeUrl(it.url), title=esc(it.title);
+        return '<li><span class="ir">'+esc(it.rank)+'</span><span class="it">'
+          +(u?'<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">'+title+'</a>':title)
+          +(it.tag?'<span class="itag">'+esc(it.tag)+'</span>':'')+'</span><span class="im">'+esc(it.metric)+'</span></li>';
+      }).join("");
+      var st=["ok","partial","unavailable"].indexOf(b.status)>=0?b.status:"partial";
+      var src=safeUrl(b.source_url);
+      return '<article class="pf-card">'
+        +'<div class="pf-head"><span class="pf-name">'+esc(b.platform)+'</span>'
+        +'<span class="status '+st+'">'+esc(st)+'</span>'
+        +'<span class="pf-snap">快照 '+esc(b.snapshot_time)+'</span></div>'
+        +((b.items||[]).length?'<ul class="items">'+items+'</ul>':'<div class="empty">数据暂不可用（已跳过）</div>')
+        +(src?'<div class="pf-foot"><a href="'+esc(src)+'" target="_blank" rel="noopener noreferrer">查看原始榜单 ↗</a></div>':'')
+        +'</article>';
+    }).join("");
+  }
+
+  function renderIntel(){
+    var I=DATA.intelligence;
+    if(!I){document.getElementById("intelSection").style.display="none";return;}
+    var d=I.delta||{}, sla=I.sla||{}, cum=I.monthly_cumulative||{};
+    var dl="";
+    if(!d.available){dl='<div class="delta-line">'+esc(d.summary||"无历史快照")+'</div>';}
+    else{
+      dl='<div class="delta-line">'+esc(d.summary)+'</div>';
+      (d.new_events||[]).slice(0,6).forEach(function(x){
+        dl+='<div class="delta-item"><span class="delta-tag new">新增</span><span>'+esc(x.title)+'</span></div>';});
+      (d.rank_moves||[]).slice(0,6).forEach(function(x){
+        dl+='<div class="delta-item"><span class="delta-tag '+(x.diff>0?'up':'down')+'">'+(x.diff>0?'↑':'↓')+esc(Math.abs(x.diff))+'</span><span>'+esc(x.title)+'</span></div>';});
+      if(!(d.new_events||[]).length&&!(d.rank_moves||[]).length){dl+='<div class="delta-line">榜单结构较昨日无变化。</div>';}
+    }
+    var sl="";
+    (sla.platforms||[]).forEach(function(p){
+      var c=p.counts||{}, days=p.days_observed||0;
+      var w=days?100/days:0;
+      var bar='<span class="sla-bar">'
+        +'<i style="width:'+((c.ok||0)*w)+'%;background:var(--ok)"></i>'
+        +'<i style="width:'+((c.partial||0)*w)+'%;background:var(--partial)"></i>'
+        +'<i style="width:'+((c.unavailable||0)*w)+'%;background:var(--bad)"></i></span>';
+      sl+='<div class="sla-row"><span class="sla-name">'+esc(p.platform)+'</span>'+bar
+        +'<span class="sla-val">'+(p.availability_rate==null?"—":Math.round(p.availability_rate*100)+"%")+'</span></div>';
+    });
+    var cl='<div class="sub">'+esc(cum.method||"")+' · '+esc(cum.month||"")+' · 快照 '+esc(cum.snapshot_days||0)+' 天</div>';
+    (cum.items||[]).forEach(function(x){
+      cl+='<div class="cum-row"><span class="cum-rank">'+esc(x.rank)+'</span><span class="cum-name">'+esc(x.name)
+        +'<br><span class="cum-meta">在榜 '+esc(x.days_on_board)+' 天 · 最佳第 '+esc(x.best_rank)+' 位 · '+(x.platforms||[]).map(esc).join("/")+'</span></span></div>';});
+    if(!(cum.items||[]).length){cl+='<div class="delta-line">当月累计快照不足，暂无统计。</div>';}
+    document.getElementById("intelGrid").innerHTML=
+      '<div class="intel-card"><h3>异动雷达</h3><div class="sub">对比 '+esc(d.comparison_date||"—")+'</div>'+dl+'</div>'
+      +'<div class="intel-card"><h3>平台健康度</h3><div class="sub">近 30 天 · '+esc(sla.window_start||"—")+' 起</div>'+sl+'</div>'
+      +'<div class="intel-card"><h3>月度人物累计</h3>'+cl+'</div>';
+  }
+
+  function renderHistory(){
+    var d=HISTORY[histDate];
+    var box=document.getElementById("historyView");
+    var wrap=document.querySelector(".table-wrap");
+    if(!d){histDate="";box.style.display="none";wrap.style.display="";renderTable();return;}
+    box.style.display="block";wrap.style.display="none";
+    var ev=(d.cross_platform_highlights||[]).slice(0,10).map(function(x){
+      return '<li>'+esc(x.title_or_person)+(x.category?' <span class="cat" style="border-color:'+(CAT_COLOR[x.category]||"var(--accent)")+';color:'+(CAT_COLOR[x.category]||"var(--accent)")+'">'+esc(x.category)+'</span>':'')+'</li>';
+    }).join("");
+    box.innerHTML='<h3>'+esc(histDate)+' 历史快照摘要</h3>'
+      +'<div class="hv-sub">'+esc(d.headline||"")+'</div>'
+      +'<ol>'+ev+'</ol>'
+      +'<div class="hv-note">来源：仓库 data/archive/<b>'+esc(histDate)+'.json</b> 的真实归档快照。此摘要只读，导出 JSON 仍为当前目标日期；完整历史数据请以归档文件为准，不在此页面拼接或换算热度。</div>';
+    document.getElementById("hlCount").textContent="历史快照："+histDate+" · "+((d.cross_platform_highlights||[]).length)+" 条聚类";
+  }
+  function initHistory(){
+    var sel=document.getElementById("historySelect");
+    var dates=Object.keys(HISTORY).sort().reverse();
+    if(!dates.length){sel.style.display="none";return;}
+    sel.innerHTML='<option value="">当前榜单</option>'+dates.map(function(d){
+      return '<option value="'+esc(d)+'">'+esc(d)+(d===DATA.meta.target_date?"（今日）":"")+'</option>';
+    }).join("");
+    sel.addEventListener("change",function(e){
+      histDate=e.target.value;
+      if(histDate)toast("正在查看 "+histDate+" 历史快照");
+      renderTable();
+    });
+  }
+  document.getElementById("exportBtn").addEventListener("click",function(){
+    var blob = new Blob([JSON.stringify(DATA,null,2)],{type:"application/json;charset=utf-8"});
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "hotboard-"+DATA.meta.target_date+".json";
+    document.body.appendChild(a); a.click(); document.body.removeChild(a);
+    setTimeout(function(){URL.revokeObjectURL(a.href);},1500);
+    toast("已导出 "+DATA.meta.target_date+" 契约 JSON");
+  });
+
+  // 复制 Markdown 简报：输出当前标签页/分类/排序后的真实可见结果，不新增数据
+  function mdCell(v){return String(v==null?"":v).replace(/\|/g,"\\|").replace(/\r?\n/g," ");}
+  function buildMarkdown(){
+    var L=["# HotBoard · "+DATA.meta.target_date,"","> "+String(DATA.summary.headline||""),""];
+    if(histDate){
+      var hd=HISTORY[histDate]||{};
+      L.push("## 历史快照 "+histDate,"","- "+String(hd.headline||""));
+      (hd.cross_platform_highlights||[]).slice(0,10).forEach(function(x,i){
+        L.push((i+1)+". "+mdCell(x.title_or_person)+" · "+mdCell(x.category));});
+      L.push("","来源：仓库 data/archive/"+histDate+".json（只读摘要，未换算热度）");
+      return L.join("\n");
+    }
+    var list=sortList(DATA[TABS[curTab].key].filter(function(x){
+      return cur==="全部"||x.category===cur;
+    }));
+    L.push("## "+TABS[curTab].label+"（"+list.length+" 条）","");
+    L.push("| # | 事件/人物与摘要 | 上榜原因 / 触发事件 | 分类 | 覆盖平台 | 原始热度 / 位次 |");
+    L.push("| :-- | :-- | :-- | :-- | :-- | :-- |");
+    list.forEach(function(x){
+      var brief=x.brief?mdCell(x.brief):"";
+      var reason=mdCell(x.reason)+(x.verification?" ["+mdCell(x.verification)+"]":"");
+      var met=(x.raw_metrics||[]).map(function(mm){return mdCell(mm.platform)+" "+mdCell(mm.metric);}).join("；");
+      L.push("| "+mdCell(x.rank)+" | "+mdCell(x.title_or_person)+(brief?" — "+brief:"")
+        +" | "+reason+" | "+mdCell(x.category)+" | "+(x.platforms||[]).map(mdCell).join(" / ")
+        +" | "+met+" |");
+    });
+    L.push("","数据口径：各平台原始热度，未做跨平台换算；来源见契约 JSON。");
+    return L.join("\n");
+  }
+  function fallbackCopy(txt){
+    var ta=document.createElement("textarea");
+    ta.value=txt; ta.style.position="fixed"; ta.style.opacity="0";
+    document.body.appendChild(ta); ta.select();
+    try{document.execCommand("copy");toast("已复制 Markdown 简报");}
+    catch(e){toast("复制失败，请手动选择文本");}
+    document.body.removeChild(ta);
+  }
+  document.getElementById("copyMdBtn").addEventListener("click",function(){
+    var txt=buildMarkdown();
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(txt).then(function(){toast("已复制 Markdown 简报");},function(){fallbackCopy(txt);});
+    }else fallbackCopy(txt);
+  });
+
+  var tb = document.getElementById("themeBtn");
+  function applyTheme(t){
+    document.documentElement.setAttribute("data-theme",t);
+    tb.textContent = t==="dark" ? "切换浅色" : "切换深色";
+    try{localStorage.setItem("hb-theme",t);}catch(e){}
+  }
+  tb.addEventListener("click",function(){
+    applyTheme(document.documentElement.getAttribute("data-theme")==="dark"?"light":"dark");
+  });
+  var saved=null; try{saved=localStorage.getItem("hb-theme");}catch(e){}
+  applyTheme(saved || "dark");
+
+  initHistory(); updateFilters(); renderTable(); renderBoards(); renderIntel();
+})();
+</script>
+</body>
+</html>
