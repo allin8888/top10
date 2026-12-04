@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HotBoard · 全网热点看板 | 2026-12-04</title>
+<style>
+:root[data-theme="dark"]{
+  --bg:#0b0e14; --bg2:#111620; --card:#151b26; --card2:#1b2230;
+  --text:#e8edf5; --muted:#9aa7bc; --border:#283244; --accent:#6ea8ff;
+  --accent2:#a78bfa; --ok:#3fb950; --partial:#d29922; --bad:#f85149;
+  --shadow:0 8px 28px rgba(0,0,0,.35); --chip:#1e2735;
+}
+:root[data-theme="light"]{
+  --bg:#f5f7fb; --bg2:#ffffff; --card:#ffffff; --card2:#f1f4f9;
+  --text:#1a2233; --muted:#5c6a80; --border:#dfe5ee; --accent:#2563eb;
+  --accent2:#7c3aed; --ok:#1a7f37; --partial:#b7791f; --bad:#c0392b;
+  --shadow:0 8px 24px rgba(20,30,50,.08); --chip:#eef2f8;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.6;transition:background .25s,color .25s}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1280px;margin:0 auto;padding:0 20px}
+
+/* ① 顶部栏 */
+.topbar{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:1px solid var(--border)}
+@supports (background:color-mix(in srgb,red 50%,transparent)){
+  .topbar{background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px)}
+}
+.topbar-in{display:flex;flex-wrap:wrap;align-items:center;gap:14px;padding:14px 0}
+.logo{font-size:20px;font-weight:800;letter-spacing:-.4px}
+.logo span{color:var(--accent)}
+.badge-mode{font-size:12px;padding:3px 10px;border-radius:999px;background:var(--chip);border:1px solid var(--border);color:var(--muted)}
+.spacer{flex:1}
+.meta-txt{font-size:12px;color:var(--muted)}
+.theme-btn{cursor:pointer;border:1px solid var(--border);background:var(--card2);color:var(--text);border-radius:10px;padding:7px 13px;font-size:13px;transition:.2s}
+.theme-btn:hover{border-color:var(--accent)}
+
+/* ② 摘要 */
+.hero{padding:34px 0 18px}
+.hero h1{font-size:clamp(22px,3.4vw,36px);line-height:1.35;margin:0 0 16px;letter-spacing:-.6px;max-width:900px}
+.hero-kicker{font-size:12px;color:var(--accent);font-weight:700;letter-spacing:1.6px;text-transform:uppercase;margin-bottom:10px}
+.themes{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-size:12px;padding:5px 11px;border-radius:999px;background:var(--chip);border:1px solid var(--border);color:var(--muted)}
+
+/* 通用区块 */
+section{margin-bottom:34px}
+.sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:14px;flex-wrap:wrap}
+.sec-head h2{font-size:19px;margin:0;letter-spacing:-.3px}
+.sec-head .note{font-size:12px;color:var(--muted)}
+
+/* ③ 综合榜 */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.fbtn{cursor:pointer;font-size:13px;padding:6px 13px;border-radius:9px;border:1px solid var(--border);background:var(--card);color:var(--muted);transition:.2s}
+.fbtn:hover{border-color:var(--accent);color:var(--text)}
+.fbtn.on{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}
+.toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:-4px 0 14px}
+.toolbar label{font-size:12px;color:var(--muted)}
+.toolbar .export{margin-top:0;padding:7px 12px;font-size:12px}
+.hl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:14px}
+.hl-card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:16px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:10px;transition:transform .18s,border-color .18s}
+.hl-card:hover{transform:translateY(-2px);border-color:var(--accent)}
+.hl-top{display:flex;align-items:center;gap:10px}
+.rank{width:28px;height:28px;flex:0 0 28px;display:grid;place-items:center;border-radius:8px;background:var(--accent);color:#fff;font-size:13px;font-weight:800}
+.hl-title{font-size:15px;font-weight:700;line-height:1.4;flex:1}
+.cat{font-size:11px;padding:3px 8px;border-radius:6px;white-space:nowrap;border:1px solid var(--border)}
+.hl-brief{font-size:13px;color:var(--muted);margin:0}
+.plat-row{display:flex;flex-wrap:wrap;gap:5px}
+.plat{font-size:11px;padding:2px 8px;border-radius:6px;background:var(--chip);color:var(--accent)}
+.metrics{border-top:1px dashed var(--border);padding-top:9px;display:flex;flex-direction:column;gap:4px}
+.metric-line{display:flex;justify-content:space-between;gap:10px;font-size:11.5px;color:var(--muted)}
+.metric-line b{color:var(--text);font-weight:600}
+.src-row{display:flex;flex-wrap:wrap;gap:8px;font-size:11px;color:var(--muted)}
+
+/* ③ 标签页与六列表格 */
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--border);margin-bottom:14px;overflow-x:auto}
+.tab{cursor:pointer;background:none;border:none;border-bottom:2px solid transparent;color:var(--muted);padding:9px 16px;font-size:13px;font-weight:600;white-space:nowrap;transition:.2s}
+.tab:hover{color:var(--text)}
+.tab.on{color:var(--accent);border-bottom-color:var(--accent)}
+.table-wrap{overflow-x:auto;border:1px solid var(--border);border-radius:14px;background:var(--card);box-shadow:var(--shadow)}
+.board-table{width:100%;border-collapse:collapse;min-width:920px;font-size:13px}
+.board-table th{text-align:left;padding:11px 14px;font-size:11.5px;letter-spacing:.4px;color:var(--muted);background:var(--card2);border-bottom:1px solid var(--border);white-space:nowrap}
+.board-table td{padding:12px 14px;border-bottom:1px solid var(--border);vertical-align:top}
+.board-table tr:last-child td{border-bottom:none}
+.board-table tbody tr:hover td{background:var(--card2)}
+.board-table th:nth-child(1),.board-table td:nth-child(1){width:46px;text-align:center}
+.board-table th:nth-child(2),.board-table td:nth-child(2){width:27%}
+.board-table th:nth-child(3),.board-table td:nth-child(3){width:24%}
+.board-table th:nth-child(4),.board-table td:nth-child(4){width:96px}
+.board-table th:nth-child(5),.board-table td:nth-child(5){width:15%}
+.board-table th:nth-child(6),.board-table td:nth-child(6){width:24%}
+.cell-main{font-weight:700;line-height:1.45}
+.cell-brief{display:block;color:var(--muted);font-size:11.5px;margin-top:4px;line-height:1.45}
+.cell-reason{color:var(--muted);font-size:12px;line-height:1.5}
+.cell-metrics{display:flex;flex-direction:column;gap:3px;font-size:11px;color:var(--muted)}
+.cell-metrics b{color:var(--text);font-weight:600}
+.cell-src{margin-top:5px;font-size:10px}
+.cat-dot{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:5px}
+.verify{display:inline-block;font-size:10px;padding:2px 7px;border-radius:6px;margin-top:6px;background:var(--chip);color:var(--accent2)}
+.empty-row td{text-align:center;color:var(--muted);padding:30px}
+@media(max-width:768px){
+  .board-table{min-width:0;display:block}
+  .board-table thead{display:none}
+  .board-table tbody{display:block}
+  .board-table tbody tr{display:block;border:1px solid var(--border);border-radius:12px;margin-bottom:12px;padding:6px 0;background:var(--card)}
+  .board-table tbody tr:last-child{margin-bottom:0}
+  .board-table td,.board-table th:nth-child(n){display:flex;gap:10px;width:auto!important;text-align:left!important;padding:6px 13px;border-bottom:none}
+  .board-table td::before{content:attr(data-label);flex:0 0 74px;font-size:11px;color:var(--muted);font-weight:600;line-height:1.6}
+  .board-table td:nth-child(1)::before{content:"#"}
+  .board-table td:nth-child(1){align-items:center}
+  .board-table .rank{width:24px;height:24px;flex:0 0 24px;font-size:12px}
+  .board-table tbody tr:hover td{background:transparent}
+  .empty-row td{display:block;text-align:center;padding:26px 12px}
+  .empty-row td::before{display:none}
+}
+/* 平板 769–1024px：双列布局，表格压缩避免横向滚动 */
+@media(min-width:769px) and (max-width:1024px){
+  .wrap{padding:0 16px}
+  .hl-grid,.pf-grid,.intel-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .board-table{min-width:760px;font-size:12px}
+  .board-table th,.board-table td{padding:9px 10px}
+}
+
+/* ④ 平台卡片 */
+.pf-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:16px}
+.pf-card{background:var(--card);border:1px solid var(--border);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
+.pf-head{padding:14px 16px;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:var(--card2)}
+.pf-name{font-size:16px;font-weight:800}
+.status{font-size:11px;font-weight:700;padding:3px 9px;border-radius:999px;letter-spacing:.3px}
+.status.ok{background:rgba(63,185,80,.15);color:var(--ok);border:1px solid rgba(63,185,80,.35)}
+.status.partial{background:rgba(210,153,34,.15);color:var(--partial);border:1px solid rgba(210,153,34,.35)}
+.status.unavailable{background:rgba(248,81,73,.15);color:var(--bad);border:1px solid rgba(248,81,73,.35)}
+.pf-snap{font-size:11px;color:var(--muted);margin-left:auto}
+.items{list-style:none;margin:0;padding:6px 0;max-height:620px;overflow:auto}
+.items li{display:flex;gap:10px;align-items:flex-start;padding:8px 16px;border-bottom:1px solid var(--border)}
+.items li:last-child{border-bottom:none}
+.ir{font-size:12px;font-weight:800;color:var(--muted);width:22px;flex:0 0 22px;text-align:right;padding-top:1px}
+.it{flex:1;min-width:0;font-size:13px}
+.it a{color:var(--text)}
+.it a:hover{color:var(--accent)}
+.im{font-size:11px;color:var(--muted);white-space:nowrap;text-align:right;padding-top:2px}
+.itag{font-size:10px;color:var(--accent2);margin-left:5px}
+.pf-foot{padding:10px 16px;border-top:1px solid var(--border);font-size:11px;color:var(--muted)}
+
+/* ⑤ 智能洞察：异动雷达 / 平台SLA / 月度累计 */
+.intel-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.intel-card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:18px;box-shadow:var(--shadow)}
+.intel-card h3{font-size:14px;margin:0 0 4px}
+.intel-card .sub{font-size:11px;color:var(--muted);margin-bottom:12px}
+.delta-line{font-size:12px;color:var(--muted);margin-bottom:8px}
+.delta-item{font-size:12px;padding:7px 10px;border-radius:8px;background:var(--card2);margin-bottom:6px;display:flex;gap:8px;align-items:center}
+.delta-tag{font-size:10px;font-weight:700;padding:2px 7px;border-radius:6px;white-space:nowrap}
+.delta-tag.up{background:rgba(63,185,80,.15);color:var(--ok)}
+.delta-tag.new{background:rgba(110,168,255,.15);color:var(--accent)}
+.delta-tag.down{background:rgba(248,81,73,.15);color:var(--bad)}
+.sla-row{display:flex;align-items:center;gap:8px;font-size:12px;padding:5px 0;border-bottom:1px solid var(--border)}
+.sla-row:last-child{border-bottom:none}
+.sla-name{width:64px;flex:0 0 64px}
+.sla-bar{flex:1;height:8px;border-radius:6px;background:var(--card2);overflow:hidden;display:flex}
+.sla-bar i{display:block;height:100%}
+.sla-val{font-size:11px;color:var(--muted);width:52px;text-align:right}
+.cum-row{display:flex;gap:8px;font-size:12px;padding:6px 0;border-bottom:1px solid var(--border)}
+.cum-row:last-child{border-bottom:none}
+.cum-rank{width:20px;color:var(--accent);font-weight:700}
+.cum-name{flex:1;min-width:0}
+.cum-meta{font-size:11px;color:var(--muted)}
+
+/* ⑥ 导出工具 */
+.export{cursor:pointer;background:var(--accent);color:#fff;border:none;border-radius:10px;padding:10px 18px;font-size:13px;font-weight:700;transition:.2s}
+.export:hover{filter:brightness(1.1)}
+.export-alt{background:var(--card2);color:var(--text);border:1px solid var(--border);margin-left:8px}
+.print-head{display:none}
+footer{text-align:center;font-size:11px;color:var(--muted);padding:22px 0 34px}
+.empty{padding:30px;text-align:center;color:var(--muted);font-size:13px}
+
+/* 历史回看 / 排序 / toast */
+.hist-select{cursor:pointer;font-size:12px;padding:6px 10px;border-radius:9px;border:1px solid var(--border);background:var(--card);color:var(--text);outline:none}
+.hist-select:focus{border-color:var(--accent)}
+.sort-select{cursor:pointer;font-size:12px;padding:7px 10px;border-radius:9px;border:1px solid var(--border);background:var(--card);color:var(--text);outline:none}
+.history-view{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:18px;box-shadow:var(--shadow)}
+.history-view h3{font-size:15px;margin:0 0 6px}
+.history-view .hv-sub{font-size:12px;color:var(--muted);margin-bottom:14px}
+.history-view ol{margin:0;padding-left:20px;font-size:13px}
+.history-view li{margin-bottom:6px}
+.history-view .hv-note{font-size:11px;color:var(--muted);margin-top:14px;padding-top:12px;border-top:1px dashed var(--border)}
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,16px);z-index:99;background:var(--text);color:var(--bg);font-size:13px;padding:10px 18px;border-radius:10px;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+@media(max-width:768px){
+  .hl-grid,.pf-grid{grid-template-columns:1fr}
+  .wrap{padding:0 14px}
+  .pf-snap{margin-left:0;width:100%}
+  .im{max-width:110px;white-space:normal}
+  .meta-txt{display:none}
+}
+/* 打印友好：隐藏交互控件，表格不跨页断裂 */
+@media print{
+  :root[data-theme="dark"],:root[data-theme="light"]{--bg:#fff;--card:#fff;--card2:#fff;--text:#111;--muted:#444;--border:#bbb;--accent:#111;--chip:#f2f2f2}
+  body{background:#fff;color:#111}
+  .print-head{display:block;font-size:14px;font-weight:700;margin:0 0 12px}
+  .topbar,.tabs,.filters,.toolbar,.export,.theme-btn,.hist-select,.toast{display:none!important}
+  section{break-inside:avoid;margin-bottom:18px}
+  .table-wrap,.hl-card,.pf-card,.intel-card,.audit{box-shadow:none;border:1px solid #bbb}
+  .board-table{min-width:0;font-size:11px}
+  .board-table thead{display:table-header-group}
+  .board-table tr{break-inside:avoid}
+  .hl-grid,.pf-grid,.intel-grid{grid-template-columns:1fr 1fr}
+  a{color:#111;text-decoration:underline}
+}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <div class="logo">Hot<span>Board</span> · 全网热点看板</div>
+    <span class="badge-mode">daily_events</span>
+    <div class="spacer"></div>
+    <span class="meta-txt">目标日期 2026-12-04 · 生成于 2026-12-04T08:47:36+08:00</span>
+    <select class="hist-select" id="historySelect" aria-label="历史日期回看" title="历史日期回看（读取本地归档快照）"></select>
+    <button class="theme-btn" id="themeBtn" type="button">切换浅色</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="print-head">HotBoard · 全网热点看板 · 目标日期 2026-12-04</div>
+  <section class="hero">
+    <div class="hero-kicker">DAILY EVENTS · CROSS-PLATFORM DIGEST</div>
+    <h1 id="headline"></h1>
+    <div class="themes" id="themeTags"></div>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>跨平台综合榜</h2><span class="note" id="hlCount"></span></div>
+    <div class="tabs" id="tabs">
+      <button type="button" class="tab on" data-tab="events">每日热点事件</button>
+      <button type="button" class="tab" data-tab="daily_people">每日热点人物 TOP10</button>
+      <button type="button" class="tab" data-tab="monthly_people">月度热点人物 TOP10</button>
+    </div>
+    <div class="filters" id="filters"></div>
+    <div class="toolbar">
+      <label for="sortSelect">排序</label>
+      <select class="sort-select" id="sortSelect" aria-label="排序方式" title="排序方式">
+        <option value="default">默认位次</option>
+        <option value="platforms">覆盖平台数 ↓</option>
+        <option value="rank">榜内位次 ↑</option>
+        <option value="title">名称 A→Z</option>
+      </select>
+      <button type="button" class="export export-alt" id="resetBtn" title="重置分类/排序/历史回看">重置视图</button>
+      <button type="button" class="export export-alt" id="copyMdBtn">复制 Markdown 简报</button>
+      <button type="button" class="export export-alt" id="exportBtn">导出 JSON</button>
+    </div>
+    <div class="table-wrap" style="margin-top:14px">
+      <table class="board-table">
+        <thead><tr>
+          <th>#</th><th>事件/人物与摘要</th><th>上榜原因 / 触发事件</th><th>分类</th><th>覆盖平台</th><th>原始热度 / 位次</th>
+        </tr></thead>
+        <tbody id="tableBody"></tbody>
+      </table>
+    </div>
+    <div id="historyView" style="display:none"></div>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>分平台榜单</h2><span class="note">原始标题与名次，热度口径未做跨平台换算</span></div>
+    <div class="pf-grid" id="pfGrid"></div>
+  </section>
+
+  <section id="intelSection">
+    <div class="sec-head"><h2>智能洞察</h2><span class="note">基于历史快照的异动与平台健康度</span></div>
+    <div class="intel-grid" id="intelGrid"></div>
+  </section>
+
+</main>
+
+<footer class="wrap">HotBoard Builder v2.4 · 数据均来自公开可访问页面 · 目标日期 2026-12-04</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/json" id="hbData">{"meta":{"version":"2.4","mode":"daily_events","target_date":"2026-12-04","generated_at":"2026-12-04T08:47:36+08:00","active_platforms":["抖音","快手","腾讯新闻","微博","知乎","X","B站","今日头条","百度"],"unavailable_platforms":["百度"],"pipeline_version":"2.4","monthly_target":"2026-12","view_mode":"unified_hotboard","history_window_days":30,"monthly_recheck":false,"monthly_cache_target":"2026-12","schedule_times":["08:30","12:30","17:30","21:30"]},"summary":{"headline":"12月4日：金正恩访华引关注，张展硕破世界纪录，体育赛事多点开花","key_themes":["中朝外交高层互动","中国游泳世锦赛突破","体育赛事热点集中","娱乐圈人物逝世","国际政治动态"],"top_clips":[{"title":"金正恩参观天津港引关注","platform":"综合"},{"title":"张展硕打破400自世界纪录","platform":"抖音/快手"},{"title":"唐钱婷获短池世锦赛首金","platform":"抖音"},{"title":"知名主持人那威病逝","platform":"抖音/头条"},{"title":"美国拟禁中国汽车的争议","platform":"知乎"}],"summary":"12月4日热点聚焦中朝外交高层互动、游泳世锦赛突破及体育赛事。金正恩访华引发多国媒体关注；张展硕打破尘封14年的男子400米自由泳世界纪录成为中国体育新亮点；乒乓球、篮球等体育话题持续活跃；传统媒体人那威逝世引发缅怀。"},"cross_platform_highlights":[{"rank":1,"title_or_person":"金正恩访华","brief":"朝鲜最高领导人金正恩访问天津，参观港口与企业","reason":"多平台共现：抖音#2/#7、头条#5/#12","category":"时政军事","platforms":["抖音","今日头条"],"raw_metrics":[{"platform":"抖音","metric":"1187热度"},{"platform":"今日头条","metric":"915热度"}],"sources":["https://www.douyin.com/search/金正恩参观天津港","https://www.toutiao.com"]},{"rank":2,"title_or_person":"张展硕破400米自由泳世界纪录","brief":"中国游泳运动员张展硕打破尘封14年男子400米自由泳世界纪录","reason":"多平台热点：抖音#14、快手#3、头条#2","category":"体育","platforms":["抖音","快手","今日头条"],"raw_metrics":[{"platform":"抖音","metric":"844热度"},{"platform":"快手","metric":"1154.9万"},{"platform":"今日头条","metric":"大幅热度"}],"sources":["https://www.douyin.com/search/张展硕破男子400自世界纪录","https://www.kuaishou.com"]},{"rank":3,"title_or_person":"王楚钦3:0胜郭勇","brief":"乒乓球世乒赛，王楚钦战胜新加坡选手郭勇","reason":"抖音#17、头条热榜","category":"体育","platforms":["抖音","今日头条"],"raw_metrics":[{"platform":"抖音","metric":"910热度"},{"platform":"今日头条","metric":"中等热度"}],"sources":["https://www.douyin.com/search/王楚钦3:0郭勇"]},{"rank":4,"title_or_person":"那威去世","brief":"知名主持人那威因心血管疾病离世，年仅58岁","reason":"抖音、头条均有报道","category":"文娱","platforms":["抖音","今日头条"],"raw_metrics":[{"platform":"抖音","metric":"844热度"},{"platform":"今日头条","metric":"中等热度"}],"sources":["https://www.douyin.com/search/知名主持人那威去世"]},{"rank":5,"title_or_person":"美国拟禁止中国进口汽车","brief":"美国众议院预计就永久禁止中国汽车进入美国进行投票","reason":"知乎#1、头条相关话题","category":"财经","platforms":["知乎","今日头条"],"raw_metrics":[{"platform":"知乎","metric":"1163万热度"}],"sources":["https://www.zhihu.com/question/2111844258558890741"]},{"rank":6,"title_or_person":"唐钱婷获短池世锦赛首金","brief":"中国游泳队唐钱婷在短池世锦赛获得中国队首枚金牌","reason":"抖音#1","category":"体育","platforms":["抖音"],"raw_metrics":[{"platform":"抖音","metric":"1211热度"}],"sources":["https://www.douyin.com/search/唐钱婷获短池世锦赛中国队首金"]},{"rank":7,"title_or_person":"东契奇砍45分赛季三双","brief":"独行侠球星东契奇砍下45分斩获赛季首个三双","reason":"抖音#6","category":"体育","platforms":["抖音"],"raw_metrics":[{"platform":"抖音","metric":"1025热度"}],"sources":["https://www.douyin.com/search/东契奇砍45分赛季首个三双"]},{"rank":8,"title_or_person":"Trump金融崩溃表态","brief":"特朗普表示不想在自己领导下出现金融崩溃","reason":"头条热榜#6","category":"时政军事","platforms":["今日头条"],"raw_metrics":[{"platform":"今日头条","metric":"中等热度"}],"sources":["https://www.toutiao.com"]},{"rank":9,"title_or_person":"iPhone20外观设计爆料","brief":"关于iPhone20外观设计的最新泄露信息","reason":"抖音#5","category":"科技AI","platforms":["抖音"],"raw_metrics":[{"platform":"抖音","metric":"1027热度"}],"sources":["https://www.douyin.com/search/iPhone20外观设计爆料"]},{"rank":10,"title_or_person":"日本右翼在中使馆闹事","brief":"日本右翼分子在中国驻日大使馆外高喊辱华口号","reason":"抖音热搜词条","category":"时政军事","platforms":["抖音"],"raw_metrics":[{"platform":"抖音","metric":"中等热度"}],"sources":["https://www.douyin.com"]}],"daily_people_top10":[{"rank":1,"title_or_person":"金正恩","brief":"朝鲜最高领导人，今日访华核心人物","reason":"多平台高频出现：抖音#2/#7、头条#5/#12","category":"时政军事","platforms":["抖音","今日头条"],"raw_metrics":[{"platform":"抖音","metric":"1187热度"},{"platform":"今日头条","metric":"915热度"}],"sources":["https://www.douyin.com/search/金正恩参观天津港"]},{"rank":2,"title_or_person":"习近平","brief":"国家主席，今日与金正恩茶叙外交","reason":"政策导向性报道，政务平台热榜","category":"时政军事","platforms":["抖音","今日头条"],"raw_metrics":[{"platform":"抖音","metric":"外交热点"},{"platform":"今日头条","metric":"重大新闻"}],"sources":["https://www.douyin.com"]},{"rank":3,"title_or_person":"张展硕","brief":"中国游泳名将，打破400自世界纪录","reason":"体育热点，多平台关注","category":"体育","platforms":["抖音","快手","今日头条"],"raw_metrics":[{"platform":"抖音","metric":"844热度"},{"platform":"快手","metric":"1154.9万"}],"sources":["https://www.douyin.com/search/张展硕破男子400自世界纪录"]},{"rank":4,"title_or_person":"那威","brief":"知名主持人，因病逝世享年58岁","reason":"悼念话题，娱乐新闻热榜","category":"文娱","platforms":["抖音","今日头条"],"raw_metrics":[{"platform":"抖音","metric":"中等热度"},{"platform":"今日头条","metric":"中等热度"}],"sources":["https://www.douyin.com/search/知名主持人那威去世"]},{"rank":5,"title_or_person":"唐钱婷","brief":"中国游泳选手，短池世锦赛首金获得者","reason":"体育突破，抖音热榜第一","category":"体育","platforms":["抖音"],"raw_metrics":[{"platform":"抖音","metric":"1211热度"}],"sources":["https://www.douyin.com/search/唐钱婷获短池世锦赛中国队首金"]},{"rank":6,"title_or_person":"东契奇","brief":"NBA独行侠球星，单场45分赛季首三双","reason":"篮球热点，抖音话题","category":"体育","platforms":["抖音"],"raw_metrics":[{"platform":"抖音","metric":"1025热度"}],"sources":["https://www.douyin.com/search/东契奇砍45分赛季首个三双"]},{"rank":7,"title_or_person":"王楚钦","brief":"乒乓球世界冠军，世乒赛获胜","reason":"国球荣耀，抖音热搜","category":"体育","platforms":["抖音"],"raw_metrics":[{"platform":"抖音","metric":"910热度"}],"sources":["https://www.douyin.com/search/王楚钦3:0郭勇"]},{"rank":8,"title_or_person":"特朗普","brief":"美国总统候选人，谈及金融稳定性","reason":"国际政治热点，头条报道","category":"时政军事","platforms":["今日头条"],"raw_metrics":[{"platform":"今日头条","metric":"中等热度"}],"sources":["https://www.toutiao.com"]},{"rank":9,"title_or_person":"任正非","brief":"华为创始人，公司薪酬改革牵动人心","reason":"科技财经热点","category":"财经","platforms":["今日头条"],"raw_metrics":[{"platform":"今日头条","metric":"中高热度"}],"sources":["https://www.toutiao.com"]},{"rank":10,"title_or_person":"颜宁","brief":"结构生物学家，论文质疑引学术讨论","reason":"知乎热议话题","category":"科技AI","platforms":["知乎"],"raw_metrics":[{"platform":"知乎","metric":"学术讨论热度"}],"sources":["https://www.zhihu.com/question/2111481647728281158"]}],"monthly_people_top10":[{"rank":1,"title_or_person":"金正恩","brief":"朝鲜最高领导人，启程乘专列访问中国","reason":"2026-12-01 头条榜#1、百度#2、快手#2，跨平台时政焦点","category":"时政军事","platforms":["今日头条","百度","快手","抖音"],"raw_metrics":[{"platform":"今日头条","metric":"2872.8万（#1，2026-12-01 实时快照）"},{"platform":"百度","metric":"780.8万（#2新，2026-12-01）"},{"platform":"快手","metric":"1171.5万（#2，2026-12-01 whatshot L2）"}],"sources":["https://apnews.com/article/north-korea-china-kim-jong-un-xi-jinping-d9b01e30b718a21fc57fc0971faea288","https://www.reuters.com/world/china/north-koreas-kim-jong-un-visit-china-xis-invitation-2026-11-30/","https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping"],"verification":"多源交叉核验：AP+Reuters+Guardian 证实访华；无官方月榜，本条为 2026-12-01 首日时点快照"},{"rank":2,"title_or_person":"丁俊晖","brief":"斯诺克选手，6-5逆转卡特进16强","reason":"2026-12-01 抖音榜#1热、快手#5、百度#32","category":"体育","platforms":["抖音","快手","百度"],"raw_metrics":[{"platform":"抖音","metric":"1210.4万（#1热，2026-12-01）"},{"platform":"快手","metric":"1170.6万（#5，2026-12-01 whatshot L2）"}],"sources":["https://www.flashscore.co.uk/match/snooker/carter-ali-xxhHOILu/ding-junhui-4rvbyMHf/","https://en.wikipedia.org/wiki/Ding_Junhui"],"verification":"多源交叉核验：Flashscore+维基证实赛事；首日时点快照"},{"rank":3,"title_or_person":"吴宜泽","brief":"斯诺克新星，6-5胜霍尔特晋级","reason":"2026-12-01 抖音榜#2热","category":"体育","platforms":["抖音"],"raw_metrics":[{"platform":"抖音","metric":"1165.7万（#2热，2026-12-01）"}],"sources":["https://www.flashscore.com.au/match/snooker/holt-michael-x4I4la10/yize-wu-vJEMCABl/"],"verification":"单源核验：Flashscore 赛事页证实；首日时点快照"},{"rank":4,"title_or_person":"黎家盈","brief":"神舟二十三号航天员，首次中外联合飞行平安出舱","reason":"2026-12-01 头条多方祝贺#26、家乡村民称赞#9","category":"科技AI","platforms":["今日头条","知乎"],"raw_metrics":[{"platform":"今日头条","metric":"1290.8万（家乡村民称赞#9，2026-12-01）"}],"sources":["https://en.wikipedia.org/wiki/Lai_Ka-ying","https://news.cgtn.com/news/2026-11-30/VHJhbnNjcmlwdDkzNTA3/index.html"],"verification":"多源交叉核验：维基+CGTN 证实神舟23返回；首日时点快照"},{"rank":5,"title_or_person":"张志远","brief":"神舟二十三号航天员，与巴基斯坦航天员联合飞行","reason":"2026-12-01 头条多方祝贺#26、抖音神舟返回画面#4","category":"科技AI","platforms":["今日头条","抖音"],"raw_metrics":[{"platform":"今日头条","metric":"235.8万（多方祝贺#26，2026-12-01）"}],"sources":["https://en.wikipedia.org/wiki/Zhang_Zhiyuan_(astronaut)","https://apnews.com/article/china-space-pakistani-shenzhou-23-01fdf6582594fb7a673fdc0f8da2b807"],"verification":"多源交叉核验：维基+AP 证实神舟23返回；首日时点快照"},{"rank":6,"title_or_person":"王力宏","brief":"离婚官司出庭，法院内部通道引特权争议","reason":"2026-12-01 百度#8#13双词条、头条#17","category":"文娱","platforms":["百度","今日头条"],"raw_metrics":[{"platform":"百度","metric":"723.6万（内部通道#8热，2026-12-01）"}],"sources":["https://min.news/en/entertainment/096470ac91c4a15ed323ff52d78bdf4b.html","https://min.news/en/entertainment/e8ddf7900a893a0054ef6e311a047fea.html"],"verification":"多源交叉核验：min.news 两条报道证实出庭；首日时点快照"},{"rank":7,"title_or_person":"李靓蕾","brief":"与王力宏离婚案出庭调解零交流","reason":"2026-12-01 百度#13、头条#17","category":"文娱","platforms":["百度","今日头条"],"raw_metrics":[{"platform":"百度","metric":"676.0万（零交流#13，2026-12-01）"}],"sources":["https://min.news/en/entertainment/096470ac91c4a15ed323ff52d78bdf4b.html"],"verification":"单源核验：min.news 报道证实；首日时点快照"},{"rank":8,"title_or_person":"黄仁勋","brief":"英伟达CEO，将接受美国国会闭门质询","reason":"2026-12-01 微博#7、百度#36","category":"科技AI","platforms":["微博","百度"],"raw_metrics":[{"platform":"百度","metric":"457.0万（#36热，2026-12-01）"}],"sources":["https://www.theguardian.com/technology/2026/nov/30/nvidia-jensen-huang-house-panels","https://www.cbsnews.com/news/nvidia-jensen-huang-closed-door-testimony-house-committees/","https://www.axios.com/2026/11/30/nvidia-gtc-jensen-huang-congress-testimony"],"verification":"多源交叉核验：Guardian+CBS+Axios 证实国会质询；首日时点快照"},{"rank":9,"title_or_person":"王楚钦","brief":"国乒选手，3:0胜关文皓、国乒唯一入围体坛榜样男选手","reason":"2026-12-01 抖音#6、微博#9","category":"体育","platforms":["抖音","微博"],"raw_metrics":[{"platform":"抖音","metric":"1062.3万（#6，2026-12-01）"}],"sources":["https://en.wikipedia.org/wiki/Wang_Chuqin"],"verification":"单源核验：维基/ITTF 证实人物；首日时点快照"},{"rank":10,"title_or_person":"那英","brief":"歌手，自曝曾被带状疱疹折磨难以入睡","reason":"2026-12-01 百度#9热，文娱健康话题","category":"文娱","platforms":["百度"],"raw_metrics":[{"platform":"百度","metric":"714.2万（#9热，2026-12-01）"}],"sources":["https://top.baidu.com/board?tab=realtime"],"verification":"单源核验：百度实时热榜#9；首日时点快照"}],"platform_boards":[{"platform":"抖音","status":"ok","snapshot_time":"2026-12-04 08:40 CST","source_url":"https://www.iesdouyin.com/web/api/v2/hotsearch/billboard/word/","items":[{"rank":1,"title":"唐钱婷获短池世锦赛中国队首金","metric":"1211热度","url":"https://www.douyin.com/search/唐钱婷获短池世锦赛中国队首金","tag":""},{"rank":2,"title":"金正恩参观天津港","metric":"1187热度","url":"https://www.douyin.com/search/金正恩参观天津港","tag":""},{"rank":3,"title":"我国海洋油气实现逆势稳增","metric":"1173热度","url":"https://www.douyin.com/search/我国海洋油气实现逆势稳增","tag":""},{"rank":4,"title":"阿什拉夫当选非洲最佳球员","metric":"1108热度","url":"https://www.douyin.com/search/阿什拉夫当选非洲最佳球员","tag":""},{"rank":5,"title":"iPhone20外观设计爆料","metric":"1027热度","url":"https://www.douyin.com/search/iPhone20外观设计爆料","tag":""},{"rank":6,"title":"东契奇砍45分赛季首个三双","metric":"1025热度","url":"https://www.douyin.com/search/东契奇砍45分赛季首个三双","tag":""},{"rank":7,"title":"金正恩参观天津市有关企业","metric":"915热度","url":"https://www.douyin.com/search/金正恩参观天津市有关企业","tag":""},{"rank":8,"title":"AI女主米珂穿搭走进现实","metric":"914热度","url":"https://www.douyin.com/search/AI女主米珂穿搭走进现实","tag":""},{"rank":9,"title":"国乒8:2战胜新加坡","metric":"910热度","url":"https://www.douyin.com/search/国乒8:2战胜新加坡","tag":""},{"rank":10,"title":"张雨霏0.02秒之差错失领奖台","metric":"902热度","url":"https://www.douyin.com/search/张雨霏0.02秒之差错失领奖台","tag":""},{"rank":11,"title":"科学修仙秘诀涨粉20万","metric":"901热度","url":"https://www.douyin.com/search/科学修仙秘诀涨粉20万","tag":""},{"rank":12,"title":"我就这样暴力长开","metric":"885热度","url":"https://www.douyin.com/search/我就这样暴力长开","tag":"新"},{"rank":13,"title":"“河南桐柏猪瘟致大量生猪死亡”不实","metric":"870热度","url":"https://www.douyin.com/search/“河南桐柏猪瘟致大量生猪死亡”不实","tag":""},{"rank":14,"title":"张展硕破男子400自世界纪录","metric":"844热度","url":"https://www.douyin.com/search/张展硕破男子400自世界纪录","tag":""},{"rank":15,"title":"李玉刚为新声代开唱","metric":"840热度","url":"https://www.douyin.com/search/李玉刚为新声代开唱","tag":""},{"rank":16,"title":"BLG官宣Viper离队","metric":"835热度","url":"https://www.douyin.com/search/BLG官宣Viper离队","tag":""},{"rank":17,"title":"王楚钦3:0郭勇","metric":"822热度","url":"https://www.douyin.com/search/王楚钦3:0郭勇","tag":""},{"rank":18,"title":"知名主持人那威去世 年仅58岁","metric":"781热度","url":"https://www.douyin.com/search/知名主持人那威去世 年仅58岁","tag":""},{"rank":19,"title":"手把手教你如何画圣诞树","metric":"780热度","url":"https://www.douyin.com/search/手把手教你如何画圣诞树","tag":""},{"rank":20,"title":"盲选我的第一套房开出隐藏款","metric":"775热度","url":"https://www.douyin.com/search/盲选我的第一套房开出隐藏款","tag":"新"},{"rank":21,"title":"此刻的生活抖音二创大赛","metric":"775热度","url":"https://www.douyin.com/search/此刻的生活抖音二创大赛","tag":""},{"rank":22,"title":"火影手游神威卡带初爆料","metric":"775热度","url":"https://www.douyin.com/search/火影手游神威卡带初爆料","tag":""},{"rank":23,"title":"巴彦淖尔鲜辣酱一瓶难求","metric":"774热度","url":"https://www.douyin.com/search/巴彦淖尔鲜辣酱一瓶难求","tag":""},{"rank":24,"title":"后会友期最新一期全员起哄纯稚","metric":"774热度","url":"https://www.douyin.com/search/后会友期最新一期全员起哄纯稚","tag":""},{"rank":25,"title":"暖暖入驻抖音","metric":"774热度","url":"https://www.douyin.com/search/暖暖入驻抖音","tag":""},{"rank":26,"title":"火旺终极预告释出","metric":"774热度","url":"https://www.douyin.com/search/火旺终极预告释出","tag":""},{"rank":27,"title":"王婆说媒现场太热闹了","metric":"773热度","url":"https://www.douyin.com/search/王婆说媒现场太热闹了","tag":""},{"rank":28,"title":"鹅毛大雪在阿勒泰具象化了","metric":"773热度","url":"https://www.douyin.com/search/鹅毛大雪在阿勒泰具象化了","tag":""},{"rank":29,"title":"纯稚手势舞全员开跳","metric":"773热度","url":"https://www.douyin.com/search/纯稚手势舞全员开跳","tag":"新"},{"rank":30,"title":"2026尖叫之夜全阵容名单","metric":"772热度","url":"https://www.douyin.com/search/2026尖叫之夜全阵容名单","tag":""},{"rank":31,"title":"韩系穿搭把黑色穿活了","metric":"771热度","url":"https://www.douyin.com/search/韩系穿搭把黑色穿活了","tag":""},{"rank":32,"title":"哈尔滨真面包树让麻雀吃上自助","metric":"769热度","url":"https://www.douyin.com/search/哈尔滨真面包树让麻雀吃上自助","tag":""},{"rank":33,"title":"刘芮麟新剧演窝囊富二代","metric":"769热度","url":"https://www.douyin.com/search/刘芮麟新剧演窝囊富二代","tag":""},{"rank":34,"title":"这口烟火气想安利给全世界","metric":"768热度","url":"https://www.douyin.com/search/这口烟火气想安利给全世界","tag":""},{"rank":35,"title":"网友追更柚子哥菜园连续剧","metric":"768热度","url":"https://www.douyin.com/search/网友追更柚子哥菜园连续剧","tag":""},{"rank":36,"title":"此刻的生活首播观后感","metric":"768热度","url":"https://www.douyin.com/search/此刻的生活首播观后感","tag":""},{"rank":37,"title":"金晨黄轩北舞严选的含金量","metric":"767热度","url":"https://www.douyin.com/search/金晨黄轩北舞严选的含金量","tag":""},{"rank":38,"title":"金铲铲PC版正式上线","metric":"767热度","url":"https://www.douyin.com/search/金铲铲PC版正式上线","tag":""},{"rank":39,"title":"蛋仔派对七天变装太可爱了","metric":"766热度","url":"https://www.douyin.com/search/蛋仔派对七天变装太可爱了","tag":"新"},{"rank":40,"title":"玩这项目像钻进滚筒洗衣机","metric":"766热度","url":"https://www.douyin.com/search/玩这项目像钻进滚筒洗衣机","tag":""},{"rank":41,"title":"CF百分大战之夜看爽了","metric":"766热度","url":"https://www.douyin.com/search/CF百分大战之夜看爽了","tag":""},{"rank":42,"title":"盲选心动女嘉宾先声明不许反悔","metric":"766热度","url":"https://www.douyin.com/search/盲选心动女嘉宾先声明不许反悔","tag":"新"},{"rank":43,"title":"Steam冬促前史低盘点","metric":"766热度","url":"https://www.douyin.com/search/Steam冬促前史低盘点","tag":""},{"rank":44,"title":"秋冬暖男简约穿搭","metric":"766热度","url":"https://www.douyin.com/search/秋冬暖男简约穿搭","tag":""},{"rank":45,"title":"陈赫终于被王浩宇“扶贫”成功了","metric":"766热度","url":"https://www.douyin.com/search/陈赫终于被王浩宇“扶贫”成功了","tag":""},{"rank":46,"title":"雪雪发视频感谢陈伯","metric":"766热度","url":"https://www.douyin.com/search/雪雪发视频感谢陈伯","tag":""},{"rank":47,"title":"白小纯雪地大片太权威了","metric":"766热度","url":"https://www.douyin.com/search/白小纯雪地大片太权威了","tag":""},{"rank":48,"title":"洛克王国S6爆料","metric":"765热度","url":"https://www.douyin.com/search/洛克王国S6爆料","tag":""},{"rank":49,"title":"喜人奇妙夜3定档","metric":"765热度","url":"https://www.douyin.com/search/喜人奇妙夜3定档","tag":""},{"rank":50,"title":"西语很简单的对吧","metric":"765热度","url":"https://www.douyin.com/search/西语很简单的对吧","tag":"新"}]},{"platform":"快手","status":"partial","snapshot_time":"2026-12-04 08:40 CST","source_url":"https://whatshot.top/news/kuaishou?view=detail","items":[{"rank":1,"title":"人民的生活一定会越来越幸福","metric":"未显示","url":"https://www.kuaishou.com/short-video/3xwwb3wdk57sp9s","tag":""},{"rank":2,"title":"今天是第十三个国家宪法日","metric":"1155.4万","url":"https://www.kuaishou.com/short-video/3xqwg8aj6ufbka4","tag":""},{"rank":3,"title":"张展硕打破世界纪录","metric":"1154.9万","url":"https://www.kuaishou.com/short-video/3xstsa59qxnpj5a","tag":""},{"rank":4,"title":"我国专精特新小巨人超1.9万家","metric":"1154.7万","url":"https://www.kuaishou.com/short-video/3x368wfdcxiwe86","tag":""},{"rank":5,"title":"中餐申遗成功 曲靖餐桌传承","metric":"1154.4万","url":"https://www.kuaishou.com/short-video/3x6i8gwwmyznc8q","tag":""},{"rank":6,"title":"沈伯洋被批“窥探台湾民众隐私”","metric":"1133.8万","url":"https://www.kuaishou.com/short-video/3x8nb4t4x5xhxka","tag":""},{"rank":7,"title":"新疆鹅毛大雪具象化","metric":"1113.1万","url":"https://www.kuaishou.com/short-video/3xrvs6q6rt2ccea","tag":""},{"rank":8,"title":"17岁艺考生撞脸朱之文","metric":"1091.2万","url":"https://www.kuaishou.com/short-video/3xseyxfmg99x4n2","tag":""},{"rank":9,"title":"王浩宇被陈赫“踢出”天霸","metric":"1068.9万","url":"https://www.kuaishou.com/short-video/3xmik9kcpp76kke","tag":""},{"rank":10,"title":"红果下架上万部AI短剧","metric":"1027.0万","url":"https://www.kuaishou.com/short-video/3xcf2c5r6cy39mm","tag":""},{"rank":11,"title":"金正恩逛天津提走一袋特产麻花","metric":"1021.7万","url":"https://www.kuaishou.com/short-video/3xyayv9jfh9gh5g","tag":""},{"rank":12,"title":"男性被性侵定强制猥亵罪","metric":"1020.0万","url":"https://www.kuaishou.com/short-video/3xb5r8uxhzp8txc","tag":""},{"rank":13,"title":"那威去世","metric":"1019.7万","url":"https://www.kuaishou.com/short-video/3xfj2yb8t79ntqa","tag":""},{"rank":14,"title":"女宇航员太空如何上厕所","metric":"1019.5万","url":"https://www.kuaishou.com/short-video/3x73qd4mb2nee5a","tag":""},{"rank":15,"title":"女子吐槽跟老公结6回婚","metric":"1017.2万","url":"https://www.kuaishou.com/short-video/3xtxz99azh5v4fu","tag":""},{"rank":16,"title":"手机键盘在偷偷动态调整感应区","metric":"1014.9万","url":"https://www.kuaishou.com/short-video/3xw5eshpcs8efwc","tag":""},{"rank":17,"title":"廖景萱谈孙侨潞离世","metric":"1011.2万","url":"https://www.kuaishou.com/short-video/3xrstvtb7msi47s","tag":""},{"rank":18,"title":"日本秘密推动的轰炸机来了","metric":"1009.4万","url":"https://www.kuaishou.com/short-video/3x3mceknpvwct2k","tag":""},{"rank":19,"title":"21岁男子遗体被找到家属放声痛哭","metric":"1007.5万","url":"https://www.kuaishou.com/short-video/3xiiugcm72w9hr2","tag":""},{"rank":20,"title":"祖国必须统一也必然统一","metric":"1005.4万","url":"https://www.kuaishou.com/short-video/3xzc6tewvdxdubw","tag":""},{"rank":21,"title":"传销是馅饼还是陷阱","metric":"1002.9万","url":"https://www.kuaishou.com/short-video/3xswd2p4exyppv2","tag":""},{"rank":22,"title":"杨冰怡入驻快手","metric":"996.8万","url":"https://www.kuaishou.com/short-video/3xzwpaaafv5qu7i","tag":""},{"rank":23,"title":"国家战时征兵五类人必须应征","metric":"993.8万","url":"https://www.kuaishou.com/short-video/3xgk5a6xqck2qyk","tag":""},{"rank":24,"title":"芭比入驻快手","metric":"992.3万","url":"https://www.kuaishou.com/short-video/3xi3davbn9nr2sy","tag":""},{"rank":25,"title":"巴菲特发誓终生不吃日料","metric":"990.8万","url":"https://www.kuaishou.com/short-video/3xpam78rhzpgz6q","tag":""},{"rank":26,"title":"广西网红美迪因癌离世","metric":"988.1万","url":"https://www.kuaishou.com/short-video/3x7dg4di7bc9bpw","tag":""},{"rank":27,"title":"西安一咖啡馆开在坟头前","metric":"985.5万","url":"https://www.kuaishou.com/short-video/3x279napppzp6gu","tag":""},{"rank":28,"title":"那威糖尿病较为严重","metric":"983.2万","url":"https://www.kuaishou.com/short-video/3x57ef66saexeue","tag":""},{"rank":29,"title":"卫健部门介入女子术后体内现手套","metric":"980.9万","url":"https://www.kuaishou.com/short-video/3x938k6zeh7afe9","tag":""},{"rank":30,"title":"山水 市场反转前勿来回换手","metric":"975.9万","url":"https://www.kuaishou.com/short-video/3xss5ibw592wxpg","tag":""},{"rank":31,"title":"湖北80岁老人肌瘤长到十斤","metric":"973.8万","url":"https://www.kuaishou.com/short-video/3xitaqddzh72h49","tag":""},{"rank":32,"title":"包子凉了人心也凉了","metric":"971.4万","url":"https://www.kuaishou.com/short-video/3x5aqerrp274fi6","tag":""},{"rank":33,"title":"上海市原副市长刘振元逝世","metric":"968.6万","url":"https://www.kuaishou.com/short-video/3xsduciykdzapb6","tag":""},{"rank":34,"title":"那威是中国连珠开拓者","metric":"966.2万","url":"https://www.kuaishou.com/short-video/3x5pynq79xc4i5u","tag":""},{"rank":35,"title":"南京大屠杀幸存者阮定东去世","metric":"963.7万","url":"https://www.kuaishou.com/short-video/3xwad98m3dxi5ug","tag":""},{"rank":36,"title":"爱情公寓AI短片作者向娄艺潇道歉","metric":"961.3万","url":"https://www.kuaishou.com/short-video/3x84i5nng6g4wzc","tag":""},{"rank":37,"title":"红果短剧被约谈整改","metric":"958.8万","url":"https://www.kuaishou.com/short-video/3xxghxarih97gjk","tag":""},{"rank":38,"title":"高市早苗在欧盟面前碰一鼻子灰","metric":"955.9万","url":"https://www.kuaishou.com/short-video/3xfe6g2wcq5frh2","tag":""},{"rank":39,"title":"吸食新型毒品致神经损伤不可逆","metric":"953.1万","url":"https://www.kuaishou.com/short-video/3xe7qs26n4v42ru","tag":""},{"rank":40,"title":"中国人形机器兵首次亮相","metric":"950.7万","url":"https://www.kuaishou.com/short-video/3x5myyyhdyma5hq","tag":""},{"rank":41,"title":"麦当劳汉堡缩水被吐槽","metric":"948.4万","url":"https://www.kuaishou.com/short-video/3x6kx48tbvsyv8c","tag":""},{"rank":42,"title":"韩国男子与AI聊天放炸毁狠话被查","metric":"945.7万","url":"https://www.kuaishou.com/short-video/3xigbyqkyaa7rsa","tag":""},{"rank":43,"title":"多地鼓励婚育","metric":"943.1万","url":"https://www.kuaishou.com/short-video/3xwi63rd2qd2zs2","tag":""},{"rank":44,"title":"那威老师一路走好","metric":"940.7万","url":"https://www.kuaishou.com/short-video/3xypmuttbjgta4i","tag":""},{"rank":45,"title":"王楚钦3比0郭勇","metric":"938.2万","url":"https://www.kuaishou.com/short-video/3x88vs3gxy3fgc4","tag":""},{"rank":46,"title":"一个流感季可能多次感染","metric":"935.6万","url":"https://www.kuaishou.com/short-video/3x6j4zt4p5hy96w","tag":""},{"rank":47,"title":"花海发文怒怼私生","metric":"932.7万","url":"https://www.kuaishou.com/short-video/3x7tset2kki2re4","tag":""},{"rank":48,"title":"男子问路被杀29年后凶手落网","metric":"930.5万","url":"https://www.kuaishou.com/short-video/3xqefwttesjp72i","tag":""},{"rank":49,"title":"普京要求亚美尼亚二选一","metric":"928.1万","url":"https://www.kuaishou.com/short-video/3x4br5hgr7d4yx6","tag":""},{"rank":50,"title":"向缉毒警蔡晓东献花","metric":"927.2万","url":"https://www.kuaishou.com/short-video/3xsxxga7x4e7599","tag":""}]},{"platform":"腾讯新闻","status":"partial","snapshot_time":"2026-12-04 08:40 CST","source_url":"https://whatshot.top/news/qq-news?view=detail","items":[{"rank":1,"title":"天天学习丨外交舞台上的“中国味道”","metric":"117.0万","url":"https://new.qq.com/rain/a/20261203A06GL000","tag":""},{"rank":2,"title":"视频丨三十砺剑海天阔 100秒见证中国航展30年","metric":"226.2万","url":"https://new.qq.com/rain/a/20261204A04TBE00","tag":""},{"rank":3,"title":"视频丨大额存单上新了 多家银行官宣开售","metric":"205.8万","url":"https://new.qq.com/rain/a/20261204A040EQ00","tag":""},{"rank":4,"title":"从数据看我国海洋能源发展：2026年已有5个油气田新发现","metric":"195.3万","url":"https://new.qq.com/rain/a/20261203A0AI1V00","tag":""},{"rank":5,"title":"中方呼吁加强海员安全保护　共同维护海洋秩序","metric":"189.9万","url":"https://new.qq.com/rain/a/20261204A04JS800","tag":""},{"rank":6,"title":"视频丨今年前11个月全国新开国际航空货运航线156条","metric":"186.5万","url":"https://new.qq.com/rain/a/20261204A04Q8Y00","tag":""},{"rank":7,"title":"从“单点突破”走向“体系跃升” 2026年我国海洋油气实现逆势稳增","metric":"184.4万","url":"https://new.qq.com/rain/a/20261203A0DRAY00","tag":""},{"rank":8,"title":"视频丨我国氢燃料电池汽车实现规模化发展","metric":"183.4万","url":"https://new.qq.com/rain/a/20261204A04UI100","tag":""},{"rank":9,"title":"二〇二六年度十大营养热词揭晓","metric":"182.5万","url":"https://new.qq.com/rain/a/20261204A04GW300","tag":""},{"rank":10,"title":"三餐四季里的中国味道","metric":"181.5万","url":"https://new.qq.com/rain/a/20261204A04TVU00","tag":""},{"rank":11,"title":"“河南南阳桐柏县猪瘟致大量生猪异常死亡”不实（2026·12·03）","metric":"180.7万","url":"https://new.qq.com/rain/a/20261203A0C38H00","tag":""},{"rank":12,"title":"海南一240平住宅楼找不到业主，有关部门：30天内无人认领将依法处置","metric":"180.0万","url":"https://new.qq.com/rain/a/20261203A0D2HW00","tag":""},{"rank":13,"title":"100多元买的“100%羊绒衫”，记者送检：一根羊绒都没有，一款全是化纤，一款羊毛兔毛混纺","metric":"165.8万","url":"https://new.qq.com/rain/a/20261203A0CYAF00","tag":""},{"rank":14,"title":"江西一加油站作弊获利110万仅罚款1900元，当地回应：处罚由相关部门依法律法规作出，律师：相关法规系1987年制定，罚款上限2000元","metric":"160.7万","url":"https://new.qq.com/rain/a/20261203A0DPE500","tag":""},{"rank":15,"title":"俄方称若波兰在乌领空击落俄导弹　将采取回应措施","metric":"159.3万","url":"https://new.qq.com/rain/a/20261203A0FCLS00","tag":""},{"rank":16,"title":"工作联系人证实那威去世","metric":"157.4万","url":"https://new.qq.com/rain/a/20261203A0ELAM00","tag":""},{"rank":17,"title":"广西藤县走失8天的7岁儿童在山林草丛中被找到，家属：已就医，状态良好","metric":"155.2万","url":"https://new.qq.com/rain/a/20261203V0D7R700","tag":""},{"rank":18,"title":"00后情侣跪地抢救街头昏倒老人，老人送医后遗憾离世，家属致谢：他们和医院都尽力了","metric":"153.2万","url":"https://new.qq.com/rain/a/20261202A0GIEZ00","tag":""},{"rank":19,"title":"马斯克抛出一个天文数字","metric":"151.1万","url":"https://new.qq.com/rain/a/20261203A0C09A00","tag":""},{"rank":20,"title":"张展硕燃爆水立方 男子400自决赛断崖优势夺金 打破尘封14年世界纪录","metric":"147.8万","url":"https://new.qq.com/rain/a/20261203V0F13W00","tag":""},{"rank":21,"title":"不要囤！家里有的尽快扔掉！几乎每个人都摸过，深圳卫健委提醒：减少接触，特别是在手部潮湿的状态下；触碰后尽快洗手","metric":"145.8万","url":"https://new.qq.com/rain/a/20261203A05RO700","tag":""},{"rank":22,"title":"明年订单被曝已排满，中国半导体设备厂迎来上行周期","metric":"143.7万","url":"https://new.qq.com/rain/a/20261203A0E64900","tag":""},{"rank":23,"title":"秦始皇陵又有重磅发现，可地宫为何至今没打开？","metric":"140.9万","url":"https://new.qq.com/rain/a/20261203V0A5CV00","tag":""},{"rank":24,"title":"AI短剧收紧风暴：带出一场产业链的压力测试","metric":"135.1万","url":"https://new.qq.com/rain/a/20261203A0F0KA00","tag":""},{"rank":25,"title":"八大巨头联合警告互联网“换锁”，加密货币暴跌，发生了什么？","metric":"129.5万","url":"https://new.qq.com/rain/a/20261203A0EQGP00","tag":""},{"rank":26,"title":"你家的床单几天换一次？三项研究：睡一周床单竟比马桶圈脏1.7万倍！","metric":"128.6万","url":"https://new.qq.com/rain/a/20261202A0517100","tag":""},{"rank":27,"title":"妻子在车库倒车，操作失误一脚油门把老公撞墙上男子：万幸本人无大碍","metric":"127.1万","url":"https://new.qq.com/rain/a/20261203V096D900","tag":""},{"rank":28,"title":"8700万美国人没钱看病，“开始算自己还能活多久”","metric":"126.2万","url":"https://new.qq.com/rain/a/20261203A0DBHG00","tag":""},{"rank":29,"title":"央行：将开展8000亿元买断式逆回购操作，期限为3个月","metric":"125.5万","url":"https://new.qq.com/rain/a/20261203A0CCSH00","tag":""},{"rank":30,"title":"外媒：申请在英国获得额外公费安保被拒，哈里王子、英国政府发言人回应","metric":"125.0万","url":"https://new.qq.com/rain/a/20261203A0DX1E00","tag":""},{"rank":31,"title":"山西永济2名30多岁男子在黄河边失踪多日，家属称二人穿雨裤，车停岸边","metric":"124.0万","url":"https://new.qq.com/rain/a/20261203A0ELQ700","tag":""},{"rank":32,"title":"港交所拟增设两个交易时段：最早6时开、最晚翌日凌晨1时收","metric":"123.1万","url":"https://new.qq.com/rain/a/20261203A0DX3J00","tag":""},{"rank":33,"title":"大模型天才，集体转向机器人","metric":"121.5万","url":"https://new.qq.com/rain/a/20261203A0CH3700","tag":""},{"rank":34,"title":"卖二手个人物品，要交税了？","metric":"120.9万","url":"https://new.qq.com/rain/a/20261203A080HT00","tag":""},{"rank":35,"title":"攻击-12来了，我国攻击无人机家族又上新！","metric":"119.2万","url":"https://new.qq.com/rain/a/20261203V09AWI00","tag":""},{"rank":36,"title":"AI逼近密码防线，惊动美国政府，OpenAI、Anthropic等8巨头紧急发声","metric":"118.7万","url":"https://new.qq.com/rain/a/20261203A0CYVN00","tag":""},{"rank":37,"title":"今日已有13个分别内含50枚BTC的沉寂约17年的地址被激活","metric":"117.7万","url":"https://new.qq.com/rain/a/20261203A0C84L00","tag":""},{"rank":38,"title":"609元、739元、799元，史上最贵惠民保集中开售，高价会让明年保障更好吗？","metric":"117.2万","url":"https://new.qq.com/rain/a/20261203A09SUN00","tag":""},{"rank":39,"title":"新鲜感退潮后，机器人乐园靠什么留住人？答案不在机器人身上","metric":"116.2万","url":"https://new.qq.com/rain/a/20261203A0D1HD00","tag":""},{"rank":40,"title":"伊朗霍尔木兹岛暴雨后变血红色，周边海水也被染红","metric":"115.7万","url":"https://new.qq.com/rain/a/20261203V07PFP00","tag":""},{"rank":41,"title":"视频丨倒计时3天！这些神秘装备即将揭晓","metric":"114.6万","url":"https://new.qq.com/rain/a/20261204A049ZU00","tag":""},{"rank":42,"title":"从通话风波到外交交锋 俄欧就乌克兰问题博弈升温","metric":"113.2万","url":"https://new.qq.com/rain/a/20261204A04KM000","tag":""},{"rank":43,"title":"“鹅毛大雪”具象化！网友在新疆遇罕见的羽毛状雪花","metric":"112.8万","url":"https://new.qq.com/rain/a/20261203V06OM800","tag":""},{"rank":44,"title":"视频丨我国机械工业持续向新向优 量质齐升","metric":"112.1万","url":"https://new.qq.com/rain/a/20261203A0DZW500","tag":""},{"rank":45,"title":"百年未遇！美国人口自西班牙流感大流行以来首次下降","metric":"111.5万","url":"https://new.qq.com/rain/a/20261203A06EWJ00","tag":""},{"rank":46,"title":"东部战区开展战备巡航，日媒：中国军方罕见点名日本","metric":"111.1万","url":"https://new.qq.com/rain/a/20261203A07U6T00","tag":""},{"rank":47,"title":"“短途蹭饭商务座”将成历史，国铁集团12月28日将施行新规：高铁商务座“起步价”按100千米算，12306回应","metric":"110.1万","url":"https://new.qq.com/rain/a/20261203A0D4QH00","tag":""},{"rank":48,"title":"世界经济论坛：预计到2032年，AI将带来1900万个新岗位并淘汰1800万个岗位","metric":"107.5万","url":"https://new.qq.com/rain/a/20261203A0AMC500","tag":""},{"rank":49,"title":"“亲自下场”拦截俄导弹？北约未达成共识","metric":"106.6万","url":"https://new.qq.com/rain/a/20261204A04NMS00","tag":""},{"rank":50,"title":"多业态融合添活力 “冰雪+”乘数效应持续释放","metric":"105.7万","url":"https://new.qq.com/rain/a/20261203A0BW5S00","tag":""}]},{"platform":"微博","status":"partial","snapshot_time":"2026-12-04 08:40 CST","source_url":"https://rebang.today/?tab=weibo","items":[{"rank":1,"title":"红楼梦的小戏骨们就这样暴力长开","metric":"113万热度","url":"https://s.weibo.com/weibo?q=%23%E7%BA%A2%E6%A5%BC%E6%A2%A6%E7%9A%84%E5%B0%8F%E6%88%8F%E9%AA%A8%E4%BB%AC%E5%B0%B1%E8%BF%99%E6%A0%B7%E6%9A%B4%E5%8A%9B%E9%95%BF%E5%BC%80%23","tag":"热"},{"rank":2,"title":"睡前9分钟修复皮质醇快速入睡","metric":"82.6万热度","url":"https://s.weibo.com/weibo?q=%23%E7%9D%A1%E5%89%8D9%E5%88%86%E9%92%9F%E4%BF%AE%E5%A4%8D%E7%9A%AE%E8%B4%A8%E9%86%87%E5%BF%AB%E9%80%9F%E5%85%A5%E7%9D%A1%23","tag":""},{"rank":3,"title":"2026网络执法成效主题宣传","metric":"66.8万热度","url":"https://s.weibo.com/weibo?q=%232026%E7%BD%91%E7%BB%9C%E6%89%A7%E6%B3%95%E6%88%90%E6%95%88%E4%B8%BB%E9%A2%98%E5%AE%A3%E4%BC%A0%23","tag":""},{"rank":4,"title":"王楚钦倒地爆冲名场面","metric":"54.1万热度","url":"https://s.weibo.com/weibo?q=%23%E7%8E%8B%E6%A5%9A%E9%92%A6%E5%80%92%E5%9C%B0%E7%88%86%E5%86%B2%E5%90%8D%E5%9C%BA%E9%9D%A2%23","tag":"新"},{"rank":5,"title":"比特币 黄金","metric":"44.2万热度","url":"https://s.weibo.com/weibo?q=%23%E6%AF%94%E7%89%B9%E5%B8%81+%E9%BB%84%E9%87%91%23","tag":"新"},{"rank":6,"title":"我国癌症从感染型向生活型转变","metric":"38.4万热度","url":"https://s.weibo.com/weibo?q=%23%E6%88%91%E5%9B%BD%E7%99%8C%E7%97%87%E4%BB%8E%E6%84%9F%E6%9F%93%E5%9E%8B%E5%90%91%E7%94%9F%E6%B4%BB%E5%9E%8B%E8%BD%AC%E5%8F%98%23","tag":""},{"rank":7,"title":"七成小林制药受害者肾功能难恢复","metric":"23.6万热度","url":"https://s.weibo.com/weibo?q=%23%E4%B8%83%E6%88%90%E5%B0%8F%E6%9E%97%E5%88%B6%E8%8D%AF%E5%8F%97%E5%AE%B3%E8%80%85%E8%82%BE%E5%8A%9F%E8%83%BD%E9%9A%BE%E6%81%A2%E5%A4%8D%23","tag":"新"},{"rank":8,"title":"马斯克拟400亿美元采购光刻机","metric":"22.3万热度","url":"https://s.weibo.com/weibo?q=%23%E9%A9%AC%E6%96%AF%E5%85%8B%E6%8B%9F400%E4%BA%BF%E7%BE%8E%E5%85%83%E9%87%87%E8%B4%AD%E5%85%89%E5%88%BB%E6%9C%BA%23","tag":"新"},{"rank":9,"title":"长寿靠的是基因还是习惯","metric":"21.4万热度","url":"https://s.weibo.com/weibo?q=%23%E9%95%BF%E5%AF%BF%E9%9D%A0%E7%9A%84%E6%98%AF%E5%9F%BA%E5%9B%A0%E8%BF%98%E6%98%AF%E4%B9%A0%E6%83%AF%23","tag":""},{"rank":10,"title":"没想到是我们冤枉了许飞","metric":"20.5万热度","url":"https://s.weibo.com/weibo?q=%23%E6%B2%A1%E6%83%B3%E5%88%B0%E6%98%AF%E6%88%91%E4%BB%AC%E5%86%A4%E6%9E%89%E4%BA%86%E8%AE%B8%E9%A3%9E%23","tag":""},{"rank":11,"title":"那威去世","metric":"19.3万热度","url":"https://s.weibo.com/weibo?q=%23%E9%82%A3%E5%A8%81%E5%8E%BB%E4%B8%96%23","tag":""},{"rank":12,"title":"范丞丞英语水平","metric":"18.4万热度","url":"https://s.weibo.com/weibo?q=%23%E8%8C%83%E4%B8%9E%E4%B8%9E%E8%8B%B1%E8%AF%AD%E6%B0%B4%E5%B9%B3%23","tag":"新"},{"rank":13,"title":"花海","metric":"16.9万热度","url":"https://s.weibo.com/weibo?q=%23%E8%8A%B1%E6%B5%B7%23","tag":"新"},{"rank":14,"title":"世界泳联回应张展硕夺冠","metric":"16.4万热度","url":"https://s.weibo.com/weibo?q=%23%E4%B8%96%E7%95%8C%E6%B3%B3%E8%81%94%E5%9B%9E%E5%BA%94%E5%BC%A0%E5%B1%95%E7%A1%95%E5%A4%BA%E5%86%A0%23","tag":""},{"rank":15,"title":"奶茶大战又要来了吗","metric":"15.9万热度","url":"https://s.weibo.com/weibo?q=%23%E5%A5%B6%E8%8C%B6%E5%A4%A7%E6%88%98%E5%8F%88%E8%A6%81%E6%9D%A5%E4%BA%86%E5%90%97%23","tag":""},{"rank":16,"title":"金价翻盘了","metric":"15.9万热度","url":"https://s.weibo.com/weibo?q=%23%E9%87%91%E4%BB%B7%E7%BF%BB%E7%9B%98%E4%BA%86%23","tag":"热"},{"rank":17,"title":"中戏演员说600一天没法接","metric":"15.9万热度","url":"https://s.weibo.com/weibo?q=%23%E4%B8%AD%E6%88%8F%E6%BC%94%E5%91%98%E8%AF%B4600%E4%B8%80%E5%A4%A9%E6%B2%A1%E6%B3%95%E6%8E%A5%23","tag":"热"},{"rank":18,"title":"杨洋拍完吻戏为啥擦嘴","metric":"15.9万热度","url":"https://s.weibo.com/weibo?q=%23%E6%9D%A8%E6%B4%8B%E6%8B%8D%E5%AE%8C%E5%90%BB%E6%88%8F%E4%B8%BA%E5%95%A5%E6%93%A6%E5%98%B4%23","tag":""},{"rank":19,"title":"顾居居晒青稚白小纯夏决数据","metric":"15.1万热度","url":"https://s.weibo.com/weibo?q=%23%E9%A1%BE%E5%B1%85%E5%B1%85%E6%99%92%E9%9D%92%E7%A8%9A%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%A4%8F%E5%86%B3%E6%95%B0%E6%8D%AE%23","tag":""},{"rank":20,"title":"后会友期 变质","metric":"15.1万热度","url":"https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F+%E5%8F%98%E8%B4%A8%23","tag":""}]},{"platform":"知乎","status":"partial","snapshot_time":"2026-12-04 08:40 CST","source_url":"https://rebang.today/?tab=zhihu","items":[{"rank":1,"title":"如何看待美国众议院下周预计将就永久禁止中国汽车进入美国进行投票？这对中国汽车行业会有什么影响？","metric":"1163万热度","url":"https://www.zhihu.com/question/2111844258558890741","tag":"新"},{"rank":2,"title":"长期早睡是一种怎样的体验？","metric":"260万热度","url":"https://www.zhihu.com/question/32260203","tag":""},{"rank":3,"title":"如何评价综艺《后会友期》第八期？","metric":"170万热度","url":"https://www.zhihu.com/question/2111785958995670386","tag":"新"},{"rank":4,"title":"这两年电池厂商都疯狂卷磷酸铁锂电池，为什么没有人去卷三元锂呢？","metric":"164万热度","url":"https://www.zhihu.com/question/1956391838735926558","tag":""},{"rank":5,"title":"DeepSeek 单款模型周调用量达 100 万亿 Token 刷新纪录，这反映了什么？","metric":"136万热度","url":"https://www.zhihu.com/question/2111456186310595419","tag":""},{"rank":6,"title":"早教账号让婴儿在零下 5 度雪天做冷空气浴，视频中新生儿衣着单薄，嘴唇冻得发紫，婴儿真能扛住这样冻吗？","metric":"128万热度","url":"https://www.zhihu.com/question/2111523632942007889","tag":"新"},{"rank":7,"title":"演员叶璇称影视行业缺高学历创作者，「没有学数学怎么写《流浪地球》」，有道理吗？这行需要怎样的创作者？","metric":"116万热度","url":"https://www.zhihu.com/question/2108926191084233430","tag":"新"},{"rank":8,"title":"辛弃疾是如何推断出金国六十年内必亡的？","metric":"116万热度","url":"https://www.zhihu.com/question/2044178165191397750","tag":"新"},{"rank":9,"title":"如何评价库洛科技登记《游戏主线剧情流程循火之旅》这一著作权信息？","metric":"111万热度","url":"https://www.zhihu.com/question/2111755898226058190","tag":"新"},{"rank":10,"title":"特种兵每天训练那么严重，会给身体留下后遗症吗？","metric":"103万热度","url":"https://www.zhihu.com/question/2010024709601894472","tag":""},{"rank":11,"title":"「AI 股神」167 页内部信称除 A 社之外皆为输家，这一说法有哪些依据和争议？","metric":"103万热度","url":"https://www.zhihu.com/question/2110483685103383328","tag":"新"},{"rank":12,"title":"怎么看待媒体曝沙特一海军营地发生意外事故，包括海军总司令在内的多名叙利亚高级军官身亡？","metric":"103万热度","url":"https://www.zhihu.com/question/2111932896898455440","tag":"新"},{"rank":13,"title":"《知识分子》曝一博士生以审稿人身份向作者索款 2000 元，同行评议为何变成生意？如何看待这件事情？","metric":"103万热度","url":"https://www.zhihu.com/question/2111800876994262024","tag":"新"},{"rank":14,"title":"为什么老外的 house 是独栋，中国的别墅也建成小区的形式?","metric":"98万热度","url":"https://www.zhihu.com/question/1040826990","tag":"新"},{"rank":15,"title":"GTA6 为什么要翻译成侠盗猎车手 6，不觉得奇怪吗？","metric":"94万热度","url":"https://www.zhihu.com/question/2106459781527617955","tag":""},{"rank":16,"title":"如何看待刘擎教授所说「现代教育不仅是完蛋了，而且是个残害」？","metric":"89万热度","url":"https://www.zhihu.com/question/2111814769242142548","tag":"新"},{"rank":17,"title":"孩子把所有钱都充游戏了，中午在学校吃 9.9 的拼好饭，家长该多给孩子钱吃好点还是不闻不问？","metric":"84万热度","url":"https://www.zhihu.com/question/2100598387557123449","tag":""},{"rank":18,"title":"Anthropic IPO 最大输家被指为 OpenAI，为何 OpenAI 营收过千亿却融不到 200 亿美元？","metric":"82万热度","url":"https://www.zhihu.com/question/2111121250416326341","tag":""},{"rank":19,"title":"魏建军呼吁汽车保持「4 年一换代」节奏避免车型过快贬值，落地有哪些现实难点？","metric":"81万热度","url":"https://www.zhihu.com/question/2111031354259460150","tag":""},{"rank":20,"title":"如何评价《一人之下》第 787（843）话？","metric":"74万热度","url":"https://www.zhihu.com/question/2111975334379775353","tag":""}]},{"platform":"X","status":"partial","snapshot_time":"2026-12-04 08:40 CST","source_url":"https://twittrend.jp/world/","items":[{"rank":1,"title":"#GHVIPGala3","metric":"16,911件のツイート","url":"http://twitter.com/search?q=%23GHVIPGala3&src=tren","tag":""},{"rank":2,"title":"#الجنيه_العربي_السعودي","metric":"","url":"http://twitter.com/search?q=%23%D8%A7%D9%84%D8%AC%D9%86%D9%8A%D9%87_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A_%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A&src=tren","tag":""},{"rank":3,"title":"VIVANT","metric":"78,304件のツイート","url":"http://twitter.com/search?q=VIVANT&src=tren","tag":""},{"rank":4,"title":"#XF2026","metric":"11,379件のツイート","url":"http://twitter.com/search?q=%23XF2026&src=tren","tag":""},{"rank":5,"title":"#loungeDasBlogueiras8","metric":"","url":"http://twitter.com/search?q=%23loungeDasBlogueiras8&src=tren","tag":""},{"rank":6,"title":"#ZIP","metric":"","url":"http://twitter.com/search?q=%23ZIP&src=tren","tag":""},{"rank":7,"title":"Yuri Alberto","metric":"11,831件のツイート","url":"http://twitter.com/search?q=%22Yuri+Alberto%22&src=tren","tag":""},{"rank":8,"title":"Huang","metric":"326,697件のツイート","url":"http://twitter.com/search?q=Huang&src=tren","tag":""},{"rank":9,"title":"Olivera","metric":"","url":"http://twitter.com/search?q=Olivera&src=tren","tag":""},{"rank":10,"title":"Kennedy","metric":"96,517件のツイート","url":"http://twitter.com/search?q=Kennedy&src=tren","tag":""},{"rank":11,"title":"きんようび","metric":"","url":"http://twitter.com/search?q=%E3%81%8D%E3%82%93%E3%82%88%E3%81%86%E3%81%B3&src=tren","tag":""},{"rank":12,"title":"眼鏡市場","metric":"15,300件のツイート","url":"http://twitter.com/search?q=%E7%9C%BC%E9%8F%A1%E5%B8%82%E5%A0%B4&src=tren","tag":""},{"rank":13,"title":"Ekiti","metric":"79,506件のツイート","url":"http://twitter.com/search?q=Ekiti&src=tren","tag":""},{"rank":14,"title":"Laylow","metric":"10,332件のツイート","url":"http://twitter.com/search?q=Laylow&src=tren","tag":""},{"rank":15,"title":"小園海斗","metric":"15,974件のツイート","url":"http://twitter.com/search?q=%E5%B0%8F%E5%9C%92%E6%B5%B7%E6%96%97&src=tren","tag":""},{"rank":16,"title":"Fulham","metric":"19,026件のツイート","url":"http://twitter.com/search?q=Fulham&src=tren","tag":""},{"rank":17,"title":"閉店事件","metric":"","url":"http://twitter.com/search?q=%E9%96%89%E5%BA%97%E4%BA%8B%E4%BB%B6&src=tren","tag":""},{"rank":18,"title":"公開初日","metric":"12,671件のツイート","url":"http://twitter.com/search?q=%E5%85%AC%E9%96%8B%E5%88%9D%E6%97%A5&src=tren","tag":""},{"rank":19,"title":"Bitcoin","metric":"257,407件のツイート","url":"http://twitter.com/search?q=Bitcoin&src=tren","tag":""},{"rank":20,"title":"Pepsi","metric":"14,348件のツイート","url":"http://twitter.com/search?q=Pepsi&src=tren","tag":""},{"rank":21,"title":"小園ロッテ","metric":"18,182件のツイート","url":"http://twitter.com/search?q=%E5%B0%8F%E5%9C%92%E3%83%AD%E3%83%83%E3%83%86&src=tren","tag":""},{"rank":22,"title":"黒糖烏龍","metric":"","url":"http://twitter.com/search?q=%E9%BB%92%E7%B3%96%E7%83%8F%E9%BE%8D&src=tren","tag":""},{"rank":23,"title":"Pocahontas","metric":"11,869件のツイート","url":"http://twitter.com/search?q=Pocahontas&src=tren","tag":""},{"rank":24,"title":"EP DA SIMARIA CHEGOU","metric":"","url":"http://twitter.com/search?q=%22EP+DA+SIMARIA+CHEGOU%22&src=tren","tag":""},{"rank":25,"title":"ジンくん","metric":"11,107件のツイート","url":"http://twitter.com/search?q=%E3%82%B8%E3%83%B3%E3%81%8F%E3%82%93&src=tren","tag":""},{"rank":26,"title":"Swalwell","metric":"14,166件のツイート","url":"http://twitter.com/search?q=Swalwell&src=tren","tag":""},{"rank":27,"title":"Thứ 6","metric":"","url":"http://twitter.com/search?q=%22Th%E1%BB%A9+6%22&src=tren","tag":""},{"rank":28,"title":"小園獲得","metric":"","url":"http://twitter.com/search?q=%E5%B0%8F%E5%9C%92%E7%8D%B2%E5%BE%97&src=tren","tag":""},{"rank":29,"title":"CHRISTMAS CAME EARLY OUT NOW","metric":"","url":"http://twitter.com/search?q=%22CHRISTMAS+CAME+EARLY+OUT+NOW%22&src=tren","tag":""},{"rank":30,"title":"David Jason","metric":"13,428件のツイート","url":"http://twitter.com/search?q=%22David+Jason%22&src=tren","tag":""},{"rank":31,"title":"福岡県議会事務局幹部","metric":"","url":"http://twitter.com/search?q=%E7%A6%8F%E5%B2%A1%E7%9C%8C%E8%AD%B0%E4%BC%9A%E4%BA%8B%E5%8B%99%E5%B1%80%E5%B9%B9%E9%83%A8&src=tren","tag":""},{"rank":32,"title":"VIROU NOTICIA NA CIDADE","metric":"","url":"http://twitter.com/search?q=%22VIROU+NOTICIA+NA+CIDADE%22&src=tren","tag":""},{"rank":33,"title":"ロッテ入団","metric":"","url":"http://twitter.com/search?q=%E3%83%AD%E3%83%83%E3%83%86%E5%85%A5%E5%9B%A3&src=tren","tag":""},{"rank":34,"title":"爆買いの時","metric":"","url":"http://twitter.com/search?q=%E7%88%86%E8%B2%B7%E3%81%84%E3%81%AE%E6%99%82&src=tren","tag":""},{"rank":35,"title":"蔵内勇夫前議長の高額宿泊費","metric":"","url":"http://twitter.com/search?q=%E8%94%B5%E5%86%85%E5%8B%87%E5%A4%AB%E5%89%8D%E8%AD%B0%E9%95%B7%E3%81%AE%E9%AB%98%E9%A1%8D%E5%AE%BF%E6%B3%8A%E8%B2%BB&src=tren","tag":""},{"rank":36,"title":"Iron Man","metric":"110,646件のツイート","url":"http://twitter.com/search?q=%22Iron+Man%22&src=tren","tag":""},{"rank":37,"title":"Robert Downey Jr","metric":"19,619件のツイート","url":"http://twitter.com/search?q=%22Robert+Downey+Jr%22&src=tren","tag":""},{"rank":38,"title":"ため公文書偽造","metric":"","url":"http://twitter.com/search?q=%E3%81%9F%E3%82%81%E5%85%AC%E6%96%87%E6%9B%B8%E5%81%BD%E9%80%A0&src=tren","tag":""},{"rank":39,"title":"Aikman","metric":"","url":"http://twitter.com/search?q=Aikman&src=tren","tag":""},{"rank":40,"title":"Marmoush","metric":"","url":"http://twitter.com/search?q=Marmoush&src=tren","tag":""},{"rank":41,"title":"taeyong","metric":"11,542件のツイート","url":"http://twitter.com/search?q=taeyong&src=tren","tag":""},{"rank":42,"title":"Joe Buck","metric":"","url":"http://twitter.com/search?q=%22Joe+Buck%22&src=tren","tag":""},{"rank":43,"title":"グロスプランパー","metric":"","url":"http://twitter.com/search?q=%E3%82%B0%E3%83%AD%E3%82%B9%E3%83%97%E3%83%A9%E3%83%B3%E3%83%91%E3%83%BC&src=tren","tag":""},{"rank":44,"title":"IWANT JMFYANG WYFMMS2","metric":"","url":"http://twitter.com/search?q=%22IWANT+JMFYANG+WYFMMS2%22&src=tren","tag":""},{"rank":45,"title":"THE CHAPTER OF BINT","metric":"","url":"http://twitter.com/search?q=%22THE+CHAPTER+OF+BINT%22&src=tren","tag":""},{"rank":46,"title":"علي النبي","metric":"11,706件のツイート","url":"http://twitter.com/search?q=%22%D8%B9%D9%84%D9%8A+%D8%A7%D9%84%D9%86%D8%A8%D9%8A%22&src=tren","tag":""},{"rank":47,"title":"Lee Anderson","metric":"","url":"http://twitter.com/search?q=%22Lee+Anderson%22&src=tren","tag":""},{"rank":48,"title":"国際チーターの日","metric":"","url":"http://twitter.com/search?q=%E5%9B%BD%E9%9A%9B%E3%83%81%E3%83%BC%E3%82%BF%E3%83%BC%E3%81%AE%E6%97%A5&src=tren","tag":""},{"rank":49,"title":"仲野太賀さん","metric":"","url":"http://twitter.com/search?q=%E4%BB%B2%E9%87%8E%E5%A4%AA%E8%B3%80%E3%81%95%E3%82%93&src=tren","tag":""},{"rank":50,"title":"Luis Miguel","metric":"","url":"http://twitter.com/search?q=%22Luis+Miguel%22&src=tren","tag":""}]},{"platform":"B站","status":"ok","snapshot_time":"2026-12-04 08:40 CST","source_url":"https://api.bilibili.com/x/web-interface/ranking/v2?rid=0&type=all","items":[{"rank":1,"title":"《我乘着风飞过来》素不相识的网友一人一句","metric":"2179544播放","url":"https://www.bilibili.com/video/BV1Mr1ezGEva","tag":""},{"rank":2,"title":"摆摊卖烤冷面教程，演示一下我是怎么做的。","metric":"2903305播放","url":"https://www.bilibili.com/video/BV1FR1azREJk","tag":""},{"rank":3,"title":"《不完全燃烧》首曝PV | 原爆点","metric":"4407446播放","url":"https://www.bilibili.com/video/BV1Y11kzrEMd","tag":""},{"rank":4,"title":"此心已尽，此路无悔，此局皆好！","metric":"1241065播放","url":"https://www.bilibili.com/video/BV1uT1QzbEmM","tag":""},{"rank":5,"title":"多 动 症 4.0（宋老虎番外篇）","metric":"3405980播放","url":"https://www.bilibili.com/video/BV1dhyrzME9J","tag":""},{"rank":6,"title":"德国正面临最大危机","metric":"2122145播放","url":"https://www.bilibili.com/video/BV1g31hzKE31","tag":""},{"rank":7,"title":"Hello大家好，我是来自XLG的ZmjjKK","metric":"2050543播放","url":"https://www.bilibili.com/video/BV1FM1XzmEep","tag":""},{"rank":8,"title":"当灭世灾异降临修仙世界，文明会如何发展？（1）","metric":"2293515播放","url":"https://www.bilibili.com/video/BV1q91DzMEDw","tag":""},{"rank":9,"title":"花一个月工资，吃一只香港烧鹅，值得吗？","metric":"1018006播放","url":"https://www.bilibili.com/video/BV1rU1XzJEAL","tag":""},{"rank":10,"title":"遗憾吗","metric":"2100034播放","url":"https://www.bilibili.com/video/BV1gU1QzhENc","tag":""},{"rank":11,"title":"我都被@爆了！这道水流为啥自己扭成了螺旋？","metric":"2407344播放","url":"https://www.bilibili.com/video/BV1Cv1vzNEVA","tag":""},{"rank":12,"title":"KDA女团❌凑企鹅女团✅","metric":"1886504播放","url":"https://www.bilibili.com/video/BV1MZkvzzESB","tag":""},{"rank":13,"title":"《绝区零》知更鸟角色展示 | 幕间飞行","metric":"4036084播放","url":"https://www.bilibili.com/video/BV1oa1SzYESK","tag":""},{"rank":14,"title":"多 动 症 王 子","metric":"2234824播放","url":"https://www.bilibili.com/video/BV1uQ1kzqESx","tag":""},{"rank":15,"title":"《命运扳机》12月11日「双生测试」PV丨梦核撤离×战术竞技，双模式实机公开！","metric":"2422726播放","url":"https://www.bilibili.com/video/BV1FR1azREux","tag":""},{"rank":16,"title":"【合集】大肥鱼害得我跟辅导员组成家庭了！【用猫和老鼠形式打开肥鱼】【人和肥鱼情书篇合集】【AI演绎小剧场】","metric":"725996播放","url":"https://www.bilibili.com/video/BV15K1Yz7Ev2","tag":""},{"rank":17,"title":"一条视频看11月：黄仁勋失业又上岗，欧洲掀桌难独立，中国给大家找机会【地球村月刊】","metric":"1585754播放","url":"https://www.bilibili.com/video/BV1181vzBEPD","tag":""},{"rank":18,"title":"DMSO为什么总是除不掉?","metric":"2315555播放","url":"https://www.bilibili.com/video/BV1es1RzCEHr","tag":""},{"rank":19,"title":"《你大爷还是你大爷》【bilibili次元干杯】","metric":"7580426播放","url":"https://www.bilibili.com/video/BV13f12zEERX","tag":""},{"rank":20,"title":"【九十九由基无伤宿傩】你喜欢什么样的女人？【B站AI创造公开赛】","metric":"479926播放","url":"https://www.bilibili.com/video/BV1u91kzKEBj","tag":""},{"rank":21,"title":"XiPalette秀场🎨艺术大师𝑑𝑒春日调色盘","metric":"1578366播放","url":"https://www.bilibili.com/video/BV1As19zREpx","tag":""},{"rank":22,"title":"女儿被爸爸打扮成了那个年代的“非主流”","metric":"4780788播放","url":"https://www.bilibili.com/video/BV1XP1kzzE8q","tag":""},{"rank":23,"title":"爸爸你一路走好吧，不孝子对你有亏欠，下辈再还你","metric":"682588播放","url":"https://www.bilibili.com/video/BV1zB1YzsESv","tag":""},{"rank":24,"title":"现场版清唱《朋友的酒》这才是真正的原声大碟！","metric":"1731887播放","url":"https://www.bilibili.com/video/BV1ha1az6EBe","tag":""},{"rank":25,"title":"今天吃梵高的蛋炒饭~~","metric":"2705388播放","url":"https://www.bilibili.com/video/BV1ZZ1azQEkJ","tag":""},{"rank":26,"title":"【原创动画】her｜自由与毅然 OC动画","metric":"397766播放","url":"https://www.bilibili.com/video/BV11t12zzEFG","tag":""},{"rank":27,"title":"【BLG】Viper·新的约定","metric":"965089播放","url":"https://www.bilibili.com/video/BV1mgkkz9EgY","tag":""},{"rank":28,"title":"特厨探店|这是天津第一饼？？","metric":"1059910播放","url":"https://www.bilibili.com/video/BV1bf1vzUEZf","tag":""},{"rank":29,"title":"“绝境之下，放手一搏方有一线生机.”【M3-降调】【龙场悟道の小曲】","metric":"922687播放","url":"https://www.bilibili.com/video/BV1EJ1ez4E5G","tag":""},{"rank":30,"title":"最危险的行业 捕蟹人！一宿几十万美元 有钱挣没命花《恶海捕蟹记》","metric":"2447742播放","url":"https://www.bilibili.com/video/BV1ER1XzLEqJ","tag":""},{"rank":31,"title":"主宇宙灭霸在mj宇宙开启了新生活","metric":"1216417播放","url":"https://www.bilibili.com/video/BV1Wv1UzkEMV","tag":""},{"rank":32,"title":"宋庆龄和宋美龄是代表宋家两头下注吗?宋庆龄的一生【历史调研室111】","metric":"1777234播放","url":"https://www.bilibili.com/video/BV1ER1XzLELL","tag":""},{"rank":33,"title":"为什么要卖假种子啊！","metric":"1066447播放","url":"https://www.bilibili.com/video/BV1wy18z9E2N","tag":""},{"rank":34,"title":"倘若我不用墨写字呢？","metric":"3521615播放","url":"https://www.bilibili.com/video/BV1o71Xz6Epo","tag":""},{"rank":35,"title":"都是因为漫画，才让我遇见你啊","metric":"1140797播放","url":"https://www.bilibili.com/video/BV1Ps19zREjd","tag":""},{"rank":36,"title":"BUFF神人印花贴法教程。④","metric":"1461720播放","url":"https://www.bilibili.com/video/BV1kx1hzREm2","tag":""},{"rank":37,"title":"电脑界古筝计划，启动！","metric":"1828022播放","url":"https://www.bilibili.com/video/BV15c1QzYE3t","tag":""},{"rank":38,"title":"试水伊莫的最佳实机——伊莫S2赛季「鸣海拾音」实机演示","metric":"1483202播放","url":"https://www.bilibili.com/video/BV1tPkBzVEYa","tag":""},{"rank":39,"title":"《明日方舟》EP - 午夜钟敲十三下","metric":"729593播放","url":"https://www.bilibili.com/video/BV16f1izBEZq","tag":""},{"rank":40,"title":"大肥鱼：“今天吃橘子、玉米和布丁！”","metric":"1117286播放","url":"https://www.bilibili.com/video/BV1KB1rztE4P","tag":""},{"rank":41,"title":"灭霸吐槽老师，结果全校都听见了【AI整活放映厅】","metric":"1258137播放","url":"https://www.bilibili.com/video/BV1R31vzDEAY","tag":""},{"rank":42,"title":"土菜馆碾压高端菜！？衡阳简直是藏龙卧虎！","metric":"1027812播放","url":"https://www.bilibili.com/video/BV1zi1YzdEZ8","tag":""},{"rank":43,"title":"考研政治一页纸（27考研真题分析）","metric":"446465播放","url":"https://www.bilibili.com/video/BV1vU1vzxEQj","tag":""},{"rank":44,"title":"如果去纽约旅游但不去任何景点！还好不好玩？","metric":"1474682播放","url":"https://www.bilibili.com/video/BV19g1vzHEMb","tag":""},{"rank":45,"title":"大肥鱼适合做女朋友吗？（4）","metric":"881121播放","url":"https://www.bilibili.com/video/BV15e1BzeEoj","tag":""},{"rank":46,"title":"让你们久等了！薯酥鸭腿饼！","metric":"1003716播放","url":"https://www.bilibili.com/video/BV1941RzGEzr","tag":""},{"rank":47,"title":"请出示证件！你面对的可能不是人类！","metric":"1117381播放","url":"https://www.bilibili.com/video/BV1Yo1qzZEYh","tag":""},{"rank":48,"title":"《我的父亲》","metric":"860309播放","url":"https://www.bilibili.com/video/BV1mE1YzMEiZ","tag":""},{"rank":49,"title":"中餐申遗成功！饱饱们，一不小心咱成了非遗传承人了？！","metric":"678839播放","url":"https://www.bilibili.com/video/BV1Qa1CzuEgu","tag":""},{"rank":50,"title":"《少女前线：蓝蝶契约》「破茧测试」PV | 锋芒之间，裂茧成蝶","metric":"6166232播放","url":"https://www.bilibili.com/video/BV1Xf1xzoEiG","tag":""}]},{"platform":"今日头条","status":"partial","snapshot_time":"2026-12-04 08:40 CST","source_url":"https://www.toutiao.com/hot-event/hot-board/?origin=toutiao_pc","items":[{"rank":1,"title":"国际油价显著下跌","metric":"0","url":"","tag":""},{"rank":2,"title":"张展硕破尘封14年世界纪录夺冠","metric":"0","url":"","tag":""},{"rank":3,"title":"“冰雪+”乘数效应持续释放","metric":"0","url":"","tag":""},{"rank":4,"title":"今天凌晨全球市场发生了什么","metric":"0","url":"","tag":""},{"rank":5,"title":"金正恩随行人员在天津一路记笔记","metric":"0","url":"","tag":""},{"rank":6,"title":"特朗普：不想在我领导下出现金融崩溃","metric":"0","url":"","tag":""},{"rank":7,"title":"华为为什么大规模奖励员工","metric":"0","url":"","tag":""},{"rank":8,"title":"马健：现在球员教练都不想去国家队","metric":"0","url":"","tag":""},{"rank":9,"title":"DeepSeek联手华为硬气","metric":"0","url":"","tag":""},{"rank":10,"title":"全球女运动员收入榜公布","metric":"0","url":"","tag":""},{"rank":11,"title":"河南桐柏猪瘟致大量生猪死亡？假","metric":"0","url":"","tag":""},{"rank":12,"title":"金正恩为何去了天津","metric":"0","url":"","tag":""},{"rank":13,"title":"好友确认那威因心血管疾病去世","metric":"0","url":"","tag":""},{"rank":14,"title":"日本进攻性武器扎堆部署","metric":"0","url":"","tag":""},{"rank":15,"title":"吴宜泽险胜丁俊晖进英锦赛8强","metric":"0","url":"","tag":""},{"rank":16,"title":"知名主持人那威去世","metric":"0","url":"","tag":""},{"rank":17,"title":"胖东来旁金店拟奖励员工5台张雪机车","metric":"0","url":"","tag":""},{"rank":18,"title":"零距离感受歼-35“下车”","metric":"0","url":"","tag":""},{"rank":19,"title":"40秒回顾那威生平","metric":"0","url":"","tag":""},{"rank":20,"title":"全面推行中小学教师交流轮岗","metric":"0","url":"","tag":""},{"rank":21,"title":"日本右翼在中使馆外闹事高喊辱华口号","metric":"0","url":"","tag":""},{"rank":22,"title":"村民救助天鹅其中一只与家鹅生下蛋","metric":"0","url":"","tag":""},{"rank":23,"title":"河南今起迎雨雪天气 局地有大到暴雨","metric":"0","url":"","tag":""},{"rank":24,"title":"女子称妇科手术后体内发现一只手套","metric":"0","url":"","tag":""},{"rank":25,"title":"中国广联演员委员会悼念那威","metric":"0","url":"","tag":""},{"rank":26,"title":"加密货币市场遭遇新一轮剧烈抛售","metric":"0","url":"","tag":""},{"rank":27,"title":"媒体评巩俐张艺谋被指忘了初心","metric":"0","url":"","tag":""},{"rank":28,"title":"这种洗碗布不要使用","metric":"0","url":"","tag":""},{"rank":29,"title":"男子酒后挪车等代驾开门杀致人死亡","metric":"0","url":"","tag":""},{"rank":30,"title":"华清宫登台保洁阿姨回应走红","metric":"0","url":"","tag":""},{"rank":31,"title":"12月有4次冷空气过程影响我国","metric":"0","url":"","tag":""},{"rank":32,"title":"五笔打字为何无人问津了","metric":"0","url":"","tag":""},{"rank":33,"title":"今天是刘伯承诞辰134周年纪念日","metric":"0","url":"","tag":""},{"rank":34,"title":"湖南首例艾滋病病毒感染者现状","metric":"0","url":"","tag":""},{"rank":35,"title":"普京下令3年建成审判日军战犯博物馆","metric":"0","url":"","tag":""},{"rank":36,"title":"特鲁姆普晋级斯诺克英锦赛八强","metric":"0","url":"","tag":""},{"rank":37,"title":"郭晶晶晚宴名牌写霍郭晶晶","metric":"0","url":"","tag":""},{"rank":38,"title":"影响A股走势的最主要逻辑是什么","metric":"0","url":"","tag":""},{"rank":39,"title":"美股量子计算、存储板块大涨","metric":"0","url":"","tag":""},{"rank":40,"title":"人形机器兵首次亮相中国航展","metric":"0","url":"","tag":""},{"rank":41,"title":"专家建议可有条件引入T+0交易机制","metric":"0","url":"","tag":""},{"rank":42,"title":"日媒：中国军方罕见点名日本","metric":"0","url":"","tag":""},{"rank":43,"title":"俄称拦截乌无人机 乌称基辅遭袭","metric":"0","url":"","tag":""},{"rank":44,"title":"越南为什么停俄核电拥抱中国","metric":"0","url":"","tag":""},{"rank":45,"title":"许飞比厉娜的身体状况更严重","metric":"0","url":"","tag":""},{"rank":46,"title":"中美算力格局并未出现突变","metric":"0","url":"","tag":""},{"rank":47,"title":"老师带学生做AI短剧8个月做出40部","metric":"0","url":"","tag":""},{"rank":48,"title":"智力1岁女孩妈妈因孩子变得敏感","metric":"0","url":"","tag":""},{"rank":49,"title":"专家：反“独”促统符合国际社会期待","metric":"0","url":"","tag":""},{"rank":50,"title":"中方喊话胡塞释放被扣押联合国员工","metric":"0","url":"","tag":""}]},{"platform":"百度","status":"unavailable","snapshot_time":"2026-12-04 08:40 CST","source_url":"https://top.baidu.com/board?tab=realtime","items":[]}],"methodology_notes":["date","fetch_time","status_summary","issues","管道化说明（方案 B）：构建层从 data/raw/2026-12-04/ 标准输入组装，脚本不含任何词条字面量；异动雷达/平台 SLA/月度累计由历史快照计算。"],"intelligence":{"delta":{"comparison_date":"2026-12-03","available":true,"new_events":[{"title":"金正恩访华","category":"时政军事","platforms":["抖音","今日头条"],"rank":1},{"title":"张展硕破400米自由泳世界纪录","category":"体育","platforms":["抖音","快手","今日头条"],"rank":2},{"title":"王楚钦3:0胜郭勇","category":"体育","platforms":["抖音","今日头条"],"rank":3},{"title":"那威去世","category":"文娱","platforms":["抖音","今日头条"],"rank":4},{"title":"美国拟禁止中国进口汽车","category":"财经","platforms":["知乎","今日头条"],"rank":5},{"title":"唐钱婷获短池世锦赛首金","category":"体育","platforms":["抖音"],"rank":6},{"title":"东契奇砍45分赛季三双","category":"体育","platforms":["抖音"],"rank":7},{"title":"Trump金融崩溃表态","category":"时政军事","platforms":["今日头条"],"rank":8},{"title":"iPhone20外观设计爆料","category":"科技AI","platforms":["抖音"],"rank":9},{"title":"日本右翼在中使馆闹事","category":"时政军事","platforms":["抖音"],"rank":10}],"gone_events":[{"title":"习近平与金正恩茶叙","category":"时政军事","platforms":["抖音","快手","腾讯新闻"]},{"title":"华为员工工资调整","category":"财经","platforms":["微博"]},{"title":"特种化工集团成立","category":"财经","platforms":["知乎"]},{"title":"颜宁论文质疑","category":"科技AI","platforms":["知乎"]},{"title":"U17世界杯国少失利","category":"体育","platforms":["抖音"]}],"rank_moves":[],"platform_new_entries":{"微博":["2026网络执法成效主题宣传","七成小林制药受害者肾功能难恢复","世界泳联回应张展硕夺冠","中戏演员说600一天没法接","后会友期 变质","奶茶大战又要来了吗","我国癌症从感染型向生活型转变","杨洋拍完吻戏为啥擦嘴","比特币 黄金","没想到是我们冤枉了许飞"],"抖音":["2026尖叫之夜全阵容名单","AI女主米珂穿搭走进现实","BLG官宣Viper离队","CF百分大战之夜看爽了","Steam冬促前史低盘点","iPhone20外观设计爆料","“河南桐柏猪瘟致大量生猪死亡”不实","东契奇砍45分赛季首个三双","刘芮麟新剧演窝囊富二代","后会友期最新一期全员起哄纯稚"],"知乎":["Anthropic IPO 最大输家被指为 OpenAI，为何 OpenAI 营收过千亿却融不到 200 亿美元？","DeepSeek 单款模型周调用量达 100 万亿 Token 刷新纪录，这反映了什么？","GTA6 为什么要翻译成侠盗猎车手 6，不觉得奇怪吗？","《知识分子》曝一博士生以审稿人身份向作者索款 2000 元，同行评议为何变成生意？如何看待这件事情？","「AI 股神」167 页内部信称除 A 社之外皆为输家，这一说法有哪些依据和争议？","为什么老外的 house 是独栋，中国的别墅也建成小区的形式?","如何看待刘擎教授所说「现代教育不仅是完蛋了，而且是个残害」？","如何看待美国众议院下周预计将就永久禁止中国汽车进入美国进行投票？这对中国汽车行业会有什么影响？","如何评价《一人之下》第 787（843）话？","如何评价库洛科技登记《游戏主线剧情流程循火之旅》这一著作权信息？"],"B站":["BUFF神人印花贴法教程。④","DMSO为什么总是除不掉?","Hello大家好，我是来自XLG的ZmjjKK","KDA女团❌凑企鹅女团✅","XiPalette秀场🎨艺术大师𝑑𝑒春日调色盘","“绝境之下，放手一搏方有一线生机.”【M3-降调】【龙场悟道の小曲】","《不完全燃烧》首曝PV | 原爆点","《你大爷还是你大爷》【bilibili次元干杯】","《命运扳机》12月11日「双生测试」PV丨梦核撤离×战术竞技，双模式实机公开！","《少女前线：蓝蝶契约》「破茧测试」PV | 锋芒之间，裂茧成蝶"],"今日头条":["12月有4次冷空气过程影响我国","40秒回顾那威生平","DeepSeek联手华为硬气","“冰雪+”乘数效应持续释放","专家建议可有条件引入T+0交易机制","专家：反“独”促统符合国际社会期待","中国广联演员委员会悼念那威","中方喊话胡塞释放被扣押联合国员工","中美算力格局并未出现突变","五笔打字为何无人问津了"],"快手":["17岁艺考生撞脸朱之文","21岁男子遗体被找到家属放声痛哭","一个流感季可能多次感染","上海市原副市长刘振元逝世","中国人形机器兵首次亮相","中餐申遗成功 曲靖餐桌传承","人民的生活一定会越来越幸福","今天是第十三个国家宪法日","传销是馅饼还是陷阱","包子凉了人心也凉了"],"腾讯新闻":["00后情侣跪地抢救街头昏倒老人，老人送医后遗憾离世，家属致谢：他们和医院都尽力了","100多元买的“100%羊绒衫”，记者送检：一根羊绒都没有，一款全是化纤，一款羊毛兔毛混纺","609元、739元、799元，史上最贵惠民保集中开售，高价会让明年保障更好吗？","8700万美国人没钱看病，“开始算自己还能活多久”","AI短剧收紧风暴：带出一场产业链的压力测试","AI逼近密码防线，惊动美国政府，OpenAI、Anthropic等8巨头紧急发声","“亲自下场”拦截俄导弹？北约未达成共识","“河南南阳桐柏县猪瘟致大量生猪异常死亡”不实（2026·12·03）","“短途蹭饭商务座”将成历史，国铁集团12月28日将施行新规：高铁商务座“起步价”按100千米算，12306回应","“鹅毛大雪”具象化！网友在新疆遇罕见的羽毛状雪花"],"X":["#GHVIPGala3","#XF2026","#ZIP","#loungeDasBlogueiras8","#الجنيه_العربي_السعودي","Aikman","Bitcoin","CHRISTMAS CAME EARLY OUT NOW","David Jason","EP DA SIMARIA CHEGOU"]},"summary":"较昨日新增 10 条事件、5 条退出、0 条位次变动；平台新增词条合计 80 条。"},"sla":{"window_start":"2026-11-05","window_end":"2026-12-04","platforms":[{"platform":"微博","days_observed":5,"counts":{"ok":0,"partial":5,"unavailable":0},"availability_rate":0.0,"tier":"L2"},{"platform":"抖音","days_observed":5,"counts":{"ok":3,"partial":1,"unavailable":1},"availability_rate":0.6,"tier":"L1"},{"platform":"知乎","days_observed":5,"counts":{"ok":0,"partial":5,"unavailable":0},"availability_rate":0.0,"tier":"L2"},{"platform":"B站","days_observed":5,"counts":{"ok":2,"partial":2,"unavailable":1},"availability_rate":0.4,"tier":"L1"},{"platform":"百度","days_observed":5,"counts":{"ok":1,"partial":1,"unavailable":3},"availability_rate":0.2,"tier":"N/A"},{"platform":"今日头条","days_observed":5,"counts":{"ok":3,"partial":1,"unavailable":1},"availability_rate":0.6,"tier":"L2"},{"platform":"快手","days_observed":5,"counts":{"ok":0,"partial":5,"unavailable":0},"availability_rate":0.0,"tier":"L2"},{"platform":"腾讯新闻","days_observed":5,"counts":{"ok":0,"partial":5,"unavailable":0},"availability_rate":0.0,"tier":"L2"},{"platform":"X","days_observed":5,"counts":{"ok":0,"partial":5,"unavailable":0},"availability_rate":0.0,"tier":"L2"}]},"monthly_cumulative":{"month":"2026-12","scope":"all_history","snapshot_days":5,"method":"按全部历史每日快照中 daily_people_top10 的真实在榜天数统计（跨月持久累计，天数降序、最佳位次升序）；与检索式月度榜并列，不覆盖、不换算热度","items":[{"rank":1,"name":"金正恩","days_on_board":4,"best_rank":1,"platforms":["今日头条","微博","快手","抖音","百度","知乎","腾讯新闻"],"dates":["2026-11-30","2026-12-01","2026-12-03","2026-12-04"]},{"rank":2,"name":"习近平","days_on_board":2,"best_rank":1,"platforms":["今日头条","快手","抖音","腾讯新闻"],"dates":["2026-12-03","2026-12-04"]},{"rank":3,"name":"王楚钦","days_on_board":2,"best_rank":4,"platforms":["抖音"],"dates":["2026-12-01","2026-12-04"]},{"rank":4,"name":"颜宁","days_on_board":2,"best_rank":4,"platforms":["知乎"],"dates":["2026-12-03","2026-12-04"]},{"rank":5,"name":"特朗普","days_on_board":2,"best_rank":7,"platforms":["今日头条"],"dates":["2026-11-30","2026-12-04"]},{"rank":6,"name":"“股神”巴菲特去世","days_on_board":1,"best_rank":1,"platforms":["抖音"],"dates":["2026-12-02"]},{"rank":7,"name":"杜兰特（勇士-快船战）","days_on_board":1,"best_rank":2,"platforms":["今日头条","微博","抖音","百度"],"dates":["2026-11-30"]},{"rank":8,"name":"丁俊晖","days_on_board":1,"best_rank":2,"platforms":["快手","抖音"],"dates":["2026-12-01"]},{"rank":9,"name":"12月必跳的丁程鑫舞蹈挑战","days_on_board":1,"best_rank":2,"platforms":["抖音"],"dates":["2026-12-02"]},{"rank":10,"name":"向鹏 / 黄友政","days_on_board":1,"best_rank":3,"platforms":["微博","抖音"],"dates":["2026-11-30"]}]},"history_index":{"2026-11-30":{"headline":"神23返回3航天员着陆；金正恩访华登抖音榜首；男篮加时负黎巴嫩官方致歉，多平台刷屏","cross_platform_highlights":[{"title_or_person":"神舟二十三号返回，3 名航天员着陆","category":"科技AI"},{"title_or_person":"金正恩将访华","category":"时政军事"},{"title_or_person":"中国男篮加时 100:101 不敌黎巴嫩，官方向球迷致歉","category":"体育"},{"title_or_person":"勇士主场战胜快船，快船 7 连败","category":"体育"},{"title_or_person":"巴基斯坦航天员顺利出舱","category":"科技AI"},{"title_or_person":"今晚国内油价下调 / 新一轮调整或上涨","category":"财经"},{"title_or_person":"34 米人行横道绿灯仅 12 秒致残疾人过街身亡","category":"社会民生"},{"title_or_person":"阿斯麦 CEO 提议对华出售老一代设备","category":"科技AI"},{"title_or_person":"张朝阳：庆幸搜狐没做大模型","category":"科技AI"},{"title_or_person":"特朗普回应泽连斯基重大妥协","category":"时政军事"},{"title_or_person":"马斯克、黄仁勋等被曝利用漏洞避税","category":"财经"},{"title_or_person":"向鹏、黄友政确认加盟德甲联赛","category":"体育"},{"title_or_person":"阿森纳 2:2 曼城","category":"体育"},{"title_or_person":"X（推特）全球时点趋势：Browns / Raiders / Chivas","category":"体育"},{"title_or_person":"A股继续爆发大涨 / 央行 26 年来首次大修存贷款利率","category":"财经"}],"platform_status":{"微博":"partial","抖音":"partial","知乎":"partial","B站":"partial","百度":"ok","今日头条":"ok","快手":"partial","腾讯新闻":"partial","X":"partial"}},"2026-12-01":{"headline":"金正恩启程访华登头条/百度/快手榜首；火箭110:105胜湖人；小米YU7GT官宣涨价多平台刷屏","cross_platform_highlights":[{"title_or_person":"金正恩启程访问中国","category":"时政军事"},{"title_or_person":"火箭110:105战胜湖人","category":"体育"},{"title_or_person":"小米YU7GT官宣将涨价","category":"财经"},{"title_or_person":"神舟二十三号返回·航天70周年","category":"科技AI"},{"title_or_person":"中国留学生将日本女子推下站台撞死","category":"社会民生"},{"title_or_person":"官方通报12名师范生被口头解聘","category":"社会民生"},{"title_or_person":"丁俊晖6-5逆转卡特晋级16强","category":"体育"},{"title_or_person":"王耀庆已离婚","category":"文娱"},{"title_or_person":"汪海林谈影视市场·黄渤接不到戏","category":"文娱"},{"title_or_person":"A股午评：创业板指半日跌超2%","category":"财经"},{"title_or_person":"王楚钦3:0战胜关文皓","category":"体育"},{"title_or_person":"孩子出生没生殖器医院判赔11万","category":"社会民生"},{"title_or_person":"60岁以上老年人艾滋感染率攀升","category":"社会民生"},{"title_or_person":"高市早苗花天价搞妆造挨批","category":"时政军事"},{"title_or_person":"12月起新规将影响你我生活","category":"财经"}],"platform_status":{"微博":"partial","抖音":"ok","知乎":"partial","B站":"partial","百度":"partial","今日头条":"ok","快手":"partial","腾讯新闻":"partial","X":"partial"}},"2026-12-02":{"headline":"U17国少2:4塞尔维亚登抖音榜首；巴菲特去世引关注；中餐申遗成功获热议","cross_platform_highlights":[{"title_or_person":"U17世界杯国少2:4塞尔维亚","category":"体育"},{"title_or_person":"让世界见识到中餐的厉害","category":"社会民生"},{"title_or_person":"股神巴菲特去世","category":"财经"}],"platform_status":{"抖音":"ok","B站":"ok","今日头条":"ok","百度":"unavailable","微博":"partial","知乎":"partial","快手":"partial","腾讯新闻":"partial","X":"partial"}},"2026-12-03":{"headline":"12月3日：外交高峰、产业变革与学术争议","cross_platform_highlights":[{"title_or_person":"习近平与金正恩茶叙","category":"时政军事"},{"title_or_person":"华为员工工资调整","category":"财经"},{"title_or_person":"特种化工集团成立","category":"财经"},{"title_or_person":"颜宁论文质疑","category":"科技AI"},{"title_or_person":"U17世界杯国少失利","category":"体育"}],"platform_status":{"快手":"partial","腾讯新闻":"partial","微博":"partial","知乎":"partial","X":"partial","抖音":"unavailable","B站":"unavailable","百度":"unavailable","今日头条":"unavailable"}},"2026-12-04":{"headline":"12月4日：金正恩访华引关注，张展硕破世界纪录，体育赛事多点开花","cross_platform_highlights":[{"title_or_person":"金正恩访华","category":"时政军事"},{"title_or_person":"张展硕破400米自由泳世界纪录","category":"体育"},{"title_or_person":"王楚钦3:0胜郭勇","category":"体育"},{"title_or_person":"那威去世","category":"文娱"},{"title_or_person":"美国拟禁止中国进口汽车","category":"财经"},{"title_or_person":"唐钱婷获短池世锦赛首金","category":"体育"},{"title_or_person":"东契奇砍45分赛季三双","category":"体育"},{"title_or_person":"Trump金融崩溃表态","category":"时政军事"},{"title_or_person":"iPhone20外观设计爆料","category":"科技AI"},{"title_or_person":"日本右翼在中使馆闹事","category":"时政军事"}],"platform_status":{"抖音":"ok","快手":"partial","腾讯新闻":"partial","微博":"partial","知乎":"partial","X":"partial","B站":"ok","今日头条":"partial","百度":"unavailable"}}}}}</script>
+<script type="application/json" id="hbHistory">{"2026-11-30":{"headline":"神23返回3航天员着陆；金正恩访华登抖音榜首；男篮加时负黎巴嫩官方致歉，多平台刷屏","cross_platform_highlights":[{"title_or_person":"神舟二十三号返回，3 名航天员着陆","category":"科技AI"},{"title_or_person":"金正恩将访华","category":"时政军事"},{"title_or_person":"中国男篮加时 100:101 不敌黎巴嫩，官方向球迷致歉","category":"体育"},{"title_or_person":"勇士主场战胜快船，快船 7 连败","category":"体育"},{"title_or_person":"巴基斯坦航天员顺利出舱","category":"科技AI"},{"title_or_person":"今晚国内油价下调 / 新一轮调整或上涨","category":"财经"},{"title_or_person":"34 米人行横道绿灯仅 12 秒致残疾人过街身亡","category":"社会民生"},{"title_or_person":"阿斯麦 CEO 提议对华出售老一代设备","category":"科技AI"},{"title_or_person":"张朝阳：庆幸搜狐没做大模型","category":"科技AI"},{"title_or_person":"特朗普回应泽连斯基重大妥协","category":"时政军事"},{"title_or_person":"马斯克、黄仁勋等被曝利用漏洞避税","category":"财经"},{"title_or_person":"向鹏、黄友政确认加盟德甲联赛","category":"体育"},{"title_or_person":"阿森纳 2:2 曼城","category":"体育"},{"title_or_person":"X（推特）全球时点趋势：Browns / Raiders / Chivas","category":"体育"},{"title_or_person":"A股继续爆发大涨 / 央行 26 年来首次大修存贷款利率","category":"财经"}],"platform_status":{"微博":"partial","抖音":"partial","知乎":"partial","B站":"partial","百度":"ok","今日头条":"ok","快手":"partial","腾讯新闻":"partial","X":"partial"}},"2026-12-01":{"headline":"金正恩启程访华登头条/百度/快手榜首；火箭110:105胜湖人；小米YU7GT官宣涨价多平台刷屏","cross_platform_highlights":[{"title_or_person":"金正恩启程访问中国","category":"时政军事"},{"title_or_person":"火箭110:105战胜湖人","category":"体育"},{"title_or_person":"小米YU7GT官宣将涨价","category":"财经"},{"title_or_person":"神舟二十三号返回·航天70周年","category":"科技AI"},{"title_or_person":"中国留学生将日本女子推下站台撞死","category":"社会民生"},{"title_or_person":"官方通报12名师范生被口头解聘","category":"社会民生"},{"title_or_person":"丁俊晖6-5逆转卡特晋级16强","category":"体育"},{"title_or_person":"王耀庆已离婚","category":"文娱"},{"title_or_person":"汪海林谈影视市场·黄渤接不到戏","category":"文娱"},{"title_or_person":"A股午评：创业板指半日跌超2%","category":"财经"},{"title_or_person":"王楚钦3:0战胜关文皓","category":"体育"},{"title_or_person":"孩子出生没生殖器医院判赔11万","category":"社会民生"},{"title_or_person":"60岁以上老年人艾滋感染率攀升","category":"社会民生"},{"title_or_person":"高市早苗花天价搞妆造挨批","category":"时政军事"},{"title_or_person":"12月起新规将影响你我生活","category":"财经"}],"platform_status":{"微博":"partial","抖音":"ok","知乎":"partial","B站":"partial","百度":"partial","今日头条":"ok","快手":"partial","腾讯新闻":"partial","X":"partial"}},"2026-12-02":{"headline":"U17国少2:4塞尔维亚登抖音榜首；巴菲特去世引关注；中餐申遗成功获热议","cross_platform_highlights":[{"title_or_person":"U17世界杯国少2:4塞尔维亚","category":"体育"},{"title_or_person":"让世界见识到中餐的厉害","category":"社会民生"},{"title_or_person":"股神巴菲特去世","category":"财经"}],"platform_status":{"抖音":"ok","B站":"ok","今日头条":"ok","百度":"unavailable","微博":"partial","知乎":"partial","快手":"partial","腾讯新闻":"partial","X":"partial"}},"2026-12-03":{"headline":"12月3日：外交高峰、产业变革与学术争议","cross_platform_highlights":[{"title_or_person":"习近平与金正恩茶叙","category":"时政军事"},{"title_or_person":"华为员工工资调整","category":"财经"},{"title_or_person":"特种化工集团成立","category":"财经"},{"title_or_person":"颜宁论文质疑","category":"科技AI"},{"title_or_person":"U17世界杯国少失利","category":"体育"}],"platform_status":{"快手":"partial","腾讯新闻":"partial","微博":"partial","知乎":"partial","X":"partial","抖音":"unavailable","B站":"unavailable","百度":"unavailable","今日头条":"unavailable"}},"2026-12-04":{"headline":"12月4日：金正恩访华引关注，张展硕破世界纪录，体育赛事多点开花","cross_platform_highlights":[{"title_or_person":"金正恩访华","category":"时政军事"},{"title_or_person":"张展硕破400米自由泳世界纪录","category":"体育"},{"title_or_person":"王楚钦3:0胜郭勇","category":"体育"},{"title_or_person":"那威去世","category":"文娱"},{"title_or_person":"美国拟禁止中国进口汽车","category":"财经"},{"title_or_person":"唐钱婷获短池世锦赛首金","category":"体育"},{"title_or_person":"东契奇砍45分赛季三双","category":"体育"},{"title_or_person":"Trump金融崩溃表态","category":"时政军事"},{"title_or_person":"iPhone20外观设计爆料","category":"科技AI"},{"title_or_person":"日本右翼在中使馆闹事","category":"时政军事"}],"platform_status":{"抖音":"ok","快手":"partial","腾讯新闻":"partial","微博":"partial","知乎":"partial","X":"partial","B站":"ok","今日头条":"partial","百度":"unavailable"}}}</script>
+<script>
+(function(){
+  "use strict";
+  var DATA = JSON.parse(document.getElementById("hbData").textContent);
+  function escapeHtml(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){
+    return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+  var esc = escapeHtml;
+  // URL 协议白名单：只放行 http(s)，阻断 javascript:/data:/vbscript: 等注入
+  function safeUrl(u){
+    try{
+      var s=String(u==null?"":u).trim();
+      if(!/^https?:\/\//i.test(s)) return "";
+      var x=new URL(s);
+      return (x.protocol==="http:"||x.protocol==="https:") ? x.href : "";
+    }catch(e){return "";}
+  }
+  var TABS = {
+    events: {key:"cross_platform_highlights", label:"每日热点事件"},
+    daily_people: {key:"daily_people_top10", label:"每日热点人物 TOP10"},
+    monthly_people: {key:"monthly_people_top10", label:"月度热点人物 TOP10"}
+  };
+  var HISTORY = JSON.parse(document.getElementById("hbHistory").textContent || "{}");
+  var CAT_COLOR = {"科技AI":"#6ea8ff","财经":"#a78bfa","社会民生":"#8b9bb4","体育":"#d29922","文娱":"#e879a8","时政军事":"#e07a5f"};
+  var curTab = "events", cur = "全部", sortBy = "default", histDate = "";
+  function toast(msg){
+    var t=document.getElementById("toast"); t.textContent=msg; t.classList.add("on");
+    clearTimeout(toast._t); toast._t=setTimeout(function(){t.classList.remove("on");},2200);
+  }
+  document.getElementById("headline").textContent = DATA.summary.headline;
+  document.getElementById("themeTags").innerHTML = DATA.summary.key_themes.map(function(t){
+    return '<span class="chip">'+esc(t)+'</span>';}).join("");
+
+  function shortHost(u){var s=safeUrl(u);try{return new URL(s).hostname.replace(/^www\./,"");}catch(e){return "来源";}}
+
+  function catsFor(key){
+    var seen={},out=[];
+    DATA[key].forEach(function(x){if(!seen[x.category]){seen[x.category]=1;out.push(x.category);}});
+    return ["全部"].concat(out);
+  }
+  function updateFilters(){
+    var cats=catsFor(TABS[curTab].key);
+    if(cats.indexOf(cur)<0) cur="全部";
+    document.getElementById("filters").innerHTML=cats.map(function(c){
+      return '<button type="button" class="fbtn'+(c===cur?" on":"")+'" data-cat="'+esc(c)+'">'+esc(c)+'</button>';
+    }).join("");
+  }
+  function sortList(list){
+    var a=list.slice();
+    if(sortBy==="platforms") a.sort(function(x,y){return (y.platforms||[]).length-(x.platforms||[]).length||(x.rank||99)-(y.rank||99);});
+    else if(sortBy==="rank") a.sort(function(x,y){return (x.rank||99)-(y.rank||99);});
+    else if(sortBy==="title") a.sort(function(x,y){return String(x.title_or_person).localeCompare(String(y.title_or_person),"zh");});
+    else a.sort(function(x,y){return (x.rank||99)-(y.rank||99);});
+    return a;
+  }
+  function renderTable(){
+    if(histDate){renderHistory();return;}
+    var list=sortList(DATA[TABS[curTab].key].filter(function(x){
+      return cur==="全部"||x.category===cur;
+    }));
+    document.getElementById("hlCount").textContent=TABS[curTab].label+"：共 "+list.length+" 条";
+    var body=document.getElementById("tableBody");
+    if(!list.length){body.innerHTML='<tr class="empty-row"><td colspan="6">该分类暂无条目。</td></tr>';return;}
+    body.innerHTML=list.map(function(x){
+      var cc=CAT_COLOR[x.category]||"var(--accent)";
+      var metrics=(x.raw_metrics||[]).map(function(mm){
+        return '<div><b>'+esc(mm.platform)+'</b> '+esc(mm.metric)+'</div>';
+      }).join("");
+      var srcs=(x.sources||[]).map(function(u){
+        var safe=safeUrl(u), host=esc(shortHost(u));
+        return safe?'<a href="'+esc(safe)+'" target="_blank" rel="noopener noreferrer">'+host+' ↗</a>':host;
+      }).join(" · ");
+      return '<tr>'
+        +'<td data-label="位次"><span class="rank">'+esc(x.rank)+'</span></td>'
+        +'<td data-label="事件/人物"><span class="cell-main">'+esc(x.title_or_person)+'</span><span class="cell-brief">'+esc(x.brief)+'</span></td>'
+        +'<td data-label="上榜原因"><div class="cell-reason">'+esc(x.reason)+'</div>'
+        +(x.verification?'<span class="verify">'+esc(x.verification)+'</span>':'')
+        +'<div class="cell-src">'+srcs+'</div></td>'
+        +'<td data-label="分类"><span class="cat" style="color:'+cc+';border-color:'+cc+'"><i class="cat-dot" style="background:'+cc+'"></i>'+esc(x.category)+'</span></td>'
+        +'<td data-label="覆盖平台">'+x.platforms.map(function(p){return '<span class="plat">'+esc(p)+'</span>';}).join(" ")+'</td>'
+        +'<td data-label="原始热度"><div class="cell-metrics">'+metrics+'</div></td>'
+        +'</tr>';
+    }).join("");
+  }
+  document.getElementById("tabs").addEventListener("click",function(e){
+    var b=e.target.closest(".tab");if(!b)return;
+    curTab=b.getAttribute("data-tab");cur="全部";
+    Array.prototype.forEach.call(this.querySelectorAll(".tab"),function(x){x.classList.toggle("on",x===b);});
+    updateFilters();renderTable();
+  });
+  document.getElementById("filters").addEventListener("click",function(e){
+    var b=e.target.closest(".fbtn");if(!b)return;
+    cur=b.getAttribute("data-cat");
+    Array.prototype.forEach.call(this.querySelectorAll(".fbtn"),function(x){x.classList.toggle("on",x===b);});
+    renderTable();
+  });
+  document.getElementById("sortSelect").addEventListener("change",function(e){sortBy=e.target.value;renderTable();});
+  function resetView(){
+    cur="全部"; sortBy="default"; histDate="";
+    document.getElementById("sortSelect").value="default";
+    var sel=document.getElementById("historySelect"); if(sel) sel.value="";
+    document.getElementById("historyView").style.display="none";
+    document.querySelector(".table-wrap").style.display="";
+    updateFilters(); renderTable(); toast("已重置分类/排序/历史回看");
+  }
+  document.getElementById("resetBtn").addEventListener("click",resetView);
+
+  function renderBoards(){
+    document.getElementById("pfGrid").innerHTML = DATA.platform_boards.map(function(b){
+      var items = (b.items||[]).map(function(it){
+        var u=safeUrl(it.url), title=esc(it.title);
+        return '<li><span class="ir">'+esc(it.rank)+'</span><span class="it">'
+          +(u?'<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">'+title+'</a>':title)
+          +(it.tag?'<span class="itag">'+esc(it.tag)+'</span>':'')+'</span><span class="im">'+esc(it.metric)+'</span></li>';
+      }).join("");
+      var st=["ok","partial","unavailable"].indexOf(b.status)>=0?b.status:"partial";
+      var src=safeUrl(b.source_url);
+      return '<article class="pf-card">'
+        +'<div class="pf-head"><span class="pf-name">'+esc(b.platform)+'</span>'
+        +'<span class="status '+st+'">'+esc(st)+'</span>'
+        +'<span class="pf-snap">快照 '+esc(b.snapshot_time)+'</span></div>'
+        +((b.items||[]).length?'<ul class="items">'+items+'</ul>':'<div class="empty">数据暂不可用（已跳过）</div>')
+        +(src?'<div class="pf-foot"><a href="'+esc(src)+'" target="_blank" rel="noopener noreferrer">查看原始榜单 ↗</a></div>':'')
+        +'</article>';
+    }).join("");
+  }
+
+  function renderIntel(){
+    var I=DATA.intelligence;
+    if(!I){document.getElementById("intelSection").style.display="none";return;}
+    var d=I.delta||{}, sla=I.sla||{}, cum=I.monthly_cumulative||{};
+    var dl="";
+    if(!d.available){dl='<div class="delta-line">'+esc(d.summary||"无历史快照")+'</div>';}
+    else{
+      dl='<div class="delta-line">'+esc(d.summary)+'</div>';
+      (d.new_events||[]).slice(0,6).forEach(function(x){
+        dl+='<div class="delta-item"><span class="delta-tag new">新增</span><span>'+esc(x.title)+'</span></div>';});
+      (d.rank_moves||[]).slice(0,6).forEach(function(x){
+        dl+='<div class="delta-item"><span class="delta-tag '+(x.diff>0?'up':'down')+'">'+(x.diff>0?'↑':'↓')+esc(Math.abs(x.diff))+'</span><span>'+esc(x.title)+'</span></div>';});
+      if(!(d.new_events||[]).length&&!(d.rank_moves||[]).length){dl+='<div class="delta-line">榜单结构较昨日无变化。</div>';}
+    }
+    var sl="";
+    (sla.platforms||[]).forEach(function(p){
+      var c=p.counts||{}, days=p.days_observed||0;
+      var w=days?100/days:0;
+      var bar='<span class="sla-bar">'
+        +'<i style="width:'+((c.ok||0)*w)+'%;background:var(--ok)"></i>'
+        +'<i style="width:'+((c.partial||0)*w)+'%;background:var(--partial)"></i>'
+        +'<i style="width:'+((c.unavailable||0)*w)+'%;background:var(--bad)"></i></span>';
+      sl+='<div class="sla-row"><span class="sla-name">'+esc(p.platform)+'</span>'+bar
+        +'<span class="sla-val">'+(p.availability_rate==null?"—":Math.round(p.availability_rate*100)+"%")+'</span></div>';
+    });
+    var cl='<div class="sub">'+esc(cum.method||"")+' · '+esc(cum.month||"")+' · 快照 '+esc(cum.snapshot_days||0)+' 天</div>';
+    (cum.items||[]).forEach(function(x){
+      cl+='<div class="cum-row"><span class="cum-rank">'+esc(x.rank)+'</span><span class="cum-name">'+esc(x.name)
+        +'<br><span class="cum-meta">在榜 '+esc(x.days_on_board)+' 天 · 最佳第 '+esc(x.best_rank)+' 位 · '+(x.platforms||[]).map(esc).join("/")+'</span></span></div>';});
+    if(!(cum.items||[]).length){cl+='<div class="delta-line">当月累计快照不足，暂无统计。</div>';}
+    document.getElementById("intelGrid").innerHTML=
+      '<div class="intel-card"><h3>异动雷达</h3><div class="sub">对比 '+esc(d.comparison_date||"—")+'</div>'+dl+'</div>'
+      +'<div class="intel-card"><h3>平台健康度</h3><div class="sub">近 30 天 · '+esc(sla.window_start||"—")+' 起</div>'+sl+'</div>'
+      +'<div class="intel-card"><h3>月度人物累计</h3>'+cl+'</div>';
+  }
+
+  function renderHistory(){
+    var d=HISTORY[histDate];
+    var box=document.getElementById("historyView");
+    var wrap=document.querySelector(".table-wrap");
+    if(!d){histDate="";box.style.display="none";wrap.style.display="";renderTable();return;}
+    box.style.display="block";wrap.style.display="none";
+    var ev=(d.cross_platform_highlights||[]).slice(0,10).map(function(x){
+      return '<li>'+esc(x.title_or_person)+(x.category?' <span class="cat" style="border-color:'+(CAT_COLOR[x.category]||"var(--accent)")+';color:'+(CAT_COLOR[x.category]||"var(--accent)")+'">'+esc(x.category)+'</span>':'')+'</li>';
+    }).join("");
+    box.innerHTML='<h3>'+esc(histDate)+' 历史快照摘要</h3>'
+      +'<div class="hv-sub">'+esc(d.headline||"")+'</div>'
+      +'<ol>'+ev+'</ol>'
+      +'<div class="hv-note">来源：仓库 data/archive/<b>'+esc(histDate)+'.json</b> 的真实归档快照。此摘要只读，导出 JSON 仍为当前目标日期；完整历史数据请以归档文件为准，不在此页面拼接或换算热度。</div>';
+    document.getElementById("hlCount").textContent="历史快照："+histDate+" · "+((d.cross_platform_highlights||[]).length)+" 条聚类";
+  }
+  function initHistory(){
+    var sel=document.getElementById("historySelect");
+    var dates=Object.keys(HISTORY).sort().reverse();
+    if(!dates.length){sel.style.display="none";return;}
+    sel.innerHTML='<option value="">当前榜单</option>'+dates.map(function(d){
+      return '<option value="'+esc(d)+'">'+esc(d)+(d===DATA.meta.target_date?"（今日）":"")+'</option>';
+    }).join("");
+    sel.addEventListener("change",function(e){
+      histDate=e.target.value;
+      if(histDate)toast("正在查看 "+histDate+" 历史快照");
+      renderTable();
+    });
+  }
+  document.getElementById("exportBtn").addEventListener("click",function(){
+    var blob = new Blob([JSON.stringify(DATA,null,2)],{type:"application/json;charset=utf-8"});
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "hotboard-"+DATA.meta.target_date+".json";
+    document.body.appendChild(a); a.click(); document.body.removeChild(a);
+    setTimeout(function(){URL.revokeObjectURL(a.href);},1500);
+    toast("已导出 "+DATA.meta.target_date+" 契约 JSON");
+  });
+
+  // 复制 Markdown 简报：输出当前标签页/分类/排序后的真实可见结果，不新增数据
+  function mdCell(v){return String(v==null?"":v).replace(/\|/g,"\\|").replace(/\r?\n/g," ");}
+  function buildMarkdown(){
+    var L=["# HotBoard · "+DATA.meta.target_date,"","> "+String(DATA.summary.headline||""),""];
+    if(histDate){
+      var hd=HISTORY[histDate]||{};
+      L.push("## 历史快照 "+histDate,"","- "+String(hd.headline||""));
+      (hd.cross_platform_highlights||[]).slice(0,10).forEach(function(x,i){
+        L.push((i+1)+". "+mdCell(x.title_or_person)+" · "+mdCell(x.category));});
+      L.push("","来源：仓库 data/archive/"+histDate+".json（只读摘要，未换算热度）");
+      return L.join("\n");
+    }
+    var list=sortList(DATA[TABS[curTab].key].filter(function(x){
+      return cur==="全部"||x.category===cur;
+    }));
+    L.push("## "+TABS[curTab].label+"（"+list.length+" 条）","");
+    L.push("| # | 事件/人物与摘要 | 上榜原因 / 触发事件 | 分类 | 覆盖平台 | 原始热度 / 位次 |");
+    L.push("| :-- | :-- | :-- | :-- | :-- | :-- |");
+    list.forEach(function(x){
+      var brief=x.brief?mdCell(x.brief):"";
+      var reason=mdCell(x.reason)+(x.verification?" ["+mdCell(x.verification)+"]":"");
+      var met=(x.raw_metrics||[]).map(function(mm){return mdCell(mm.platform)+" "+mdCell(mm.metric);}).join("；");
+      L.push("| "+mdCell(x.rank)+" | "+mdCell(x.title_or_person)+(brief?" — "+brief:"")
+        +" | "+reason+" | "+mdCell(x.category)+" | "+(x.platforms||[]).map(mdCell).join(" / ")
+        +" | "+met+" |");
+    });
+    L.push("","数据口径：各平台原始热度，未做跨平台换算；来源见契约 JSON。");
+    return L.join("\n");
+  }
+  function fallbackCopy(txt){
+    var ta=document.createElement("textarea");
+    ta.value=txt; ta.style.position="fixed"; ta.style.opacity="0";
+    document.body.appendChild(ta); ta.select();
+    try{document.execCommand("copy");toast("已复制 Markdown 简报");}
+    catch(e){toast("复制失败，请手动选择文本");}
+    document.body.removeChild(ta);
+  }
+  document.getElementById("copyMdBtn").addEventListener("click",function(){
+    var txt=buildMarkdown();
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(txt).then(function(){toast("已复制 Markdown 简报");},function(){fallbackCopy(txt);});
+    }else fallbackCopy(txt);
+  });
+
+  var tb = document.getElementById("themeBtn");
+  function applyTheme(t){
+    document.documentElement.setAttribute("data-theme",t);
+    tb.textContent = t==="dark" ? "切换浅色" : "切换深色";
+    try{localStorage.setItem("hb-theme",t);}catch(e){}
+  }
+  tb.addEventListener("click",function(){
+    applyTheme(document.documentElement.getAttribute("data-theme")==="dark"?"light":"dark");
+  });
+  var saved=null; try{saved=localStorage.getItem("hb-theme");}catch(e){}
+  applyTheme(saved || "dark");
+
+  initHistory(); updateFilters(); renderTable(); renderBoards(); renderIntel();
+})();
+</script>
+</body>
+</html>
