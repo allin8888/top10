@@ -3,7 +3,7 @@
     "version": "2.4",
     "mode": "daily_events",
     "target_date": "2026-12-06",
-    "generated_at": "2026-12-06T13:36:48+08:00",
+    "generated_at": "2026-12-06T18:41:14+08:00",
     "active_platforms": [
       "微博",
       "抖音",
@@ -30,25 +30,25 @@
     ]
   },
   "summary": {
-    "headline": "12月6日午间：马航MH370搜寻重启、北京迎今冬最强降雪、吴宜泽登顶斯诺克世界第一",
+    "headline": "12月6日17:30常规轮：北京迎今冬最强降雪、马航MH370搜寻重启、吴宜泽登顶斯诺克世界第一",
     "key_themes": [
-      "马航MH370失联12年后重启搜寻，政府与搜寻公司签7000万美元对赌协议，五平台共现",
-      "北京飘雪，北方迎今冬最强降雪，中央气象台发布暴雪黄色预警",
-      "吴宜泽斯诺克英锦赛首登世界第一，成首位00后斯诺克世界第一",
-      "纽约华人厨师梁杰才遭围殴致死，万人游行讨公道，检方升级控罪",
-      "珠海航展30周年，智能化枪械、国产涡扇发动机、无人机首秀密集",
-      "吉坑隧道起火事故后国务院安委会约谈，司机逃离或涉重罪",
-      "「南天门计划」新机型可原地垂直起飞，歼-35A隐身亮相",
-      "张雪峰离世后峰学蔚来或将拥抱AI；比尔盖茨炮轰马斯克"
+      "北京今冬最强降雪，中央气象台暴雪/强对流/寒潮/大雾预警齐发",
+      "马航MH370失联12年后重启搜寻，政府与搜寻公司签7000万美元对赌协议",
+      "吴宜泽斯诺克英锦赛6:4张安达，成首位00后斯诺克世界第一",
+      "纽约万人游行为遇害华人厨师梁杰才讨公道，检方升级控罪",
+      "珠海航展密集亮相：智能化枪械、天问二号小行星采样、月球月壤同框",
+      "海军万吨大驱183舰命名珠海舰，海警驱离钓鱼岛入侵船只",
+      "贵州煤矿4个探头3个被做手脚、宁德事故市委书记要求查清直接原因",
+      "《我不是药神》原型陆勇明年1月停药，抗癌叙事引关注"
     ],
     "top_clips": [
       {
-        "title": "马航MH370失联12年后重启搜寻",
-        "platform": "快手"
+        "title": "北京下雪",
+        "platform": "抖音"
       },
       {
-        "title": "北京下雪",
-        "platform": "微博"
+        "title": "马航MH370今日重启搜寻",
+        "platform": "快手"
       },
       {
         "title": "吴宜泽成首位00后斯诺克世界第一",
@@ -63,348 +63,282 @@
         "platform": "知乎"
       },
       {
-        "title": "比尔盖茨公开指责马斯克",
-        "platform": "抖音"
+        "title": "《我不是药神》原型陆勇明年1月停药",
+        "platform": "今日头条"
       }
     ]
   },
   "cross_platform_highlights": [
     {
       "rank": 1,
-      "title_or_person": "马航MH370失联12年后重启搜寻",
-      "brief": "马航MH370航班搜寻重启，政府与搜寻公司签7000万美元对赌协议，遇难者家属期盼解谜，五平台共现",
-      "reason": "快手#2(1066.7万)；抖音#15(8842842)；腾讯新闻#16(163.9万)；今日头条#8(40505975)；百度#28(523.4万)",
+      "title_or_person": "北京今冬最强降雪",
+      "brief": "北京迎今冬最强降雪，中央气象台暴雪预警齐发",
+      "reason": "抖音#1(11893831)；快手#3(1265.5万)；百度#29(514.2万)；知乎#12(145万热度)",
       "category": "社会民生",
       "platforms": [
-        "快手",
         "抖音",
-        "腾讯新闻",
-        "今日头条",
-        "百度"
+        "快手",
+        "百度",
+        "知乎"
       ],
       "raw_metrics": [
         {
-          "platform": "快手",
-          "metric": "1066.7万"
-        },
-        {
           "platform": "抖音",
-          "metric": "8842842"
+          "metric": "11893831"
         },
         {
-          "platform": "腾讯新闻",
-          "metric": "163.9万"
-        },
-        {
-          "platform": "今日头条",
-          "metric": "40505975"
+          "platform": "快手",
+          "metric": "1265.5万"
         },
         {
           "platform": "百度",
-          "metric": "523.4万"
+          "metric": "514.2万"
+        },
+        {
+          "platform": "知乎",
+          "metric": "145 万热度"
         }
       ],
       "sources": [
-        "https://www.kuaishou.com",
         "https://www.douyin.com/hot",
-        "https://new.qq.com",
-        "https://www.toutiao.com/hot-event/hot-board/?origin=toutiao_pc",
-        "https://top.baidu.com/board?tab=realtime"
+        "https://www.kuaishou.com",
+        "https://top.baidu.com/board?tab=realtime",
+        "https://www.zhihu.com"
       ]
     },
     {
       "rank": 2,
-      "title_or_person": "北京下雪，北方迎降雪最强一天",
-      "brief": "北京飘雪、北方多地迎今冬最强降雪，中央气象台发布暴雪黄色预警，多平台共现",
-      "reason": "微博#1(146万热度)；抖音#2(11216416)；今日头条#4(60427814)；快手#3(1066.2万)；百度#7(723.6万)；腾讯新闻#2(236.0万)",
+      "title_or_person": "马航MH370失联12年后重启搜寻",
+      "brief": "马航MH370失联12年后重启搜寻，政府与搜寻公司签7000万美元对赌协议",
+      "reason": "快手#2(1336.5万)；今日头条#7(33420719)；抖音#8(9329890)；腾讯新闻#37(114.9万)",
       "category": "社会民生",
       "platforms": [
-        "微博",
-        "抖音",
-        "今日头条",
         "快手",
-        "百度",
+        "今日头条",
+        "抖音",
         "腾讯新闻"
       ],
       "raw_metrics": [
         {
-          "platform": "微博",
-          "metric": "146万热度"
-        },
-        {
-          "platform": "抖音",
-          "metric": "11216416"
+          "platform": "快手",
+          "metric": "1336.5万"
         },
         {
           "platform": "今日头条",
-          "metric": "60427814"
+          "metric": "33420719"
         },
         {
-          "platform": "快手",
-          "metric": "1066.2万"
-        },
-        {
-          "platform": "百度",
-          "metric": "723.6万"
+          "platform": "抖音",
+          "metric": "9329890"
         },
         {
           "platform": "腾讯新闻",
-          "metric": "236.0万"
+          "metric": "114.9万"
         }
       ],
       "sources": [
-        "https://s.weibo.com/top/summary",
-        "https://www.douyin.com/hot",
-        "https://www.toutiao.com/hot-event/hot-board/?origin=toutiao_pc",
         "https://www.kuaishou.com",
-        "https://top.baidu.com/board?tab=realtime",
+        "https://www.toutiao.com/hot-event/hot-board/?origin=toutiao_pc",
+        "https://www.douyin.com/hot",
         "https://new.qq.com"
       ]
     },
     {
       "rank": 3,
-      "title_or_person": "吴宜泽首登斯诺克世界第一",
-      "brief": "吴宜泽斯诺克英锦赛6:4张安达晋级决赛并首登世界第一，成首位00后斯诺克世界第一，多平台共现",
-      "reason": "抖音#1(12377057)；今日头条#9(36651322)；百度#18(618.9万)；腾讯新闻#30(120.6万)",
+      "title_or_person": "吴宜泽成首位00后斯诺克世界第一",
+      "brief": "斯诺克英锦赛6:4张安达，吴宜泽首登世界第一",
+      "reason": "抖音#2(11565593)；今日头条#5(40820158)；快手#18(986.2万)；微博#9(83.9万热度)；腾讯新闻#27(128.4万)",
       "category": "体育",
       "platforms": [
         "抖音",
         "今日头条",
-        "百度",
+        "快手",
+        "微博",
         "腾讯新闻"
       ],
       "raw_metrics": [
         {
           "platform": "抖音",
-          "metric": "12377057"
+          "metric": "11565593"
         },
         {
           "platform": "今日头条",
-          "metric": "36651322"
+          "metric": "40820158"
         },
         {
-          "platform": "百度",
-          "metric": "618.9万"
+          "platform": "快手",
+          "metric": "986.2万"
+        },
+        {
+          "platform": "微博",
+          "metric": "83.9万热度"
         },
         {
           "platform": "腾讯新闻",
-          "metric": "120.6万"
+          "metric": "128.4万"
         }
       ],
       "sources": [
         "https://www.douyin.com/hot",
         "https://www.toutiao.com/hot-event/hot-board/?origin=toutiao_pc",
-        "https://top.baidu.com/board?tab=realtime",
+        "https://www.kuaishou.com",
+        "https://s.weibo.com/top/summary?cate=realtimehot",
         "https://new.qq.com"
       ]
     },
     {
       "rank": 4,
-      "title_or_person": "纽约游行为遇害华人厨师梁杰才讨公道",
-      "brief": "美国纽约华人厨师梁杰才遭围殴致死，万人游行讨公道，检方控罪升级二级谋杀，马斯克发声，多平台共现",
-      "reason": "今日头条#1(81569017)；百度#2(771.3万)；快手#6(1065.7万)；知乎#8(211 万热度)；微博#18(29.3万热度)",
+      "title_or_person": "纽约遇害华人厨师梁杰才案",
+      "brief": "纽约万人游行为遇害华人厨师讨公道，检方升级控罪",
+      "reason": "今日头条#1(60896521)；快手#12(1005.1万)；微博#5(84.5万热度)；百度#35(456.0万)",
       "category": "社会民生",
       "platforms": [
         "今日头条",
-        "百度",
         "快手",
-        "知乎",
-        "微博"
-      ],
-      "raw_metrics": [
-        {
-          "platform": "今日头条",
-          "metric": "81569017"
-        },
-        {
-          "platform": "百度",
-          "metric": "771.3万"
-        },
-        {
-          "platform": "快手",
-          "metric": "1065.7万"
-        },
-        {
-          "platform": "知乎",
-          "metric": "211 万热度"
-        },
-        {
-          "platform": "微博",
-          "metric": "29.3万热度"
-        }
-      ],
-      "sources": [
-        "https://www.toutiao.com/hot-event/hot-board/?origin=toutiao_pc",
-        "https://top.baidu.com/board?tab=realtime",
-        "https://www.kuaishou.com",
-        "https://www.zhihu.com",
-        "https://s.weibo.com/top/summary"
-      ]
-    },
-    {
-      "rank": 5,
-      "title_or_person": "珠海/中国航展30周年首秀密集",
-      "brief": "珠海航展30周年，智能化枪械、涡扇发动机、无人机饱和攻击等多型装备首秀，多平台共现",
-      "reason": "知乎#1(938 万热度)；腾讯新闻#27(123.5万)；今日头条#21(11039166)；百度#33(474.0万)；腾讯新闻#24(127.0万)",
-      "category": "科技AI",
-      "platforms": [
-        "知乎",
-        "腾讯新闻",
-        "今日头条",
+        "微博",
         "百度"
       ],
       "raw_metrics": [
         {
-          "platform": "知乎",
-          "metric": "938 万热度"
-        },
-        {
-          "platform": "腾讯新闻",
-          "metric": "123.5万"
-        },
-        {
           "platform": "今日头条",
-          "metric": "11039166"
+          "metric": "60896521"
+        },
+        {
+          "platform": "快手",
+          "metric": "1005.1万"
+        },
+        {
+          "platform": "微博",
+          "metric": "84.5万热度"
         },
         {
           "platform": "百度",
-          "metric": "474.0万"
-        },
-        {
-          "platform": "腾讯新闻",
-          "metric": "127.0万"
+          "metric": "456.0万"
         }
       ],
       "sources": [
-        "https://www.zhihu.com",
-        "https://new.qq.com",
         "https://www.toutiao.com/hot-event/hot-board/?origin=toutiao_pc",
+        "https://www.kuaishou.com",
+        "https://s.weibo.com/top/summary?cate=realtimehot",
+        "https://top.baidu.com/board?tab=realtime"
+      ]
+    },
+    {
+      "rank": 5,
+      "title_or_person": "万吨大驱183舰命名珠海舰",
+      "brief": "海军万吨大驱183舰命名珠海舰，海警驱离钓鱼岛入侵船只",
+      "reason": "快手#7(1052.4万)；腾讯新闻#3(215.3万)；腾讯新闻#6(196.1万)；百度#33(476.5万)",
+      "category": "时政军事",
+      "platforms": [
+        "快手",
+        "腾讯新闻",
+        "百度"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "快手",
+          "metric": "1052.4万"
+        },
+        {
+          "platform": "腾讯新闻",
+          "metric": "215.3万"
+        },
+        {
+          "platform": "百度",
+          "metric": "476.5万"
+        }
+      ],
+      "sources": [
+        "https://www.kuaishou.com",
+        "https://new.qq.com",
         "https://top.baidu.com/board?tab=realtime"
       ]
     },
     {
       "rank": 6,
-      "title_or_person": "「南天门计划」战机可原地垂直起飞",
-      "brief": "「南天门计划」最新进展曝光，新机型可原地垂直起飞，歼-35A隐身亮相，多平台共现",
-      "reason": "腾讯新闻#19(156.5万)；百度#9(704.8万)",
+      "title_or_person": "珠海航展航天密集亮相",
+      "brief": "新一代智能化枪械亮相珠海航展，天问二号小行星采样、月壤同框",
+      "reason": "知乎#1(957万热度)；微博#3(87万热度)；今日头条#3(49857854)；腾讯新闻#8(192.6万)",
       "category": "时政军事",
       "platforms": [
-        "腾讯新闻",
-        "百度"
+        "知乎",
+        "微博",
+        "今日头条",
+        "腾讯新闻"
       ],
       "raw_metrics": [
         {
-          "platform": "腾讯新闻",
-          "metric": "156.5万"
+          "platform": "知乎",
+          "metric": "957 万热度"
         },
         {
-          "platform": "百度",
-          "metric": "704.8万"
-        }
-      ],
-      "sources": [
-        "https://new.qq.com",
-        "https://top.baidu.com/board?tab=realtime"
-      ]
-    },
-    {
-      "rank": 7,
-      "title_or_person": "吉坑隧道起火事故，国务院安委会约谈",
-      "brief": "福建泉州/吉坑隧道起火事故后国务院安委会约谈地方，律师称客车司机逃离或涉重罪，多平台共现",
-      "reason": "抖音#8(9183805)；百度#6(733.1万)；快手#11(997.0万)；今日头条#5(54677347)",
-      "category": "社会民生",
-      "platforms": [
-        "抖音",
-        "百度",
-        "快手",
-        "今日头条"
-      ],
-      "raw_metrics": [
-        {
-          "platform": "抖音",
-          "metric": "9183805"
-        },
-        {
-          "platform": "百度",
-          "metric": "733.1万"
-        },
-        {
-          "platform": "快手",
-          "metric": "997.0万"
+          "platform": "微博",
+          "metric": "87万热度"
         },
         {
           "platform": "今日头条",
-          "metric": "54677347"
-        }
-      ],
-      "sources": [
-        "https://www.douyin.com/hot",
-        "https://top.baidu.com/board?tab=realtime",
-        "https://www.kuaishou.com",
-        "https://www.toutiao.com/hot-event/hot-board/?origin=toutiao_pc"
-      ]
-    },
-    {
-      "rank": 8,
-      "title_or_person": "曼联3:1考文垂终结连败",
-      "brief": "英超第14轮曼联3:1考文垂终结连败，B费向考文垂致歉",
-      "reason": "抖音#6(10281443)",
-      "category": "体育",
-      "platforms": [
-        "抖音"
-      ],
-      "raw_metrics": [
-        {
-          "platform": "抖音",
-          "metric": "10281443"
-        }
-      ],
-      "sources": [
-        "https://www.douyin.com/hot"
-      ]
-    },
-    {
-      "rank": 9,
-      "title_or_person": "张雪峰离世后峰学蔚来或将拥抱AI",
-      "brief": "张雪峰离世后，合伙人武亮称压力很大，峰学蔚来或将更多拥抱AI以摆脱个人IP依赖",
-      "reason": "知乎#22(89 万热度)",
-      "category": "社会民生",
-      "platforms": [
-        "知乎"
-      ],
-      "raw_metrics": [
-        {
-          "platform": "知乎",
-          "metric": "89 万热度"
-        }
-      ],
-      "sources": [
-        "https://www.zhihu.com"
-      ]
-    },
-    {
-      "rank": 10,
-      "title_or_person": "比尔盖茨炮轰马斯克公开争执",
-      "brief": "比尔盖茨公开指责马斯克，双方互指「不是好人」，公开争执引热议，多平台共现",
-      "reason": "知乎#21(89 万热度)；抖音#22(7800944)",
-      "category": "科技AI",
-      "platforms": [
-        "知乎",
-        "抖音"
-      ],
-      "raw_metrics": [
-        {
-          "platform": "知乎",
-          "metric": "89 万热度"
+          "metric": "49857854"
         },
         {
-          "platform": "抖音",
-          "metric": "7800944"
+          "platform": "腾讯新闻",
+          "metric": "192.6万"
         }
       ],
       "sources": [
         "https://www.zhihu.com",
-        "https://www.douyin.com/hot"
+        "https://s.weibo.com/top/summary?cate=realtimehot",
+        "https://www.toutiao.com/hot-event/hot-board/?origin=toutiao_pc",
+        "https://new.qq.com"
+      ]
+    },
+    {
+      "rank": 7,
+      "title_or_person": "贵州煤矿探头被做手脚",
+      "brief": "贵州一煤矿4个探头3个被做手脚，宁德事故市委书记要求查清",
+      "reason": "快手#11(1007.8万)；今日头条#11(22402578)；百度#17(627.9万)",
+      "category": "社会民生",
+      "platforms": [
+        "快手",
+        "今日头条",
+        "百度"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "快手",
+          "metric": "1007.8万"
+        },
+        {
+          "platform": "今日头条",
+          "metric": "22402578"
+        },
+        {
+          "platform": "百度",
+          "metric": "627.9万"
+        }
+      ],
+      "sources": [
+        "https://www.kuaishou.com",
+        "https://www.toutiao.com/hot-event/hot-board/?origin=toutiao_pc",
+        "https://top.baidu.com/board?tab=realtime"
+      ]
+    },
+    {
+      "rank": 8,
+      "title_or_person": "《我不是药神》原型陆勇明年1月停药",
+      "brief": "《我不是药神》原型陆勇明年1月停药，抗癌叙事引关注",
+      "reason": "今日头条#4(45113252)",
+      "category": "社会民生",
+      "platforms": [
+        "今日头条"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "今日头条",
+          "metric": "45113252"
+        }
+      ],
+      "sources": [
+        "https://www.toutiao.com/hot-event/hot-board/?origin=toutiao_pc"
       ]
     }
   ],
@@ -413,244 +347,230 @@
       "rank": 1,
       "title_or_person": "吴宜泽",
       "brief": "斯诺克英锦赛6:4张安达，成首位00后斯诺克世界第一",
-      "reason": "抖音#1(12377057)；今日头条#9(36651322)；百度#18(618.9万)；腾讯新闻#30(120.6万)",
+      "reason": "抖音#2(11565593)；今日头条#5(40820158)；快手#18(986.2万)；微博#9(83.9万热度)",
       "category": "体育",
       "platforms": [
         "抖音",
         "今日头条",
-        "百度",
-        "腾讯新闻"
+        "快手",
+        "微博"
       ],
       "raw_metrics": [
         {
           "platform": "抖音",
-          "metric": "12377057"
+          "metric": "11565593"
         },
         {
           "platform": "今日头条",
-          "metric": "36651322"
+          "metric": "40820158"
         },
         {
-          "platform": "百度",
-          "metric": "618.9万"
+          "platform": "快手",
+          "metric": "986.2万"
         },
         {
-          "platform": "腾讯新闻",
-          "metric": "120.6万"
+          "platform": "微博",
+          "metric": "83.9万热度"
         }
       ],
       "sources": [
         "https://www.douyin.com/hot",
         "https://www.toutiao.com/hot-event/hot-board/?origin=toutiao_pc",
-        "https://top.baidu.com/board?tab=realtime",
-        "https://new.qq.com"
+        "https://www.kuaishou.com",
+        "https://s.weibo.com/top/summary?cate=realtimehot"
       ]
     },
     {
       "rank": 2,
       "title_or_person": "梁杰才",
       "brief": "美国纽约遇害华人厨师，万人游行讨公道、检方升级控罪",
-      "reason": "知乎#8(211 万热度)；快手#6(1065.7万)；今日头条#1(81569017)",
+      "reason": "今日头条#1(60896521)；快手#12(1005.1万)；微博#5(84.5万热度)",
       "category": "社会民生",
       "platforms": [
-        "知乎",
+        "今日头条",
         "快手",
-        "今日头条"
+        "微博"
       ],
       "raw_metrics": [
         {
-          "platform": "知乎",
-          "metric": "211 万热度"
+          "platform": "今日头条",
+          "metric": "60896521"
         },
         {
           "platform": "快手",
-          "metric": "1065.7万"
+          "metric": "1005.1万"
         },
         {
-          "platform": "今日头条",
-          "metric": "81569017"
+          "platform": "微博",
+          "metric": "84.5万热度"
         }
       ],
       "sources": [
-        "https://www.zhihu.com",
+        "https://www.toutiao.com/hot-event/hot-board/?origin=toutiao_pc",
         "https://www.kuaishou.com",
-        "https://www.toutiao.com/hot-event/hot-board/?origin=toutiao_pc"
+        "https://s.weibo.com/top/summary?cate=realtimehot"
       ]
     },
     {
       "rank": 3,
-      "title_or_person": "巴菲特",
-      "brief": "低调下葬家乡墓园，股神身后事受关注",
-      "reason": "快手#49(895.2万)",
-      "category": "财经",
-      "platforms": [
-        "快手"
-      ],
-      "raw_metrics": [
-        {
-          "platform": "快手",
-          "metric": "895.2万"
-        }
-      ],
-      "sources": [
-        "https://www.kuaishou.com"
-      ]
-    },
-    {
-      "rank": 4,
-      "title_or_person": "张雪峰",
-      "brief": "离世后合伙人武亮称压力大，峰学蔚来或将拥抱AI",
-      "reason": "知乎#22(89 万热度)",
-      "category": "社会民生",
-      "platforms": [
-        "知乎"
-      ],
-      "raw_metrics": [
-        {
-          "platform": "知乎",
-          "metric": "89 万热度"
-        }
-      ],
-      "sources": [
-        "https://www.zhihu.com"
-      ]
-    },
-    {
-      "rank": 5,
-      "title_or_person": "比尔·盖茨",
-      "brief": "公开指责马斯克、互指「不是好人」引争执",
-      "reason": "知乎#21(89 万热度)；抖音#22(7800944)",
-      "category": "科技AI",
-      "platforms": [
-        "知乎",
-        "抖音"
-      ],
-      "raw_metrics": [
-        {
-          "platform": "知乎",
-          "metric": "89 万热度"
-        },
-        {
-          "platform": "抖音",
-          "metric": "7800944"
-        }
-      ],
-      "sources": [
-        "https://www.zhihu.com",
-        "https://www.douyin.com/hot"
-      ]
-    },
-    {
-      "rank": 6,
-      "title_or_person": "马斯克",
-      "brief": "为遇袭身亡华人厨师发声",
-      "reason": "百度#48(332.6万)；知乎#21(89 万热度)",
-      "category": "科技AI",
-      "platforms": [
-        "百度",
-        "知乎"
-      ],
-      "raw_metrics": [
-        {
-          "platform": "百度",
-          "metric": "332.6万"
-        },
-        {
-          "platform": "知乎",
-          "metric": "89 万热度"
-        }
-      ],
-      "sources": [
-        "https://top.baidu.com/board?tab=realtime",
-        "https://www.zhihu.com"
-      ]
-    },
-    {
-      "rank": 7,
-      "title_or_person": "杨紫",
-      "brief": "看胡歌眼神引热议、获奖满脸懵",
-      "reason": "微博#7(48.7万热度)；百度#15(646.5万)",
+      "title_or_person": "于适",
+      "brief": "在深圳大学讲骑射、现场拉弓演示走红",
+      "reason": "百度#10(695.2万)",
       "category": "文娱",
       "platforms": [
-        "微博",
         "百度"
       ],
       "raw_metrics": [
         {
-          "platform": "微博",
-          "metric": "48.7万热度"
-        },
-        {
           "platform": "百度",
-          "metric": "646.5万"
+          "metric": "695.2万"
         }
       ],
       "sources": [
-        "https://s.weibo.com/top/summary",
         "https://top.baidu.com/board?tab=realtime"
       ]
     },
     {
-      "rank": 8,
-      "title_or_person": "胡歌",
-      "brief": "被杨紫注视、沈阳保洁大叔「撞脸」胡歌走红",
-      "reason": "微博#7(48.7万热度)；腾讯新闻#22(144.6万)",
+      "rank": 4,
+      "title_or_person": "周海媚",
+      "brief": "再回顾周海媚去世原因，粉丝追问真相",
+      "reason": "百度#12(675.2万)",
       "category": "文娱",
       "platforms": [
-        "微博",
-        "腾讯新闻"
+        "百度"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "百度",
+          "metric": "675.2万"
+        }
+      ],
+      "sources": [
+        "https://top.baidu.com/board?tab=realtime"
+      ]
+    },
+    {
+      "rank": 5,
+      "title_or_person": "张凌赫",
+      "brief": "点头回应田曦薇公主礼引热议",
+      "reason": "微博#6(84.4万热度)",
+      "category": "文娱",
+      "platforms": [
+        "微博"
       ],
       "raw_metrics": [
         {
           "platform": "微博",
-          "metric": "48.7万热度"
-        },
-        {
-          "platform": "腾讯新闻",
-          "metric": "144.6万"
+          "metric": "84.4万热度"
         }
       ],
       "sources": [
-        "https://s.weibo.com/top/summary",
-        "https://new.qq.com"
+        "https://s.weibo.com/top/summary?cate=realtimehot"
+      ]
+    },
+    {
+      "rank": 6,
+      "title_or_person": "田曦薇",
+      "brief": "公主礼互动及与李一桐传闻引关注",
+      "reason": "微博#6(84.4万热度)；微博#17(57.9万热度)",
+      "category": "文娱",
+      "platforms": [
+        "微博"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "微博",
+          "metric": "84.4万热度"
+        },
+        {
+          "platform": "微博",
+          "metric": "57.9万热度"
+        }
+      ],
+      "sources": [
+        "https://s.weibo.com/top/summary?cate=realtimehot"
+      ]
+    },
+    {
+      "rank": 7,
+      "title_or_person": "陆毅",
+      "brief": "女儿陆毅家小女儿出道首秀受关注",
+      "reason": "微博#12(83.5万热度)",
+      "category": "文娱",
+      "platforms": [
+        "微博"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "微博",
+          "metric": "83.5万热度"
+        }
+      ],
+      "sources": [
+        "https://s.weibo.com/top/summary?cate=realtimehot"
+      ]
+    },
+    {
+      "rank": 8,
+      "title_or_person": "杨澜",
+      "brief": "对话徐志胜《波澜》EP02 B站热榜第一",
+      "reason": "B站#1(95.8万播放)",
+      "category": "文娱",
+      "platforms": [
+        "B站"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "B站",
+          "metric": "95.8万播放 906弹幕"
+        }
+      ],
+      "sources": [
+        "https://www.bilibili.com/v/popular/all"
       ]
     },
     {
       "rank": 9,
-      "title_or_person": "沈腾",
-      "brief": "爱奇艺尖叫之夜内场与黄景瑜聊嗨，落座即笑点",
-      "reason": "今日头条#13(24568116)",
+      "title_or_person": "徐志胜",
+      "brief": "与杨澜对谈「体验只有一次的人生」上热榜",
+      "reason": "B站#1(95.8万播放)",
       "category": "文娱",
       "platforms": [
-        "今日头条"
+        "B站"
       ],
       "raw_metrics": [
         {
-          "platform": "今日头条",
-          "metric": "24568116"
+          "platform": "B站",
+          "metric": "95.8万播放 906弹幕"
         }
       ],
       "sources": [
-        "https://www.toutiao.com/hot-event/hot-board/?origin=toutiao_pc"
+        "https://www.bilibili.com/v/popular/all"
       ]
     },
     {
       "rank": 10,
-      "title_or_person": "张展硕",
-      "brief": "游泳选手再破亚洲纪录",
-      "reason": "腾讯新闻#45(99.8万)",
-      "category": "体育",
+      "title_or_person": "沈腾",
+      "brief": "尖叫之夜内场与黄景瑜聊嗨、落座剥糖吃",
+      "reason": "今日头条#20(9108208)；微博#16(62.5万热度)",
+      "category": "文娱",
       "platforms": [
-        "腾讯新闻"
+        "今日头条",
+        "微博"
       ],
       "raw_metrics": [
         {
-          "platform": "腾讯新闻",
-          "metric": "99.8万"
+          "platform": "今日头条",
+          "metric": "9108208"
+        },
+        {
+          "platform": "微博",
+          "metric": "62.5万热度"
         }
       ],
       "sources": [
-        "https://new.qq.com"
+        "https://www.toutiao.com/hot-event/hot-board/?origin=toutiao_pc",
+        "https://s.weibo.com/top/summary?cate=realtimehot"
       ]
     }
   ],
@@ -891,722 +811,722 @@
     {
       "platform": "微博",
       "status": "partial",
-      "snapshot_time": "2026-12-06 13:35 CST",
+      "snapshot_time": "2026-12-06 18:35 CST",
       "source_url": "https://rebang.today/?tab=weibo",
       "items": [
         {
           "rank": 1,
-          "title": "北京下雪",
-          "metric": "146万热度",
+          "title": "又有3550枚BTC被激活",
+          "metric": "105万热度",
           "tag": "微博",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%8C%97%E4%BA%AC%E4%B8%8B%E9%9B%AA%23"
+          "url": "https://s.weibo.com/weibo?q=%23%E5%8F%88%E6%9C%893550%E6%9E%9ABTC%E8%A2%AB%E6%BF%80%E6%B4%BB%23"
         },
         {
           "rank": 2,
-          "title": "尖叫之夜数据",
-          "metric": "90.6万热度",
+          "title": "青稚粉丝质疑天霸假赛",
+          "metric": "94.1万热度",
           "tag": "微博",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%B0%96%E5%8F%AB%E4%B9%8B%E5%A4%9C%E6%95%B0%E6%8D%AE%23"
+          "url": "https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E7%B2%89%E4%B8%9D%E8%B4%A8%E7%96%91%E5%A4%A9%E9%9C%B8%E5%81%87%E8%B5%9B%23"
         },
         {
           "rank": 3,
-          "title": "中国深空探测新突破",
-          "metric": "71万热度",
+          "title": "天问二号首次成功开展小行星采样",
+          "metric": "87万热度",
           "tag": "微博",
-          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E6%B7%B1%E7%A9%BA%E6%8E%A2%E6%B5%8B%E6%96%B0%E7%AA%81%E7%A0%B4%23"
+          "url": "https://s.weibo.com/weibo?q=%23%E5%A4%A9%E9%97%AE%E4%BA%8C%E5%8F%B7%E9%A6%96%E6%AC%A1%E6%88%90%E5%8A%9F%E5%BC%80%E5%B1%95%E5%B0%8F%E8%A1%8C%E6%98%9F%E9%87%87%E6%A0%B7%23"
         },
         {
           "rank": 4,
-          "title": "张凌赫跑过去和田曦薇合影",
-          "metric": "63.1万热度",
+          "title": "跟妈妈同住一个月听见衰老",
+          "metric": "84.6万热度",
           "tag": "微博",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E5%87%8C%E8%B5%AB%E8%B7%91%E8%BF%87%E5%8E%BB%E5%92%8C%E7%94%B0%E6%9B%A6%E8%96%87%E5%90%88%E5%BD%B1%23"
+          "url": "https://s.weibo.com/weibo?q=%23%E8%B7%9F%E5%A6%88%E5%A6%88%E5%90%8C%E4%BD%8F%E4%B8%80%E4%B8%AA%E6%9C%88%E5%90%AC%E8%A7%81%E8%A1%B0%E8%80%81%23"
         },
         {
           "rank": 5,
-          "title": "省考",
-          "metric": "54.3万热度",
+          "title": "华人厨师遭殴打去世检察官发声",
+          "metric": "84.5万热度",
           "tag": "微博",
-          "url": "https://s.weibo.com/weibo?q=%23%E7%9C%81%E8%80%83%23"
+          "url": "https://s.weibo.com/weibo?q=%23%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E9%81%AD%E6%AE%B4%E6%89%93%E5%8E%BB%E4%B8%96%E6%A3%80%E5%AF%9F%E5%AE%98%E5%8F%91%E5%A3%B0%23"
         },
         {
           "rank": 6,
-          "title": "省考你自由了",
-          "metric": "51.7万热度",
+          "title": "张凌赫点头回应田曦薇公主礼",
+          "metric": "84.4万热度",
           "tag": "微博",
-          "url": "https://s.weibo.com/weibo?q=%23%E7%9C%81%E8%80%83%E4%BD%A0%E8%87%AA%E7%94%B1%E4%BA%86%23"
+          "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E5%87%8C%E8%B5%AB%E7%82%B9%E5%A4%B4%E5%9B%9E%E5%BA%94%E7%94%B0%E6%9B%A6%E8%96%87%E5%85%AC%E4%B8%BB%E7%A4%BC%23"
         },
         {
           "rank": 7,
-          "title": "杨紫看胡歌眼神",
-          "metric": "48.7万热度",
+          "title": "南天门计划一战机原地垂直起飞",
+          "metric": "84.2万热度",
           "tag": "微博",
-          "url": "https://s.weibo.com/weibo?q=%23%E6%9D%A8%E7%B4%AB%E7%9C%8B%E8%83%A1%E6%AD%8C%E7%9C%BC%E7%A5%9E%23"
+          "url": "https://s.weibo.com/weibo?q=%23%E5%8D%97%E5%A4%A9%E9%97%A8%E8%AE%A1%E5%88%92%E4%B8%80%E6%88%98%E6%9C%BA%E5%8E%9F%E5%9C%B0%E5%9E%82%E7%9B%B4%E8%B5%B7%E9%A3%9E%23"
         },
         {
           "rank": 8,
-          "title": "故宫",
-          "metric": "35.3万热度",
+          "title": "Anthropic和OpenAI罕见联合声明",
+          "metric": "84.1万热度",
           "tag": "微博",
-          "url": "https://s.weibo.com/weibo?q=%23%E6%95%85%E5%AE%AB%23"
+          "url": "https://s.weibo.com/weibo?q=%23Anthropic%E5%92%8COpenAI%E7%BD%95%E8%A7%81%E8%81%94%E5%90%88%E5%A3%B0%E6%98%8E%23"
         },
         {
           "rank": 9,
-          "title": "山东省考",
-          "metric": "32.8万热度",
+          "title": "吴宜泽6比4张安达",
+          "metric": "83.9万热度",
           "tag": "微博",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%B1%B1%E4%B8%9C%E7%9C%81%E8%80%83%23"
+          "url": "https://s.weibo.com/weibo?q=%23%E5%90%B4%E5%AE%9C%E6%B3%BD6%E6%AF%944%E5%BC%A0%E5%AE%89%E8%BE%BE%23"
         },
         {
           "rank": 10,
-          "title": "北方大雪暴雪大暴雪来了",
-          "metric": "30.6万热度",
+          "title": "逐玉年度剧王",
+          "metric": "83.7万热度",
           "tag": "微博",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%8C%97%E6%96%B9%E5%A4%A7%E9%9B%AA%E6%9A%B4%E9%9B%AA%E5%A4%A7%E6%9A%B4%E9%9B%AA%E6%9D%A5%E4%BA%86%23"
+          "url": "https://s.weibo.com/weibo?q=%23%E9%80%90%E7%8E%89%E5%B9%B4%E5%BA%A6%E5%89%A7%E7%8E%8B%23"
         },
         {
           "rank": 11,
-          "title": "郑州姑娘捐髓请假谎称生理期",
-          "metric": "30.4万热度",
-          "tag": "微博",
-          "url": "https://s.weibo.com/weibo?q=%23%E9%83%91%E5%B7%9E%E5%A7%91%E5%A8%98%E6%8D%90%E9%AB%93%E8%AF%B7%E5%81%87%E8%B0%8E%E7%A7%B0%E7%94%9F%E7%90%86%E6%9C%9F%23"
-        },
-        {
-          "rank": 12,
-          "title": "王橹杰点赞朱志鑫",
-          "metric": "30.3万热度",
-          "tag": "微博",
-          "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E6%A9%B9%E6%9D%B0%E7%82%B9%E8%B5%9E%E6%9C%B1%E5%BF%97%E9%91%AB%23"
-        },
-        {
-          "rank": 13,
-          "title": "美国华人枪友会持枪和平游行",
-          "metric": "30.1万热度",
-          "tag": "微博",
-          "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BD%E5%8D%8E%E4%BA%BA%E6%9E%AA%E5%8F%8B%E4%BC%9A%E6%8C%81%E6%9E%AA%E5%92%8C%E5%B9%B3%E6%B8%B8%E8%A1%8C%23"
-        },
-        {
-          "rank": 14,
-          "title": "白鹿张凌赫内场擦身而过",
-          "metric": "29.9万热度",
-          "tag": "微博",
-          "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E9%B9%BF%E5%BC%A0%E5%87%8C%E8%B5%AB%E5%86%85%E5%9C%BA%E6%93%A6%E8%BA%AB%E8%80%8C%E8%BF%87%23"
-        },
-        {
-          "rank": 15,
-          "title": "曝江疏影结婚了",
-          "metric": "29.8万热度",
-          "tag": "微博",
-          "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E6%B1%9F%E7%96%8F%E5%BD%B1%E7%BB%93%E5%A9%9A%E4%BA%86%23"
-        },
-        {
-          "rank": 16,
           "title": "浪琴柜姐回复前代言人言论",
-          "metric": "29.7万热度",
+          "metric": "83.5万热度",
           "tag": "微博",
           "url": "https://s.weibo.com/weibo?q=%23%E6%B5%AA%E7%90%B4%E6%9F%9C%E5%A7%90%E5%9B%9E%E5%A4%8D%E5%89%8D%E4%BB%A3%E8%A8%80%E4%BA%BA%E8%A8%80%E8%AE%BA%23"
         },
         {
-          "rank": 17,
-          "title": "田曦薇李一桐 女推踢李一桐",
-          "metric": "29.5万热度",
+          "rank": 12,
+          "title": "陆毅女儿出道首秀",
+          "metric": "83.5万热度",
           "tag": "微博",
-          "url": "https://s.weibo.com/weibo?q=%23%E7%94%B0%E6%9B%A6%E8%96%87%E6%9D%8E%E4%B8%80%E6%A1%90+%E5%A5%B3%E6%8E%A8%E8%B8%A2%E6%9D%8E%E4%B8%80%E6%A1%90%23"
+          "url": "https://s.weibo.com/weibo?q=%23%E9%99%86%E6%AF%85%E5%A5%B3%E5%84%BF%E5%87%BA%E9%81%93%E9%A6%96%E7%A7%80%23"
+        },
+        {
+          "rank": 13,
+          "title": "乘客砸窗自救反被批评教育",
+          "metric": "74.3万热度",
+          "tag": "微博",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B9%98%E5%AE%A2%E7%A0%B8%E7%AA%97%E8%87%AA%E6%95%91%E5%8F%8D%E8%A2%AB%E6%89%B9%E8%AF%84%E6%95%99%E8%82%B2%23"
+        },
+        {
+          "rank": 14,
+          "title": "曝江疏影结婚了",
+          "metric": "71.7万热度",
+          "tag": "微博",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E6%B1%9F%E7%96%8F%E5%BD%B1%E7%BB%93%E5%A9%9A%E4%BA%86%23"
+        },
+        {
+          "rank": 15,
+          "title": "杨紫听到年度演员的反应",
+          "metric": "62.5万热度",
+          "tag": "微博",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%9D%A8%E7%B4%AB%E5%90%AC%E5%88%B0%E5%B9%B4%E5%BA%A6%E6%BC%94%E5%91%98%E7%9A%84%E5%8F%8D%E5%BA%94%23"
+        },
+        {
+          "rank": 16,
+          "title": "沈腾站起来帮成毅解围",
+          "metric": "62.5万热度",
+          "tag": "微博",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%B2%88%E8%85%BE%E7%AB%99%E8%B5%B7%E6%9D%A5%E5%B8%AE%E6%88%90%E6%AF%85%E8%A7%A3%E5%9B%B4%23"
+        },
+        {
+          "rank": 17,
+          "title": "田曦薇李一桐怎么了",
+          "metric": "57.9万热度",
+          "tag": "微博",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%94%B0%E6%9B%A6%E8%96%87%E6%9D%8E%E4%B8%80%E6%A1%90%E6%80%8E%E4%B9%88%E4%BA%86%23"
         },
         {
           "rank": 18,
-          "title": "检察官称遭袭身亡华人厨师是自卫",
-          "metric": "29.3万热度",
+          "title": "60万房贷钱炒币全爆仓",
+          "metric": "45万热度",
           "tag": "微博",
-          "url": "https://s.weibo.com/weibo?q=%23%E6%A3%80%E5%AF%9F%E5%AE%98%E7%A7%B0%E9%81%AD%E8%A2%AD%E8%BA%AB%E4%BA%A1%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E6%98%AF%E8%87%AA%E5%8D%AB%23"
+          "url": "https://s.weibo.com/weibo?q=%2360%E4%B8%87%E6%88%BF%E8%B4%B7%E9%92%B1%E7%82%92%E5%B8%81%E5%85%A8%E7%88%86%E4%BB%93%23"
         },
         {
           "rank": 19,
-          "title": "OpenAI后量子迁移提前",
-          "metric": "29万热度",
+          "title": "疑似港男怒吼内地酒店前台职员",
+          "metric": "44.5万热度",
           "tag": "微博",
-          "url": "https://s.weibo.com/weibo?q=%23OpenAI%E5%90%8E%E9%87%8F%E5%AD%90%E8%BF%81%E7%A7%BB%E6%8F%90%E5%89%8D%23"
+          "url": "https://s.weibo.com/weibo?q=%23%E7%96%91%E4%BC%BC%E6%B8%AF%E7%94%B7%E6%80%92%E5%90%BC%E5%86%85%E5%9C%B0%E9%85%92%E5%BA%97%E5%89%8D%E5%8F%B0%E8%81%8C%E5%91%98%23"
         },
         {
           "rank": 20,
-          "title": "多方回应深圳27天女婴夭折",
-          "metric": "28.9万热度",
+          "title": "家里恶臭瘦十几斤竟因楼上私改管道",
+          "metric": "44.2万热度",
           "tag": "微博",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%A4%9A%E6%96%B9%E5%9B%9E%E5%BA%94%E6%B7%B1%E5%9C%B327%E5%A4%A9%E5%A5%B3%E5%A9%B4%E5%A4%AD%E6%8A%98%23"
+          "url": "https://s.weibo.com/weibo?q=%23%E5%AE%B6%E9%87%8C%E6%81%B6%E8%87%AD%E7%98%A6%E5%8D%81%E5%87%A0%E6%96%A4%E7%AB%9F%E5%9B%A0%E6%A5%BC%E4%B8%8A%E7%A7%81%E6%94%B9%E7%AE%A1%E9%81%93%23"
         }
       ]
     },
     {
       "platform": "抖音",
       "status": "ok",
-      "snapshot_time": "2026-12-06 13:31:27（官方API active_time）",
+      "snapshot_time": "2026-12-06 18:31:59（官方API active_time）",
       "source_url": "https://www.iesdouyin.com/web/api/v2/hotsearch/billboard/word/",
       "items": [
         {
           "rank": 1,
-          "title": "吴宜泽成首位00后斯诺克世界第一",
-          "metric": "12377057",
-          "tag": "抖音热搜",
-          "url": "https://www.douyin.com/search/吴宜泽成首位00后斯诺克世界第一"
-        },
-        {
-          "rank": 2,
           "title": "北京下雪",
-          "metric": "11216416",
+          "metric": "11893831",
           "tag": "抖音热搜",
           "url": "https://www.douyin.com/search/北京下雪"
         },
         {
-          "rank": 3,
-          "title": "我国电力装备提质出海",
-          "metric": "11043185",
+          "rank": 2,
+          "title": "吴宜泽成首位00后斯诺克世界第一",
+          "metric": "11565593",
           "tag": "抖音热搜",
-          "url": "https://www.douyin.com/search/我国电力装备提质出海"
+          "url": "https://www.douyin.com/search/吴宜泽成首位00后斯诺克世界第一"
+        },
+        {
+          "rank": 3,
+          "title": "文化中国行至味是中餐",
+          "metric": "11319074",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/文化中国行至味是中餐"
         },
         {
           "rank": 4,
-          "title": "凯尔特人117:103战胜活塞",
-          "metric": "10870537",
+          "title": "大同古城落雪氛围感拉满",
+          "metric": "11265376",
           "tag": "抖音热搜",
-          "url": "https://www.douyin.com/search/凯尔特人117:103战胜活塞"
+          "url": "https://www.douyin.com/search/大同古城落雪氛围感拉满"
         },
         {
           "rank": 5,
-          "title": "大声安利诸暨美食次坞打面",
-          "metric": "10313476",
+          "title": "用破古西坡哟打开冬日穿搭",
+          "metric": "10674200",
           "tag": "抖音热搜",
-          "url": "https://www.douyin.com/search/大声安利诸暨美食次坞打面"
+          "url": "https://www.douyin.com/search/用破古西坡哟打开冬日穿搭"
         },
         {
           "rank": 6,
-          "title": "曼联3:1考文垂终结连败",
-          "metric": "10281443",
+          "title": "混团世界杯中日决赛今晚开启",
+          "metric": "10534640",
           "tag": "抖音热搜",
-          "url": "https://www.douyin.com/search/曼联3:1考文垂终结连败"
+          "url": "https://www.douyin.com/search/混团世界杯中日决赛今晚开启"
         },
         {
           "rank": 7,
-          "title": "吴宜泽战胜张安达晋级决赛",
-          "metric": "9185536",
+          "title": "北京傍晚至夜间降雪将变大",
+          "metric": "9356106",
           "tag": "抖音热搜",
-          "url": "https://www.douyin.com/search/吴宜泽战胜张安达晋级决赛"
+          "url": "https://www.douyin.com/search/北京傍晚至夜间降雪将变大"
         },
         {
           "rank": 8,
-          "title": "隧道内起火应该怎么办",
-          "metric": "9183805",
+          "title": "马航MH370失联12年后重启搜寻",
+          "metric": "9329890",
           "tag": "抖音热搜",
-          "url": "https://www.douyin.com/search/隧道内起火应该怎么办"
+          "url": "https://www.douyin.com/search/马航MH370失联12年后重启搜寻"
         },
         {
           "rank": 9,
+          "title": "今年雪落故宫终于来了",
+          "metric": "9205833",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/今年雪落故宫终于来了"
+        },
+        {
+          "rank": 10,
+          "title": "一场雪解锁北京的中式浪漫",
+          "metric": "9171361",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/一场雪解锁北京的中式浪漫"
+        },
+        {
+          "rank": 11,
           "title": "当我把年轻人的大集搬进村里",
-          "metric": "9137545",
+          "metric": "9161201",
           "tag": "抖音热搜",
           "url": "https://www.douyin.com/search/当我把年轻人的大集搬进村里"
         },
         {
-          "rank": 10,
-          "title": "火旺动画开播",
-          "metric": "9136074",
-          "tag": "抖音热搜",
-          "url": "https://www.douyin.com/search/火旺动画开播"
-        },
-        {
-          "rank": 11,
-          "title": "东北没有让人失望的冬天",
-          "metric": "9103511",
-          "tag": "抖音热搜",
-          "url": "https://www.douyin.com/search/东北没有让人失望的冬天"
-        },
-        {
           "rank": 12,
-          "title": "5米高花馍喜狮祝贺中餐申遗成功",
-          "metric": "9085761",
+          "title": "峨眉女弟子集体亮相",
+          "metric": "9131122",
           "tag": "抖音热搜",
-          "url": "https://www.douyin.com/search/5米高花馍喜狮祝贺中餐申遗成功"
+          "url": "https://www.douyin.com/search/峨眉女弟子集体亮相"
         },
         {
           "rank": 13,
           "title": "当心“流感”谣言换马甲",
-          "metric": "8900236",
+          "metric": "9124393",
           "tag": "抖音热搜",
           "url": "https://www.douyin.com/search/当心“流感”谣言换马甲"
         },
         {
           "rank": 14,
           "title": "火影主播陷“开挂”罗生门",
-          "metric": "8859481",
+          "metric": "9096116",
           "tag": "抖音热搜",
           "url": "https://www.douyin.com/search/火影主播陷“开挂”罗生门"
         },
         {
           "rank": 15,
-          "title": "马航MH370失联12年后重启搜寻",
-          "metric": "8842842",
+          "title": "2026CFS世界总决赛决战武汉",
+          "metric": "9072020",
           "tag": "抖音热搜",
-          "url": "https://www.douyin.com/search/马航MH370失联12年后重启搜寻"
+          "url": "https://www.douyin.com/search/2026CFS世界总决赛决战武汉"
         },
         {
           "rank": 16,
-          "title": "2026上海马拉松鸣枪起跑",
-          "metric": "8840848",
+          "title": "东北没有让人失望的冬天",
+          "metric": "9039913",
           "tag": "抖音热搜",
-          "url": "https://www.douyin.com/search/2026上海马拉松鸣枪起跑"
+          "url": "https://www.douyin.com/search/东北没有让人失望的冬天"
         },
         {
           "rank": 17,
-          "title": "跟着晓艳老师在抖音学英语",
-          "metric": "8818517",
+          "title": "第五人格出版编辑精华时装展示",
+          "metric": "9023938",
           "tag": "抖音热搜",
-          "url": "https://www.douyin.com/search/跟着晓艳老师在抖音学英语"
+          "url": "https://www.douyin.com/search/第五人格出版编辑精华时装展示"
         },
         {
           "rank": 18,
-          "title": "逆战未来灵笼联动给到夯",
-          "metric": "8402211",
+          "title": "一代人有一代人的电子手办",
+          "metric": "8915743",
           "tag": "抖音热搜",
-          "url": "https://www.douyin.com/search/逆战未来灵笼联动给到夯"
+          "url": "https://www.douyin.com/search/一代人有一代人的电子手办"
         },
         {
           "rank": 19,
-          "title": "感受沈阳的N种打开方式",
-          "metric": "7818848",
-          "tag": "抖音热搜",
-          "url": "https://www.douyin.com/search/感受沈阳的N种打开方式"
-        },
-        {
-          "rank": 20,
-          "title": "滑雪穿搭跟我学",
-          "metric": "7810840",
-          "tag": "抖音热搜",
-          "url": "https://www.douyin.com/search/滑雪穿搭跟我学"
-        },
-        {
-          "rank": 21,
           "title": "必须找个图配金志文的硬曲小熊",
-          "metric": "7807356",
+          "metric": "8687993",
           "tag": "抖音热搜",
           "url": "https://www.douyin.com/search/必须找个图配金志文的硬曲小熊"
         },
         {
-          "rank": 22,
-          "title": "比尔盖茨公开指责马斯克",
-          "metric": "7800944",
+          "rank": 20,
+          "title": "逆战未来灵笼联动给到夯",
+          "metric": "8679499",
           "tag": "抖音热搜",
-          "url": "https://www.douyin.com/search/比尔盖茨公开指责马斯克"
+          "url": "https://www.douyin.com/search/逆战未来灵笼联动给到夯"
+        },
+        {
+          "rank": 21,
+          "title": "螃蟹舞手势舞挑战",
+          "metric": "8648344",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/螃蟹舞手势舞挑战"
+        },
+        {
+          "rank": 22,
+          "title": "叮铃铃一响硬照出场",
+          "metric": "8041313",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/叮铃铃一响硬照出场"
         },
         {
           "rank": 23,
           "title": "白鹿就这样暴力长开",
-          "metric": "7792685",
+          "metric": "7831986",
           "tag": "抖音热搜",
           "url": "https://www.douyin.com/search/白鹿就这样暴力长开"
         },
         {
           "rank": 24,
           "title": "唐嫣发的生日美图好有生命力",
-          "metric": "7792403",
+          "metric": "7827385",
           "tag": "抖音热搜",
           "url": "https://www.douyin.com/search/唐嫣发的生日美图好有生命力"
         },
         {
           "rank": 25,
+          "title": "现发团集体进入神图单发模式",
+          "metric": "7825434",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/现发团集体进入神图单发模式"
+        },
+        {
+          "rank": 26,
           "title": "内娱进入神图单发时代",
-          "metric": "7759085",
+          "metric": "7823729",
           "tag": "抖音热搜",
           "url": "https://www.douyin.com/search/内娱进入神图单发时代"
         },
         {
-          "rank": 26,
-          "title": "敖瑞鹏工作室拿下大结果",
-          "metric": "7754439",
+          "rank": 27,
+          "title": "明星工作室都开始叮铃铃了",
+          "metric": "7820400",
           "tag": "抖音热搜",
-          "url": "https://www.douyin.com/search/敖瑞鹏工作室拿下大结果"
+          "url": "https://www.douyin.com/search/明星工作室都开始叮铃铃了"
         },
         {
-          "rank": 27,
+          "rank": 28,
           "title": "星期六是蓝色的怎么说呢",
-          "metric": "7754231",
+          "metric": "7778998",
           "tag": "抖音热搜",
           "url": "https://www.douyin.com/search/星期六是蓝色的怎么说呢"
         },
         {
-          "rank": 28,
-          "title": "这是最权威的覆面系变装",
-          "metric": "7752978",
-          "tag": "抖音热搜",
-          "url": "https://www.douyin.com/search/这是最权威的覆面系变装"
-        },
-        {
           "rank": 29,
           "title": "王甜心项链有自己的设计感",
-          "metric": "7751098",
+          "metric": "7767607",
           "tag": "抖音热搜",
           "url": "https://www.douyin.com/search/王甜心项链有自己的设计感"
         },
         {
           "rank": 30,
-          "title": "一代人有一代人的电子手办",
-          "metric": "7750571",
-          "tag": "抖音热搜",
-          "url": "https://www.douyin.com/search/一代人有一代人的电子手办"
-        },
-        {
-          "rank": 31,
           "title": "刘晓艳来三角洲教四六级了",
-          "metric": "7749611",
+          "metric": "7745602",
           "tag": "抖音热搜",
           "url": "https://www.douyin.com/search/刘晓艳来三角洲教四六级了"
         },
         {
+          "rank": 31,
+          "title": "这是最权威的覆面系变装",
+          "metric": "7741403",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/这是最权威的覆面系变装"
+        },
+        {
           "rank": 32,
-          "title": "明星工作室都开始叮铃铃了",
-          "metric": "7740719",
-          "tag": "抖音热搜",
-          "url": "https://www.douyin.com/search/明星工作室都开始叮铃铃了"
-        },
-        {
-          "rank": 33,
-          "title": "叮铃铃一响硬照出场",
-          "metric": "7740130",
-          "tag": "抖音热搜",
-          "url": "https://www.douyin.com/search/叮铃铃一响硬照出场"
-        },
-        {
-          "rank": 34,
-          "title": "螃蟹舞手势舞挑战",
-          "metric": "7737006",
-          "tag": "抖音热搜",
-          "url": "https://www.douyin.com/search/螃蟹舞手势舞挑战"
-        },
-        {
-          "rank": 35,
-          "title": "星布谷地游玩体验报告",
-          "metric": "7727996",
-          "tag": "抖音热搜",
-          "url": "https://www.douyin.com/search/星布谷地游玩体验报告"
-        },
-        {
-          "rank": 36,
-          "title": "逐玉尖叫之夜年度剧王",
-          "metric": "7716490",
-          "tag": "抖音热搜",
-          "url": "https://www.douyin.com/search/逐玉尖叫之夜年度剧王"
-        },
-        {
-          "rank": 37,
-          "title": "尖叫之夜到达穿搭穿出四季感",
-          "metric": "7713761",
-          "tag": "抖音热搜",
-          "url": "https://www.douyin.com/search/尖叫之夜到达穿搭穿出四季感"
-        },
-        {
-          "rank": 38,
-          "title": "一个人孤独的自由",
-          "metric": "7713037",
-          "tag": "抖音热搜",
-          "url": "https://www.douyin.com/search/一个人孤独的自由"
-        },
-        {
-          "rank": 39,
-          "title": "尖叫之夜红毯女明星颜值高权威",
-          "metric": "7712234",
-          "tag": "抖音热搜",
-          "url": "https://www.douyin.com/search/尖叫之夜红毯女明星颜值高权威"
-        },
-        {
-          "rank": 40,
-          "title": "扮相神似刘亦菲的戏曲姑娘",
-          "metric": "7708046",
-          "tag": "抖音热搜",
-          "url": "https://www.douyin.com/search/扮相神似刘亦菲的戏曲姑娘"
-        },
-        {
-          "rank": 41,
           "title": "云初令虞书欣手撕凤凰男全家",
-          "metric": "7706671",
+          "metric": "7732520",
           "tag": "抖音热搜",
           "url": "https://www.douyin.com/search/云初令虞书欣手撕凤凰男全家"
         },
         {
-          "rank": 42,
-          "title": "我不是戏神黄昏社闯入尖叫红毯",
-          "metric": "7696837",
+          "rank": 33,
+          "title": "尖叫之夜到达穿搭穿出四季感",
+          "metric": "7725333",
           "tag": "抖音热搜",
-          "url": "https://www.douyin.com/search/我不是戏神黄昏社闯入尖叫红毯"
+          "url": "https://www.douyin.com/search/尖叫之夜到达穿搭穿出四季感"
         },
         {
-          "rank": 43,
+          "rank": 34,
+          "title": "大声安利诸暨美食次坞打面",
+          "metric": "7707454",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/大声安利诸暨美食次坞打面"
+        },
+        {
+          "rank": 35,
+          "title": "看不出化了妆的伪素颜",
+          "metric": "7706119",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/看不出化了妆的伪素颜"
+        },
+        {
+          "rank": 36,
+          "title": "火旺动画首播观后感",
+          "metric": "7703039",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/火旺动画首播观后感"
+        },
+        {
+          "rank": 37,
+          "title": "任重蒋欣网速恐怕在我之上",
+          "metric": "7701504",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/任重蒋欣网速恐怕在我之上"
+        },
+        {
+          "rank": 38,
+          "title": "2026上海马拉松鸣枪起跑",
+          "metric": "7696474",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/2026上海马拉松鸣枪起跑"
+        },
+        {
+          "rank": 39,
+          "title": "敖瑞鹏工作室拿下大结果",
+          "metric": "7693586",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/敖瑞鹏工作室拿下大结果"
+        },
+        {
+          "rank": 40,
+          "title": "关于我的属性",
+          "metric": "7686059",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/关于我的属性"
+        },
+        {
+          "rank": 41,
+          "title": "火旺动画开播",
+          "metric": "7683514",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/火旺动画开播"
+        },
+        {
+          "rank": 42,
           "title": "龙王传说制作方从玄机换成原力",
-          "metric": "7696349",
+          "metric": "7681098",
           "tag": "抖音热搜",
           "url": "https://www.douyin.com/search/龙王传说制作方从玄机换成原力"
         },
         {
-          "rank": 44,
-          "title": "冷都女妆容的韩系御姐味拉满了",
-          "metric": "7695542",
+          "rank": 43,
+          "title": "巴啦啦小魔仙全员cos",
+          "metric": "7678463",
           "tag": "抖音热搜",
-          "url": "https://www.douyin.com/search/冷都女妆容的韩系御姐味拉满了"
+          "url": "https://www.douyin.com/search/巴啦啦小魔仙全员cos"
+        },
+        {
+          "rank": 44,
+          "title": "我不是戏神黄昏社闯入尖叫红毯",
+          "metric": "7674578",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/我不是戏神黄昏社闯入尖叫红毯"
         },
         {
           "rank": 45,
-          "title": "座山雕才是中性风穿搭的神",
-          "metric": "7692650",
-          "tag": "抖音热搜",
-          "url": "https://www.douyin.com/search/座山雕才是中性风穿搭的神"
-        },
-        {
-          "rank": 46,
-          "title": "方圆脸韩系上镜妆",
-          "metric": "7687058",
-          "tag": "抖音热搜",
-          "url": "https://www.douyin.com/search/方圆脸韩系上镜妆"
-        },
-        {
-          "rank": 47,
-          "title": "山西阳城特色火锅暖到心坎",
-          "metric": "7684431",
-          "tag": "抖音热搜",
-          "url": "https://www.douyin.com/search/山西阳城特色火锅暖到心坎"
-        },
-        {
-          "rank": 48,
           "title": "给给给苹果糖添麻烦了",
-          "metric": "7681827",
+          "metric": "7671123",
           "tag": "抖音热搜",
           "url": "https://www.douyin.com/search/给给给苹果糖添麻烦了"
         },
         {
-          "rank": 49,
-          "title": "尖叫之夜首波艺人物料",
-          "metric": "7679656",
+          "rank": 46,
+          "title": "冬日宝藏美妆好配方",
+          "metric": "7670451",
           "tag": "抖音热搜",
-          "url": "https://www.douyin.com/search/尖叫之夜首波艺人物料"
+          "url": "https://www.douyin.com/search/冬日宝藏美妆好配方"
+        },
+        {
+          "rank": 47,
+          "title": "感受沈阳的N种打开方式",
+          "metric": "7664747",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/感受沈阳的N种打开方式"
+        },
+        {
+          "rank": 48,
+          "title": "方圆脸韩系上镜妆",
+          "metric": "7662427",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/方圆脸韩系上镜妆"
+        },
+        {
+          "rank": 49,
+          "title": "座山雕才是中性风穿搭的神",
+          "metric": "7661381",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/座山雕才是中性风穿搭的神"
         },
         {
           "rank": 50,
-          "title": "TF家族也来跳要抱抱手势舞",
-          "metric": "7675222",
+          "title": "冷都女妆容的韩系御姐味拉满了",
+          "metric": "7658846",
           "tag": "抖音热搜",
-          "url": "https://www.douyin.com/search/TF家族也来跳要抱抱手势舞"
+          "url": "https://www.douyin.com/search/冷都女妆容的韩系御姐味拉满了"
         }
       ]
     },
     {
       "platform": "知乎",
       "status": "ok",
-      "snapshot_time": "2026-12-06 13:35 CST",
+      "snapshot_time": "2026-12-06 18:35 CST",
       "source_url": "https://api.zhihu.com/topstory/hot-list?limit=30",
       "items": [
         {
           "rank": 1,
           "title": "新一代智能化枪械亮相珠海航展，实现自动锁敌、自动击发、自动毁伤，实战价值有多大？",
-          "metric": "938 万热度",
+          "metric": "957 万热度",
           "tag": "知乎",
           "url": "https://www.zhihu.com/question/2111981991000274495"
         },
         {
           "rank": 2,
           "title": "南京「零元面馆」殷巷店暂停营业，从免费到经营模式调整，停业是其必然结局吗？这类公益面馆落地有哪些难点？",
-          "metric": "848 万热度",
+          "metric": "557 万热度",
           "tag": "知乎",
           "url": "https://www.zhihu.com/question/2111909321026151920"
         },
         {
           "rank": 3,
-          "title": "手机天气预报显示12月多地出现31℃反常高温，是真的吗？这一气候信号背后有哪些值得警惕的风险？",
-          "metric": "319 万热度",
-          "tag": "知乎",
-          "url": "https://www.zhihu.com/question/2111675083508937299"
-        },
-        {
-          "rank": 4,
-          "title": "沈阳最帅保洁大叔入职家乡景区，仍选择保洁工作，如何看待他的选择？",
-          "metric": "290 万热度",
-          "tag": "知乎",
-          "url": "https://www.zhihu.com/question/2112665017787213643"
-        },
-        {
-          "rank": 5,
-          "title": "为什么英语“black tea”会被中国人翻译为“红茶”？",
-          "metric": "262 万热度",
-          "tag": "知乎",
-          "url": "https://www.zhihu.com/question/2043466686905447828"
-        },
-        {
-          "rank": 6,
-          "title": "槟榔破坏口腔黏膜，康复新液修复口腔黏膜，那为啥这么多年过去槟榔公司还没推出康复新液版槟榔？",
-          "metric": "251 万热度",
-          "tag": "知乎",
-          "url": "https://www.zhihu.com/question/2111883353607763358"
-        },
-        {
-          "rank": 7,
-          "title": "教育部宣布中小学幼儿园全面设置公安机关护学岗，这一政策落地有哪些难点？警力是否足够支撑？",
-          "metric": "223 万热度",
-          "tag": "知乎",
-          "url": "https://www.zhihu.com/question/2112344261580670145"
-        },
-        {
-          "rank": 8,
-          "title": "华人厨师梁杰财遭美国未成年围殴致死，检方将申请把17 岁主嫌控罪升级为二级谋杀，目前定罪有哪些难点？",
-          "metric": "211 万热度",
-          "tag": "知乎",
-          "url": "https://www.zhihu.com/question/2112819994220422824"
-        },
-        {
-          "rank": 9,
           "title": "怎么看抖音 CLI 上线 12 小时后，功能被大幅度削减，核心能力几乎被砍光？",
-          "metric": "199 万热度",
+          "metric": "340 万热度",
           "tag": "知乎",
           "url": "https://www.zhihu.com/question/2112618749786329326"
         },
         {
-          "rank": 10,
-          "title": "刘冲带着Vogue时尚编辑精心搭配的优衣库系列，为什么会被说土？",
-          "metric": "190 万热度",
+          "rank": 4,
+          "title": "教育部宣布中小学幼儿园全面设置公安机关护学岗，这一政策落地有哪些难点？警力是否足够支撑？",
+          "metric": "288 万热度",
           "tag": "知乎",
-          "url": "https://www.zhihu.com/question/2111968947083948444"
+          "url": "https://www.zhihu.com/question/2112344261580670145"
+        },
+        {
+          "rank": 5,
+          "title": "沈阳最帅保洁大叔入职家乡景区，仍选择保洁工作，如何看待他的选择？",
+          "metric": "288 万热度",
+          "tag": "知乎",
+          "url": "https://www.zhihu.com/question/2112665017787213643"
+        },
+        {
+          "rank": 6,
+          "title": "美航逼华人女子从头等舱降舱给白人让座，事后仅额外补偿300美元旅行抵用金，这合理吗？当事人该如何维权？",
+          "metric": "288 万热度",
+          "tag": "知乎",
+          "url": "https://www.zhihu.com/question/2112651933676860863"
+        },
+        {
+          "rank": 7,
+          "title": "《家有儿女》主角一家的生活水平在中国社会算什么水平？",
+          "metric": "288 万热度",
+          "tag": "知乎",
+          "url": "https://www.zhihu.com/question/4298531159"
+        },
+        {
+          "rank": 8,
+          "title": "BLG 离队视频被指区别对待，对此你怎么看？",
+          "metric": "187 万热度",
+          "tag": "知乎",
+          "url": "https://www.zhihu.com/question/2112280165229384365"
+        },
+        {
+          "rank": 9,
+          "title": "槟榔破坏口腔黏膜，康复新液修复口腔黏膜，那为啥这么多年过去槟榔公司还没推出康复新液版槟榔？",
+          "metric": "182 万热度",
+          "tag": "知乎",
+          "url": "https://www.zhihu.com/question/2111883353607763358"
+        },
+        {
+          "rank": 10,
+          "title": "为什么张本智和的风评变好了？",
+          "metric": "174 万热度",
+          "tag": "知乎",
+          "url": "https://www.zhihu.com/question/1992177895460857536"
         },
         {
           "rank": 11,
-          "title": "英伟达推迟提交10‑Q季报，称内控存在重大缺陷，股价下跌近8%，影响有多大？英伟达可能会做哪些调整？",
-          "metric": "180 万热度",
-          "tag": "知乎",
-          "url": "https://www.zhihu.com/question/2112321945593181625"
-        },
-        {
-          "rank": 12,
           "title": "鸿蒙智行五界11月交付38343台，哪些车型是交付主力军？环比增长14.3%同比下降53%如何解读？",
-          "metric": "169 万热度",
+          "metric": "159 万热度",
           "tag": "知乎",
           "url": "https://www.zhihu.com/question/2111131498166183406"
         },
         {
+          "rank": 12,
+          "title": "北京城区迎来今冬首场降雪，短时内遍地银装，你那里雪大吗？拍到了哪些好看的雪景？",
+          "metric": "145 万热度",
+          "tag": "知乎",
+          "url": "https://www.zhihu.com/question/2112887395834263420"
+        },
+        {
           "rank": 13,
           "title": "牛魔王只是没借一把扇子而已，为什么佛道两界派重兵围剿它？",
-          "metric": "166 万热度",
+          "metric": "131 万热度",
           "tag": "知乎",
           "url": "https://www.zhihu.com/question/21489218"
         },
         {
           "rank": 14,
-          "title": "怎么看 DeepSeek 下架划分开源AI门槛声明，目前传闻是法务误传？",
-          "metric": "163 万热度",
+          "title": "英伟达 CUDA 的护城河还牢固吗？为什么在 2026 下半年出现了「松动」的说法？",
+          "metric": "118 万热度",
           "tag": "知乎",
-          "url": "https://www.zhihu.com/question/2112565731204375932"
+          "url": "https://www.zhihu.com/question/2104592497854735734"
         },
         {
           "rank": 15,
-          "title": "《家有儿女》主角一家的生活水平在中国社会算什么水平？",
-          "metric": "160 万热度",
+          "title": "杨超越凭《今天是太阳雨》演技口碑逆袭，算角色适配还是演技真的实现了突破？",
+          "metric": "118 万热度",
           "tag": "知乎",
-          "url": "https://www.zhihu.com/question/4298531159"
+          "url": "https://www.zhihu.com/question/2105914711619397604"
         },
         {
           "rank": 16,
           "title": "为什么户外圈爆火的纯羊毛速干衣，奥运会上的专业运动员几乎从来不穿？",
-          "metric": "151 万热度",
+          "metric": "116 万热度",
           "tag": "知乎",
           "url": "https://www.zhihu.com/question/1999580922870261067"
         },
         {
           "rank": 17,
-          "title": "杨超越凭《今天是太阳雨》演技口碑逆袭，算角色适配还是演技真的实现了突破？",
-          "metric": "142 万热度",
+          "title": "刘冲带着Vogue时尚编辑精心搭配的优衣库系列，为什么会被说土？",
+          "metric": "113 万热度",
           "tag": "知乎",
-          "url": "https://www.zhihu.com/question/2105914711619397604"
+          "url": "https://www.zhihu.com/question/2111968947083948444"
         },
         {
           "rank": 18,
-          "title": "如何看曼联切尔西争抢赵松源？",
-          "metric": "93 万热度",
+          "title": "新华社发文《国际「油荒」下，中国为何不慌？》，中国是如何抵御全球能源价格波动的？",
+          "metric": "107 万热度",
           "tag": "知乎",
-          "url": "https://www.zhihu.com/question/2112374903441773910"
+          "url": "https://www.zhihu.com/question/2112467866675172567"
         },
         {
           "rank": 19,
-          "title": "如何评价纯法国团队出品制作的2026 新版电影《悲惨世界》？",
-          "metric": "93 万热度",
+          "title": "男子与孩子约定「爸爸戒烟，孩子戒手机」，已坚持 142 天，计划省下烟钱带娃去北京，这样教育效果好吗？",
+          "metric": "107 万热度",
           "tag": "知乎",
-          "url": "https://www.zhihu.com/question/2111781879397611228"
+          "url": "https://www.zhihu.com/question/2111799127294087483"
         },
         {
           "rank": 20,
-          "title": "为啥 AI 剧里的人脸长得都很像？是训练素材或模型局限只能生成这样的，还是工作人员偷懒只生成这样的？",
-          "metric": "90 万热度",
+          "title": "沈海高速吉坑隧道车祸，货车车轮起火引燃车载编织袋，造成大量浓烟，轮胎起火可能原因是啥？暴露出哪些问题？",
+          "metric": "101 万热度",
           "tag": "知乎",
-          "url": "https://www.zhihu.com/question/2110839680786874920"
+          "url": "https://www.zhihu.com/question/2112573170251329924"
         },
         {
           "rank": 21,
           "title": "比尔盖茨炮轰马斯克，双方互指「不是好人」，如何看待这场公开争执？两人有何恩怨？",
-          "metric": "89 万热度",
+          "metric": "96 万热度",
           "tag": "知乎",
           "url": "https://www.zhihu.com/question/2112570788415017678"
         },
         {
           "rank": 22,
-          "title": "张雪峰离世后，武亮称压力很大，峰学蔚来或将更多拥抱 AI，公司能摆脱对张雪峰个人 IP 的依赖吗？",
-          "metric": "89 万热度",
+          "title": "为什么王漫妮在上海当个柜员，都能当出优越感，觉得比公务员强？",
+          "metric": "92 万热度",
           "tag": "知乎",
-          "url": "https://www.zhihu.com/question/2111721410225894551"
+          "url": "https://www.zhihu.com/question/415822512"
         },
         {
           "rank": 23,
-          "title": "珠海航展迎来创办三十周年，它见证了中国防务体系怎样的跨越？你对珠海航展有哪些记忆？",
-          "metric": "77 万热度",
+          "title": "2627赛季英超联赛英超第14轮切尔西 3:0 利物浦，如何评价这场比赛？",
+          "metric": "82 万热度",
           "tag": "知乎",
-          "url": "https://www.zhihu.com/question/2108902522899515336"
+          "url": "https://www.zhihu.com/question/2112646376702190484"
         },
         {
           "rank": 24,
           "title": "当时诸葛亮舌战群儒，江东群儒怎么才能驳倒诸葛亮？",
-          "metric": "75 万热度",
+          "metric": "76 万热度",
           "tag": "知乎",
           "url": "https://www.zhihu.com/question/567798515"
         },
         {
           "rank": 25,
-          "title": "英伟达 CUDA 的护城河还牢固吗？为什么在 2026 下半年出现了「松动」的说法？",
-          "metric": "74 万热度",
+          "title": "早餐有哪些？大家给点主意呀？",
+          "metric": "70 万热度",
           "tag": "知乎",
-          "url": "https://www.zhihu.com/question/2104592497854735734"
+          "url": "https://www.zhihu.com/question/1986680696396354803"
         },
         {
           "rank": 26,
-          "title": "比特币跌破 4.1 万美元，71个沉寂十六七年的地址被激活，合计3550枚BTC，哪些信息值得关注？",
-          "metric": "73 万热度",
+          "title": "漫威是否应该允许超级英雄真正退场，而不是不断通过平行宇宙复活他们？",
+          "metric": "64 万热度",
           "tag": "知乎",
-          "url": "https://www.zhihu.com/question/2112653176428152060"
+          "url": "https://www.zhihu.com/question/2111189823251641234"
         },
         {
           "rank": 27,
-          "title": "如何评价明日方舟SideStory活动剧情《星星不愿入睡》?",
-          "metric": "73 万热度",
+          "title": "张雪称将包机酒邀请十名网友参加公司年会，还可获得茅台等价值五千元年货，这波福利会是公司和网友的双赢吗？",
+          "metric": "57 万热度",
           "tag": "知乎",
-          "url": "https://www.zhihu.com/question/2111768207061275984"
+          "url": "https://www.zhihu.com/question/2112217262811883447"
         },
         {
           "rank": 28,
           "title": "学术论文中的「填补研究空白」到底是什么意思？学生毕业论文这样写会过于夸张吗？",
-          "metric": "69 万热度",
+          "metric": "57 万热度",
           "tag": "知乎",
           "url": "https://www.zhihu.com/question/2104853847940322228"
         },
         {
           "rank": 29,
-          "title": "有没有同时带有龙字和凤字的诗句？",
-          "metric": "61 万热度",
+          "title": "如何看曼联切尔西争抢赵松源？",
+          "metric": "57 万热度",
           "tag": "知乎",
-          "url": "https://www.zhihu.com/question/638908385"
+          "url": "https://www.zhihu.com/question/2112374903441773910"
         },
         {
           "rank": 30,
           "title": "为什么是“一匹马”，却不是“一头马”？",
-          "metric": "59 万热度",
+          "metric": "57 万热度",
           "tag": "知乎",
           "url": "https://www.zhihu.com/question/2073102729174636341"
         }
@@ -1615,1938 +1535,1938 @@
     {
       "platform": "B站",
       "status": "partial",
-      "snapshot_time": "2026-12-06 13:35 CST",
+      "snapshot_time": "2026-12-06 18:35 CST",
       "source_url": "https://rebang.today/?tab=bilibili",
       "items": [
         {
           "rank": 1,
-          "title": "【AI娘在大学】5~8集合集篇",
-          "metric": "110万播放 587弹幕",
+          "title": "杨澜对话徐志胜：你是来体验只有一次的人生｜【波澜】EP02",
+          "metric": "95.8万播放 906弹幕",
           "tag": "B站热榜",
-          "url": "https://www.bilibili.com/video/BV1yokhzXEdz/"
+          "url": "https://www.bilibili.com/video/BV1ypkyzWEus/"
         },
         {
           "rank": 2,
-          "title": "张开翅膀守护你——「同行伊莫」冰海翼",
-          "metric": "51.7万播放 90弹幕",
+          "title": "网络热传生物鉴定 第66期",
+          "metric": "30.7万播放 4224弹幕",
           "tag": "B站热榜",
-          "url": "https://www.bilibili.com/video/BV1CRCcziEEo/"
+          "url": "https://www.bilibili.com/video/BV1sF1rzWERJ/"
         },
         {
           "rank": 3,
-          "title": "《白银之城》「代号：贪渎之屋」宣传PV | 贪渎之约",
-          "metric": "49.6万播放 228弹幕",
+          "title": "告诉两个豆包对面是假豆包，看谁能最先拆穿对方",
+          "metric": "332万播放 801弹幕",
           "tag": "B站热榜",
-          "url": "https://www.bilibili.com/video/BV1VdCwzREEU/"
+          "url": "https://www.bilibili.com/video/BV1YF1QzPEQv/"
         },
         {
           "rank": 4,
           "title": "【独家】牧神记 第112集 陷阱",
-          "metric": "66.9万播放 2867弹幕",
+          "metric": "149万播放 4720弹幕",
           "tag": "B站热榜",
           "url": "https://www.bilibili.com/video/BV1B3kazVEEx/"
         },
         {
           "rank": 5,
           "title": "《白银之城》公测前瞻特别节目回顾",
-          "metric": "116万播放 5093弹幕",
+          "metric": "172万播放 5696弹幕",
           "tag": "B站热榜",
           "url": "https://www.bilibili.com/video/BV1A1kpzFEUC/"
         },
         {
           "rank": 6,
-          "title": "#手工制作绘本 我的第四本《狼笑了》 #改编 #寓言故事 #原创绘画 #生命是什么",
-          "metric": "114万播放 873弹幕",
+          "title": "【抢先版】别人政客忙着捞选票， 我刷民生顺便狂赚美金!!!",
+          "metric": "178万播放 412弹幕",
           "tag": "B站热榜",
-          "url": "https://www.bilibili.com/video/BV1GmkWz1EAQ/"
+          "url": "https://www.bilibili.com/video/BV1Deksz5ExM/"
         },
         {
           "rank": 7,
-          "title": "《G T A : 上 海》",
-          "metric": "170万播放 795弹幕",
+          "title": "当山东话说唱遇到山东炒鸡——《勾芡的炒鸡》【新世代音乐人】",
+          "metric": "73.4万播放 135弹幕",
           "tag": "B站热榜",
-          "url": "https://www.bilibili.com/video/BV1VwkYzuEnY/"
+          "url": "https://www.bilibili.com/video/BV1nkCwzeE8W/"
         },
         {
           "rank": 8,
-          "title": "【战双帕弥什】「愿你生于明日」版本PV",
-          "metric": "62.5万播放 793弹幕",
-          "tag": "B站热榜",
-          "url": "https://www.bilibili.com/video/BV1wg1CzsEAV/"
-        },
-        {
-          "rank": 9,
           "title": "我去了趟琉球，怎么到处都是汉字啊？？",
-          "metric": "82.2万播放 4631弹幕",
+          "metric": "136万播放 5649弹幕",
           "tag": "B站热榜",
           "url": "https://www.bilibili.com/video/BV1ezkhzKECA/"
         },
         {
+          "rank": 9,
+          "title": "盯着也能被偷光？小偷到底是怎么得手的？",
+          "metric": "53.7万播放 1813弹幕",
+          "tag": "B站热榜",
+          "url": "https://www.bilibili.com/video/BV12FCMz4EsD/"
+        },
+        {
           "rank": 10,
           "title": "【独家】《灵笼:落子无悔》前瞻PV",
-          "metric": "124万播放 2万弹幕",
+          "metric": "154万播放 2.5万弹幕",
           "tag": "B站热榜",
           "url": "https://www.bilibili.com/video/BV11k1CzaEBZ/"
         },
         {
           "rank": 11,
-          "title": "【难绷世界】2：专心“架狙”的骷髅",
-          "metric": "110万播放 276弹幕",
+          "title": "《G T A : 上 海》",
+          "metric": "249万播放 1092弹幕",
           "tag": "B站热榜",
-          "url": "https://www.bilibili.com/video/BV1Nrkaz9ETQ/"
+          "url": "https://www.bilibili.com/video/BV1VwkYzuEnY/"
         },
         {
           "rank": 12,
-          "title": "盯着也能被偷光？小偷到底是怎么得手的？",
-          "metric": "17.9万播放 840弹幕",
+          "title": "#手工制作绘本 我的第四本《狼笑了》 #改编 #寓言故事 #原创绘画 #生命是什么",
+          "metric": "151万播放 1201弹幕",
           "tag": "B站热榜",
-          "url": "https://www.bilibili.com/video/BV12FCMz4EsD/"
+          "url": "https://www.bilibili.com/video/BV1GmkWz1EAQ/"
         },
         {
           "rank": 13,
-          "title": "带着2026年的AI穿越回2008，它能帮我抓到凶手吗",
-          "metric": "125万播放 1060弹幕",
+          "title": "【传奇耐熬王】🫐蓝莓耐饿王....高难度芬兰地图资源极度匮乏😱下了船生命就要开始倒计时~",
+          "metric": "83万播放 1.2万弹幕",
           "tag": "B站热榜",
-          "url": "https://www.bilibili.com/video/BV1hMkWzVEXW/"
+          "url": "https://www.bilibili.com/video/BV1QtkezgEvt/"
         },
         {
           "rank": 14,
+          "title": "我发明了足以改变FPS历史的新式双拉技巧【Y轴双拉】",
+          "metric": "71.6万播放 290弹幕",
+          "tag": "B站热榜",
+          "url": "https://www.bilibili.com/video/BV1uNkhzbEDv/"
+        },
+        {
+          "rank": 15,
+          "title": "【ZYL】挽昼，新生之结65000分/绝境库萨里库44730",
+          "metric": "33.6万播放 1047弹幕",
+          "tag": "B站热榜",
+          "url": "https://www.bilibili.com/video/BV1Y5CwzXEMk/"
+        },
+        {
+          "rank": 16,
+          "title": "印尼“刘”浪记｜01｜漂洋过海，海岛慢生活从冲浪开始",
+          "metric": "6.4万播放 3529弹幕",
+          "tag": "B站热榜",
+          "url": "https://www.bilibili.com/video/BV1PnCNzjEHE/"
+        },
+        {
+          "rank": 17,
           "title": "“当你背起母亲那一刻，就已经是你的成人礼了”",
-          "metric": "60.6万播放 1274弹幕",
+          "metric": "99.7万播放 1466弹幕",
           "tag": "B站热榜",
           "url": "https://www.bilibili.com/video/BV1NjkkzDE62/"
         },
         {
-          "rank": 15,
-          "title": "天空怎么突然变红了？！我要去囤物资了…",
-          "metric": "145万播放 1343弹幕",
-          "tag": "B站热榜",
-          "url": "https://www.bilibili.com/video/BV1NKkszeEsW/"
-        },
-        {
-          "rank": 16,
-          "title": "月入10万到卖号赌博：百万粉丝高中生张忠兴的陨落史【网络狠人123】",
-          "metric": "156万播放 2221弹幕",
-          "tag": "B站热榜",
-          "url": "https://www.bilibili.com/video/BV1PW1kzoEkj/"
-        },
-        {
-          "rank": 17,
-          "title": "怪物虽然瞎，但是它跑得快！很快！怪物：耳朵也灵。",
-          "metric": "222万播放 964弹幕",
-          "tag": "B站热榜",
-          "url": "https://www.bilibili.com/video/BV1Trksz6E3D/"
-        },
-        {
           "rank": 18,
-          "title": "灭霸这个臭校尉，打个三国杀口糊一整把（2）",
-          "metric": "160万播放 567弹幕",
+          "title": "现代犬儒主义的小浣熊",
+          "metric": "71.6万播放 188弹幕",
           "tag": "B站热榜",
-          "url": "https://www.bilibili.com/video/BV1Sjkxz1EGt/"
+          "url": "https://www.bilibili.com/video/BV1bekezKEF5/"
         },
         {
           "rank": 19,
-          "title": "《临阵突破》",
-          "metric": "127万播放 735弹幕",
+          "title": "《病因找到了系列动画》（1~9合集）【AI全民制作人】",
+          "metric": "98.4万播放 1107弹幕",
           "tag": "B站热榜",
-          "url": "https://www.bilibili.com/video/BV1qSk8zzE4U/"
+          "url": "https://www.bilibili.com/video/BV1VL1qzoEeL/"
         }
       ]
     },
     {
       "platform": "百度",
       "status": "partial",
-      "snapshot_time": "2026-12-06 13:35 CST",
+      "snapshot_time": "2026-12-06 18:35 CST",
       "source_url": "https://whatshot.top/news/baidu?view=detail",
       "items": [
         {
           "rank": 1,
-          "title": "物业是不是业主请来的“保姆”",
-          "metric": "780.8万",
-          "tag": "",
-          "url": "https://www.baidu.com/s?wd=%E7%89%A9%E4%B8%9A%E6%98%AF%E4%B8%8D%E6%98%AF%E4%B8%9A%E4%B8%BB%E8%AF%B7%E6%9D%A5%E7%9A%84%E2%80%9C%E4%BF%9D%E5%A7%86%E2%80%9D"
+          "title": "MH370搜寻公司签7000万美元对赌协议",
+          "metric": "780.9万",
+          "tag": "百度",
+          "url": "https://www.baidu.com/s?wd=MH370%E6%90%9C%E5%AF%BB%E5%85%AC%E5%8F%B8%E7%AD%BE7000%E4%B8%87%E7%BE%8E%E5%85%83%E5%AF%B9%E8%B5%8C%E5%8D%8F%E8%AE%AE"
         },
         {
           "rank": 2,
-          "title": "华裔男子被殴打致死 美国华人愤怒了",
-          "metric": "771.3万",
-          "tag": "",
-          "url": "https://www.baidu.com/s?wd=%E5%8D%8E%E8%A3%94%E7%94%B7%E5%AD%90%E8%A2%AB%E6%AE%B4%E6%89%93%E8%87%B4%E6%AD%BB%20%E7%BE%8E%E5%9B%BD%E5%8D%8E%E4%BA%BA%E6%84%A4%E6%80%92%E4%BA%86"
+          "title": "北京的雪都下白了",
+          "metric": "771.4万",
+          "tag": "百度",
+          "url": "https://www.baidu.com/s?wd=%E5%8C%97%E4%BA%AC%E7%9A%84%E9%9B%AA%E9%83%BD%E4%B8%8B%E7%99%BD%E4%BA%86"
         },
         {
           "rank": 3,
-          "title": "持续提升！“数”看中国经济活力",
+          "title": "暴雪天气如何防",
           "metric": "761.8万",
-          "tag": "",
-          "url": "https://www.baidu.com/s?wd=%E6%8C%81%E7%BB%AD%E6%8F%90%E5%8D%87%EF%BC%81%E2%80%9C%E6%95%B0%E2%80%9D%E7%9C%8B%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E6%B4%BB%E5%8A%9B"
+          "tag": "百度",
+          "url": "https://www.baidu.com/s?wd=%E6%9A%B4%E9%9B%AA%E5%A4%A9%E6%B0%94%E5%A6%82%E4%BD%95%E9%98%B2"
         },
         {
           "rank": 4,
-          "title": "在泰国失联的英语老师已找到",
+          "title": "点奶茶前方排队5266624人",
           "metric": "752.3万",
-          "tag": "",
-          "url": "https://www.baidu.com/s?wd=%E5%9C%A8%E6%B3%B0%E5%9B%BD%E5%A4%B1%E8%81%94%E7%9A%84%E8%8B%B1%E8%AF%AD%E8%80%81%E5%B8%88%E5%B7%B2%E6%89%BE%E5%88%B0"
+          "tag": "百度",
+          "url": "https://www.baidu.com/s?wd=%E7%82%B9%E5%A5%B6%E8%8C%B6%E5%89%8D%E6%96%B9%E6%8E%92%E9%98%9F5266624%E4%BA%BA"
         },
         {
           "rank": 5,
-          "title": "小学生手搓二年级语文课本",
+          "title": "京东方疑接盘全球第四大电视厂",
           "metric": "742.9万",
-          "tag": "",
-          "url": "https://www.baidu.com/s?wd=%E5%B0%8F%E5%AD%A6%E7%94%9F%E6%89%8B%E6%90%93%E4%BA%8C%E5%B9%B4%E7%BA%A7%E8%AF%AD%E6%96%87%E8%AF%BE%E6%9C%AC"
+          "tag": "百度",
+          "url": "https://www.baidu.com/s?wd=%E4%BA%AC%E4%B8%9C%E6%96%B9%E7%96%91%E6%8E%A5%E7%9B%98%E5%85%A8%E7%90%83%E7%AC%AC%E5%9B%9B%E5%A4%A7%E7%94%B5%E8%A7%86%E5%8E%82"
         },
         {
           "rank": 6,
-          "title": "1分钟了解吉坑隧道起火事故始末",
-          "metric": "733.1万",
-          "tag": "",
-          "url": "https://www.baidu.com/s?wd=1%E5%88%86%E9%92%9F%E4%BA%86%E8%A7%A3%E5%90%89%E5%9D%91%E9%9A%A7%E9%81%93%E8%B5%B7%E7%81%AB%E4%BA%8B%E6%95%85%E5%A7%8B%E6%9C%AB"
+          "title": "四川舰即将入列",
+          "metric": "733.4万",
+          "tag": "百度",
+          "url": "https://www.baidu.com/s?wd=%E5%9B%9B%E5%B7%9D%E8%88%B0%E5%8D%B3%E5%B0%86%E5%85%A5%E5%88%97"
         },
         {
           "rank": 7,
-          "title": "北京下雪",
-          "metric": "723.6万",
-          "tag": "",
-          "url": "https://www.baidu.com/s?wd=%E5%8C%97%E4%BA%AC%E4%B8%8B%E9%9B%AA"
+          "title": "美枪击案凶手被枪决 14名射手齐射",
+          "metric": "723.5万",
+          "tag": "百度",
+          "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E6%9E%AA%E5%87%BB%E6%A1%88%E5%87%B6%E6%89%8B%E8%A2%AB%E6%9E%AA%E5%86%B3%2014%E5%90%8D%E5%B0%84%E6%89%8B%E9%BD%90%E5%B0%84"
         },
         {
           "rank": 8,
-          "title": "张雪：世界冠军骑头驴也拿不了冠军",
-          "metric": "714.2万",
-          "tag": "",
-          "url": "https://www.baidu.com/s?wd=%E5%BC%A0%E9%9B%AA%EF%BC%9A%E4%B8%96%E7%95%8C%E5%86%A0%E5%86%9B%E9%AA%91%E5%A4%B4%E9%A9%B4%E4%B9%9F%E6%8B%BF%E4%B8%8D%E4%BA%86%E5%86%A0%E5%86%9B"
+          "title": "故宫限定雪景壁纸上新",
+          "metric": "713.6万",
+          "tag": "百度",
+          "url": "https://www.baidu.com/s?wd=%E6%95%85%E5%AE%AB%E9%99%90%E5%AE%9A%E9%9B%AA%E6%99%AF%E5%A3%81%E7%BA%B8%E4%B8%8A%E6%96%B0"
         },
         {
           "rank": 9,
-          "title": "揭秘“南天门计划”未来战士",
-          "metric": "704.8万",
-          "tag": "",
-          "url": "https://www.baidu.com/s?wd=%E6%8F%AD%E7%A7%98%E2%80%9C%E5%8D%97%E5%A4%A9%E9%97%A8%E8%AE%A1%E5%88%92%E2%80%9D%E6%9C%AA%E6%9D%A5%E6%88%98%E5%A3%AB"
+          "title": "长沙一水果摊主因颜值走红",
+          "metric": "704.3万",
+          "tag": "百度",
+          "url": "https://www.baidu.com/s?wd=%E9%95%BF%E6%B2%99%E4%B8%80%E6%B0%B4%E6%9E%9C%E6%91%8A%E4%B8%BB%E5%9B%A0%E9%A2%9C%E5%80%BC%E8%B5%B0%E7%BA%A2"
         },
         {
           "rank": 10,
-          "title": "山东省考难度",
-          "metric": "694.5万",
-          "tag": "",
-          "url": "https://www.baidu.com/s?wd=%E5%B1%B1%E4%B8%9C%E7%9C%81%E8%80%83%E9%9A%BE%E5%BA%A6"
+          "title": "于适在深圳大学讲骑射 现场拉弓演示",
+          "metric": "695.2万",
+          "tag": "百度",
+          "url": "https://www.baidu.com/s?wd=%E4%BA%8E%E9%80%82%E5%9C%A8%E6%B7%B1%E5%9C%B3%E5%A4%A7%E5%AD%A6%E8%AE%B2%E9%AA%91%E5%B0%84%20%E7%8E%B0%E5%9C%BA%E6%8B%89%E5%BC%93%E6%BC%94%E7%A4%BA"
         },
         {
           "rank": 11,
           "title": "“爷爷手写退货申请书”是剧本",
-          "metric": "685.1万",
-          "tag": "",
+          "metric": "685.0万",
+          "tag": "百度",
           "url": "https://www.baidu.com/s?wd=%E2%80%9C%E7%88%B7%E7%88%B7%E6%89%8B%E5%86%99%E9%80%80%E8%B4%A7%E7%94%B3%E8%AF%B7%E4%B9%A6%E2%80%9D%E6%98%AF%E5%89%A7%E6%9C%AC"
         },
         {
           "rank": 12,
-          "title": "北方迎降雪强度最强一天",
-          "metric": "675.5万",
-          "tag": "",
-          "url": "https://www.baidu.com/s?wd=%E5%8C%97%E6%96%B9%E8%BF%8E%E9%99%8D%E9%9B%AA%E5%BC%BA%E5%BA%A6%E6%9C%80%E5%BC%BA%E4%B8%80%E5%A4%A9"
+          "title": "再看周海媚到底什么原因去世",
+          "metric": "675.2万",
+          "tag": "百度",
+          "url": "https://www.baidu.com/s?wd=%E5%86%8D%E7%9C%8B%E5%91%A8%E6%B5%B7%E5%AA%9A%E5%88%B0%E5%BA%95%E4%BB%80%E4%B9%88%E5%8E%9F%E5%9B%A0%E5%8E%BB%E4%B8%96"
         },
         {
           "rank": 13,
-          "title": "42天1万5的月嫂被曝虐待婴儿",
-          "metric": "665.5万",
-          "tag": "",
-          "url": "https://www.baidu.com/s?wd=42%E5%A4%A91%E4%B8%875%E7%9A%84%E6%9C%88%E5%AB%82%E8%A2%AB%E6%9B%9D%E8%99%90%E5%BE%85%E5%A9%B4%E5%84%BF"
+          "title": "红果短剧重生穿越等入口已撤",
+          "metric": "666.6万",
+          "tag": "百度",
+          "url": "https://www.baidu.com/s?wd=%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7%E9%87%8D%E7%94%9F%E7%A9%BF%E8%B6%8A%E7%AD%89%E5%85%A5%E5%8F%A3%E5%B7%B2%E6%92%A4"
         },
         {
           "rank": 14,
-          "title": "薛之谦患疲劳性失聪 左耳几乎听不到",
-          "metric": "656.9万",
-          "tag": "",
-          "url": "https://www.baidu.com/s?wd=%E8%96%9B%E4%B9%8B%E8%B0%A6%E6%82%A3%E7%96%B2%E5%8A%B3%E6%80%A7%E5%A4%B1%E8%81%AA%20%E5%B7%A6%E8%80%B3%E5%87%A0%E4%B9%8E%E5%90%AC%E4%B8%8D%E5%88%B0"
+          "title": "27天女婴候诊插队无果夭折",
+          "metric": "656.0万",
+          "tag": "百度",
+          "url": "https://www.baidu.com/s?wd=27%E5%A4%A9%E5%A5%B3%E5%A9%B4%E5%80%99%E8%AF%8A%E6%8F%92%E9%98%9F%E6%97%A0%E6%9E%9C%E5%A4%AD%E6%8A%98"
         },
         {
           "rank": 15,
-          "title": "杨紫得知自己获奖满脸懵",
-          "metric": "646.5万",
-          "tag": "",
-          "url": "https://www.baidu.com/s?wd=%E6%9D%A8%E7%B4%AB%E5%BE%97%E7%9F%A5%E8%87%AA%E5%B7%B1%E8%8E%B7%E5%A5%96%E6%BB%A1%E8%84%B8%E6%87%B5"
+          "title": "海军陆战队版覆面系还是太权威了",
+          "metric": "646.3万",
+          "tag": "百度",
+          "url": "https://www.baidu.com/s?wd=%E6%B5%B7%E5%86%9B%E9%99%86%E6%88%98%E9%98%9F%E7%89%88%E8%A6%86%E9%9D%A2%E7%B3%BB%E8%BF%98%E6%98%AF%E5%A4%AA%E6%9D%83%E5%A8%81%E4%BA%86"
         },
         {
           "rank": 16,
-          "title": "田曦薇李一桐 零互动",
-          "metric": "637.1万",
-          "tag": "",
-          "url": "https://www.baidu.com/s?wd=%E7%94%B0%E6%9B%A6%E8%96%87%E6%9D%8E%E4%B8%80%E6%A1%90%20%E9%9B%B6%E4%BA%92%E5%8A%A8"
+          "title": "女子疗愈课上崩溃哭喊无人管",
+          "metric": "638.3万",
+          "tag": "百度",
+          "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E7%96%97%E6%84%88%E8%AF%BE%E4%B8%8A%E5%B4%A9%E6%BA%83%E5%93%AD%E5%96%8A%E6%97%A0%E4%BA%BA%E7%AE%A1"
         },
         {
           "rank": 17,
-          "title": "阿勒泰鹅毛大雪竟然是地里长的",
-          "metric": "627.6万",
-          "tag": "",
-          "url": "https://www.baidu.com/s?wd=%E9%98%BF%E5%8B%92%E6%B3%B0%E9%B9%85%E6%AF%9B%E5%A4%A7%E9%9B%AA%E7%AB%9F%E7%84%B6%E6%98%AF%E5%9C%B0%E9%87%8C%E9%95%BF%E7%9A%84"
+          "title": "福建省宁德市委书记潘国强表态",
+          "metric": "627.9万",
+          "tag": "百度",
+          "url": "https://www.baidu.com/s?wd=%E7%A6%8F%E5%BB%BA%E7%9C%81%E5%AE%81%E5%BE%B7%E5%B8%82%E5%A7%94%E4%B9%A6%E8%AE%B0%E6%BD%98%E5%9B%BD%E5%BC%BA%E8%A1%A8%E6%80%81"
         },
         {
           "rank": 18,
-          "title": "吴宜泽首登斯诺克世界第一",
-          "metric": "618.9万",
-          "tag": "",
-          "url": "https://www.baidu.com/s?wd=%E5%90%B4%E5%AE%9C%E6%B3%BD%E9%A6%96%E7%99%BB%E6%96%AF%E8%AF%BA%E5%85%8B%E4%B8%96%E7%95%8C%E7%AC%AC%E4%B8%80"
+          "title": "新华社：三连胜零失球 中国女足变了",
+          "metric": "619.0万",
+          "tag": "百度",
+          "url": "https://www.baidu.com/s?wd=%E6%96%B0%E5%8D%8E%E7%A4%BE%EF%BC%9A%E4%B8%89%E8%BF%9E%E8%83%9C%E9%9B%B6%E5%A4%B1%E7%90%83%20%E4%B8%AD%E5%9B%BD%E5%A5%B3%E8%B6%B3%E5%8F%98%E4%BA%86"
         },
         {
           "rank": 19,
-          "title": "珠海发布致全体市民的倡议书",
-          "metric": "609.3万",
-          "tag": "",
-          "url": "https://www.baidu.com/s?wd=%E7%8F%A0%E6%B5%B7%E5%8F%91%E5%B8%83%E8%87%B4%E5%85%A8%E4%BD%93%E5%B8%82%E6%B0%91%E7%9A%84%E5%80%A1%E8%AE%AE%E4%B9%A6"
+          "title": "宋雨琦虞书欣金晨现场展示峨眉武术",
+          "metric": "608.3万",
+          "tag": "百度",
+          "url": "https://www.baidu.com/s?wd=%E5%AE%8B%E9%9B%A8%E7%90%A6%E8%99%9E%E4%B9%A6%E6%AC%A3%E9%87%91%E6%99%A8%E7%8E%B0%E5%9C%BA%E5%B1%95%E7%A4%BA%E5%B3%A8%E7%9C%89%E6%AD%A6%E6%9C%AF"
         },
         {
           "rank": 20,
-          "title": "“南天门计划”新机型可原地垂直起飞",
-          "metric": "598.8万",
-          "tag": "",
-          "url": "https://www.baidu.com/s?wd=%E2%80%9C%E5%8D%97%E5%A4%A9%E9%97%A8%E8%AE%A1%E5%88%92%E2%80%9D%E6%96%B0%E6%9C%BA%E5%9E%8B%E5%8F%AF%E5%8E%9F%E5%9C%B0%E5%9E%82%E7%9B%B4%E8%B5%B7%E9%A3%9E"
+          "title": "上海“假春天”唤醒樱花桂花牡丹",
+          "metric": "598.5万",
+          "tag": "百度",
+          "url": "https://www.baidu.com/s?wd=%E4%B8%8A%E6%B5%B7%E2%80%9C%E5%81%87%E6%98%A5%E5%A4%A9%E2%80%9D%E5%94%A4%E9%86%92%E6%A8%B1%E8%8A%B1%E6%A1%82%E8%8A%B1%E7%89%A1%E4%B8%B9"
         },
         {
           "rank": 21,
-          "title": "特朗普顺走台积电金铲",
+          "title": "傅园慧：都想学？那是另外的价格",
           "metric": "590.6万",
-          "tag": "",
-          "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E9%A1%BA%E8%B5%B0%E5%8F%B0%E7%A7%AF%E7%94%B5%E9%87%91%E9%93%B2"
+          "tag": "百度",
+          "url": "https://www.baidu.com/s?wd=%E5%82%85%E5%9B%AD%E6%85%A7%EF%BC%9A%E9%83%BD%E6%83%B3%E5%AD%A6%EF%BC%9F%E9%82%A3%E6%98%AF%E5%8F%A6%E5%A4%96%E7%9A%84%E4%BB%B7%E6%A0%BC"
         },
         {
           "rank": 22,
-          "title": "纽约万人游行为遇害华人厨师讨公道",
-          "metric": "581.2万",
-          "tag": "",
-          "url": "https://www.baidu.com/s?wd=%E7%BA%BD%E7%BA%A6%E4%B8%87%E4%BA%BA%E6%B8%B8%E8%A1%8C%E4%B8%BA%E9%81%87%E5%AE%B3%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E8%AE%A8%E5%85%AC%E9%81%93"
+          "title": "男孩落地窗练书法写《赤壁赋》走红",
+          "metric": "579.5万",
+          "tag": "百度",
+          "url": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%A9%E8%90%BD%E5%9C%B0%E7%AA%97%E7%BB%83%E4%B9%A6%E6%B3%95%E5%86%99%E3%80%8A%E8%B5%A4%E5%A3%81%E8%B5%8B%E3%80%8B%E8%B5%B0%E7%BA%A2"
         },
         {
           "rank": 23,
-          "title": "国务院安委会约谈福建泉州、山西太原",
-          "metric": "571.1万",
-          "tag": "",
-          "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E5%8A%A1%E9%99%A2%E5%AE%89%E5%A7%94%E4%BC%9A%E7%BA%A6%E8%B0%88%E7%A6%8F%E5%BB%BA%E6%B3%89%E5%B7%9E%E3%80%81%E5%B1%B1%E8%A5%BF%E5%A4%AA%E5%8E%9F"
+          "title": "两巨头发声：部分密码学体系存在弱点",
+          "metric": "569.8万",
+          "tag": "百度",
+          "url": "https://www.baidu.com/s?wd=%E4%B8%A4%E5%B7%A8%E5%A4%B4%E5%8F%91%E5%A3%B0%EF%BC%9A%E9%83%A8%E5%88%86%E5%AF%86%E7%A0%81%E5%AD%A6%E4%BD%93%E7%B3%BB%E5%AD%98%E5%9C%A8%E5%BC%B1%E7%82%B9"
         },
         {
           "rank": 24,
-          "title": "腾讯为何致歉",
-          "metric": "561.7万",
-          "tag": "",
-          "url": "https://www.baidu.com/s?wd=%E8%85%BE%E8%AE%AF%E4%B8%BA%E4%BD%95%E8%87%B4%E6%AD%89"
+          "title": "永兴银楼流拍 据称由5万两白银打造",
+          "metric": "561.3万",
+          "tag": "百度",
+          "url": "https://www.baidu.com/s?wd=%E6%B0%B8%E5%85%B4%E9%93%B6%E6%A5%BC%E6%B5%81%E6%8B%8D%20%E6%8D%AE%E7%A7%B0%E7%94%B15%E4%B8%87%E4%B8%A4%E7%99%BD%E9%93%B6%E6%89%93%E9%80%A0"
         },
         {
           "rank": 25,
-          "title": "隧道事故有遇难者是分拣鲍鱼苗女工",
-          "metric": "551.6万",
-          "tag": "",
-          "url": "https://www.baidu.com/s?wd=%E9%9A%A7%E9%81%93%E4%BA%8B%E6%95%85%E6%9C%89%E9%81%87%E9%9A%BE%E8%80%85%E6%98%AF%E5%88%86%E6%8B%A3%E9%B2%8D%E9%B1%BC%E8%8B%97%E5%A5%B3%E5%B7%A5"
+          "title": "“明天大雪节气 今天还在穿短袖”",
+          "metric": "551.4万",
+          "tag": "百度",
+          "url": "https://www.baidu.com/s?wd=%E2%80%9C%E6%98%8E%E5%A4%A9%E5%A4%A7%E9%9B%AA%E8%8A%82%E6%B0%94%20%E4%BB%8A%E5%A4%A9%E8%BF%98%E5%9C%A8%E7%A9%BF%E7%9F%AD%E8%A2%96%E2%80%9D"
         },
         {
           "rank": 26,
-          "title": "张雪深夜来新工厂声音哽咽：有家了",
-          "metric": "541.0万",
-          "tag": "",
-          "url": "https://www.baidu.com/s?wd=%E5%BC%A0%E9%9B%AA%E6%B7%B1%E5%A4%9C%E6%9D%A5%E6%96%B0%E5%B7%A5%E5%8E%82%E5%A3%B0%E9%9F%B3%E5%93%BD%E5%92%BD%EF%BC%9A%E6%9C%89%E5%AE%B6%E4%BA%86"
+          "title": "蒋万安谢票致电已婚女性遭其丈夫误解",
+          "metric": "542.6万",
+          "tag": "百度",
+          "url": "https://www.baidu.com/s?wd=%E8%92%8B%E4%B8%87%E5%AE%89%E8%B0%A2%E7%A5%A8%E8%87%B4%E7%94%B5%E5%B7%B2%E5%A9%9A%E5%A5%B3%E6%80%A7%E9%81%AD%E5%85%B6%E4%B8%88%E5%A4%AB%E8%AF%AF%E8%A7%A3"
         },
         {
           "rank": 27,
-          "title": "普京深情凝视列宁格勒号入水",
-          "metric": "533.3万",
-          "tag": "",
-          "url": "https://www.baidu.com/s?wd=%E6%99%AE%E4%BA%AC%E6%B7%B1%E6%83%85%E5%87%9D%E8%A7%86%E5%88%97%E5%AE%81%E6%A0%BC%E5%8B%92%E5%8F%B7%E5%85%A5%E6%B0%B4"
+          "title": "00后研究生创业 120元1小时陪老人",
+          "metric": "533.4万",
+          "tag": "百度",
+          "url": "https://www.baidu.com/s?wd=00%E5%90%8E%E7%A0%94%E7%A9%B6%E7%94%9F%E5%88%9B%E4%B8%9A%20120%E5%85%831%E5%B0%8F%E6%97%B6%E9%99%AA%E8%80%81%E4%BA%BA"
         },
         {
           "rank": 28,
-          "title": "马航MH370今日重启搜寻",
-          "metric": "523.4万",
-          "tag": "",
-          "url": "https://www.baidu.com/s?wd=%E9%A9%AC%E8%88%AAMH370%E4%BB%8A%E6%97%A5%E9%87%8D%E5%90%AF%E6%90%9C%E5%AF%BB"
+          "title": "央视调查贵阳车检集体涨价",
+          "metric": "522.8万",
+          "tag": "百度",
+          "url": "https://www.baidu.com/s?wd=%E5%A4%AE%E8%A7%86%E8%B0%83%E6%9F%A5%E8%B4%B5%E9%98%B3%E8%BD%A6%E6%A3%80%E9%9B%86%E4%BD%93%E6%B6%A8%E4%BB%B7"
         },
         {
           "rank": 29,
-          "title": "小米首家城市旗舰店一块玻璃10万",
-          "metric": "513.0万",
-          "tag": "",
-          "url": "https://www.baidu.com/s?wd=%E5%B0%8F%E7%B1%B3%E9%A6%96%E5%AE%B6%E5%9F%8E%E5%B8%82%E6%97%97%E8%88%B0%E5%BA%97%E4%B8%80%E5%9D%97%E7%8E%BB%E7%92%8310%E4%B8%87"
+          "title": "北京下雪",
+          "metric": "514.2万",
+          "tag": "百度",
+          "url": "https://www.baidu.com/s?wd=%E5%8C%97%E4%BA%AC%E4%B8%8B%E9%9B%AA"
         },
         {
           "rank": 30,
-          "title": "搞笑配音博主“小水怪”去世",
-          "metric": "503.7万",
-          "tag": "",
-          "url": "https://www.baidu.com/s?wd=%E6%90%9E%E7%AC%91%E9%85%8D%E9%9F%B3%E5%8D%9A%E4%B8%BB%E2%80%9C%E5%B0%8F%E6%B0%B4%E6%80%AA%E2%80%9D%E5%8E%BB%E4%B8%96"
+          "title": "BLG运营被指控评内涵Bin",
+          "metric": "502.6万",
+          "tag": "百度",
+          "url": "https://www.baidu.com/s?wd=BLG%E8%BF%90%E8%90%A5%E8%A2%AB%E6%8C%87%E6%8E%A7%E8%AF%84%E5%86%85%E6%B6%B5Bin"
         },
         {
           "rank": 31,
-          "title": "安东尼奥出任U21国足主帅",
-          "metric": "494.1万",
-          "tag": "",
-          "url": "https://www.baidu.com/s?wd=%E5%AE%89%E4%B8%9C%E5%B0%BC%E5%A5%A5%E5%87%BA%E4%BB%BBU21%E5%9B%BD%E8%B6%B3%E4%B8%BB%E5%B8%85"
+          "title": "绝味拟2.64亿买下亏损“棒棒鸡”",
+          "metric": "493.3万",
+          "tag": "百度",
+          "url": "https://www.baidu.com/s?wd=%E7%BB%9D%E5%91%B3%E6%8B%9F2.64%E4%BA%BF%E4%B9%B0%E4%B8%8B%E4%BA%8F%E6%8D%9F%E2%80%9C%E6%A3%92%E6%A3%92%E9%B8%A1%E2%80%9D"
         },
         {
           "rank": 32,
-          "title": "娃哈哈下沙基地部分员工已签离职",
-          "metric": "486.0万",
-          "tag": "",
-          "url": "https://www.baidu.com/s?wd=%E5%A8%83%E5%93%88%E5%93%88%E4%B8%8B%E6%B2%99%E5%9F%BA%E5%9C%B0%E9%83%A8%E5%88%86%E5%91%98%E5%B7%A5%E5%B7%B2%E7%AD%BE%E7%A6%BB%E8%81%8C"
+          "title": "卫青墓开放首日 有游客献999朵鲜花",
+          "metric": "484.7万",
+          "tag": "百度",
+          "url": "https://www.baidu.com/s?wd=%E5%8D%AB%E9%9D%92%E5%A2%93%E5%BC%80%E6%94%BE%E9%A6%96%E6%97%A5%20%E6%9C%89%E6%B8%B8%E5%AE%A2%E7%8C%AE999%E6%9C%B5%E9%B2%9C%E8%8A%B1"
         },
         {
           "rank": 33,
-          "title": "中国航展首公开无人机饱和攻击",
-          "metric": "474.0万",
-          "tag": "",
-          "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95%E9%A6%96%E5%85%AC%E5%BC%80%E6%97%A0%E4%BA%BA%E6%9C%BA%E9%A5%B1%E5%92%8C%E6%94%BB%E5%87%BB"
+          "title": "海军官宣：万吨大驱183舰命名为珠海舰",
+          "metric": "476.5万",
+          "tag": "百度",
+          "url": "https://www.baidu.com/s?wd=%E6%B5%B7%E5%86%9B%E5%AE%98%E5%AE%A3%EF%BC%9A%E4%B8%87%E5%90%A8%E5%A4%A7%E9%A9%B1183%E8%88%B0%E5%91%BD%E5%90%8D%E4%B8%BA%E7%8F%A0%E6%B5%B7%E8%88%B0"
         },
         {
           "rank": 34,
-          "title": "网友晒童年旧照引共鸣：全是萌娃球",
-          "metric": "464.4万",
-          "tag": "",
-          "url": "https://www.baidu.com/s?wd=%E7%BD%91%E5%8F%8B%E6%99%92%E7%AB%A5%E5%B9%B4%E6%97%A7%E7%85%A7%E5%BC%95%E5%85%B1%E9%B8%A3%EF%BC%9A%E5%85%A8%E6%98%AF%E8%90%8C%E5%A8%83%E7%90%83"
+          "title": "上海 穿上短袖",
+          "metric": "464.9万",
+          "tag": "百度",
+          "url": "https://www.baidu.com/s?wd=%E4%B8%8A%E6%B5%B7%20%E7%A9%BF%E4%B8%8A%E7%9F%AD%E8%A2%96"
         },
         {
           "rank": 35,
-          "title": "美军枪决哈桑是1961年来首次执行死刑",
-          "metric": "455.8万",
-          "tag": "",
-          "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%86%9B%E6%9E%AA%E5%86%B3%E5%93%88%E6%A1%91%E6%98%AF1961%E5%B9%B4%E6%9D%A5%E9%A6%96%E6%AC%A1%E6%89%A7%E8%A1%8C%E6%AD%BB%E5%88%91"
+          "title": "殴杀华人厨师主犯或最多被拘18个月",
+          "metric": "456.0万",
+          "tag": "百度",
+          "url": "https://www.baidu.com/s?wd=%E6%AE%B4%E6%9D%80%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E4%B8%BB%E7%8A%AF%E6%88%96%E6%9C%80%E5%A4%9A%E8%A2%AB%E6%8B%9818%E4%B8%AA%E6%9C%88"
         },
         {
           "rank": 36,
-          "title": "伊朗：五艘油轮在霍尔木兹海峡爆炸",
-          "metric": "445.3万",
-          "tag": "",
-          "url": "https://www.baidu.com/s?wd=%E4%BC%8A%E6%9C%97%EF%BC%9A%E4%BA%94%E8%89%98%E6%B2%B9%E8%BD%AE%E5%9C%A8%E9%9C%8D%E5%B0%94%E6%9C%A8%E5%85%B9%E6%B5%B7%E5%B3%A1%E7%88%86%E7%82%B8"
+          "title": "211毕业生转行AI漫剧剪辑师月入8000",
+          "metric": "445.7万",
+          "tag": "百度",
+          "url": "https://www.baidu.com/s?wd=211%E6%AF%95%E4%B8%9A%E7%94%9F%E8%BD%AC%E8%A1%8CAI%E6%BC%AB%E5%89%A7%E5%89%AA%E8%BE%91%E5%B8%88%E6%9C%88%E5%85%A58000"
         },
         {
           "rank": 37,
-          "title": "吉坑隧道13年前也曾起火难救",
-          "metric": "437.1万",
-          "tag": "",
-          "url": "https://www.baidu.com/s?wd=%E5%90%89%E5%9D%91%E9%9A%A7%E9%81%9313%E5%B9%B4%E5%89%8D%E4%B9%9F%E6%9B%BE%E8%B5%B7%E7%81%AB%E9%9A%BE%E6%95%91"
+          "title": "惠英红9分42秒金蝉脱壳",
+          "metric": "437.0万",
+          "tag": "百度",
+          "url": "https://www.baidu.com/s?wd=%E6%83%A0%E8%8B%B1%E7%BA%A29%E5%88%8642%E7%A7%92%E9%87%91%E8%9D%89%E8%84%B1%E5%A3%B3"
         },
         {
           "rank": 38,
-          "title": "美航头等舱座椅故障 华人被强制让座",
-          "metric": "425.9万",
-          "tag": "",
-          "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E8%88%AA%E5%A4%B4%E7%AD%89%E8%88%B1%E5%BA%A7%E6%A4%85%E6%95%85%E9%9A%9C%20%E5%8D%8E%E4%BA%BA%E8%A2%AB%E5%BC%BA%E5%88%B6%E8%AE%A9%E5%BA%A7"
+          "title": "女孩退婚未退彩礼 反诉男方强奸",
+          "metric": "428.6万",
+          "tag": "百度",
+          "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%A9%E9%80%80%E5%A9%9A%E6%9C%AA%E9%80%80%E5%BD%A9%E7%A4%BC%20%E5%8F%8D%E8%AF%89%E7%94%B7%E6%96%B9%E5%BC%BA%E5%A5%B8"
         },
         {
           "rank": 39,
-          "title": "陈震测试特斯拉FSD白天碰护栏",
-          "metric": "418.7万",
-          "tag": "",
-          "url": "https://www.baidu.com/s?wd=%E9%99%88%E9%9C%87%E6%B5%8B%E8%AF%95%E7%89%B9%E6%96%AF%E6%8B%89FSD%E7%99%BD%E5%A4%A9%E7%A2%B0%E6%8A%A4%E6%A0%8F"
+          "title": "张雪感谢员工再飚金句",
+          "metric": "416.8万",
+          "tag": "百度",
+          "url": "https://www.baidu.com/s?wd=%E5%BC%A0%E9%9B%AA%E6%84%9F%E8%B0%A2%E5%91%98%E5%B7%A5%E5%86%8D%E9%A3%9A%E9%87%91%E5%8F%A5"
         },
         {
           "rank": 40,
-          "title": "最帅保洁大叔决定继续干保洁",
-          "metric": "406.7万",
-          "tag": "",
-          "url": "https://www.baidu.com/s?wd=%E6%9C%80%E5%B8%85%E4%BF%9D%E6%B4%81%E5%A4%A7%E5%8F%94%E5%86%B3%E5%AE%9A%E7%BB%A7%E7%BB%AD%E5%B9%B2%E4%BF%9D%E6%B4%81"
+          "title": "残荷覆雪 东方美学照进现实",
+          "metric": "408.4万",
+          "tag": "百度",
+          "url": "https://www.baidu.com/s?wd=%E6%AE%8B%E8%8D%B7%E8%A6%86%E9%9B%AA%20%E4%B8%9C%E6%96%B9%E7%BE%8E%E5%AD%A6%E7%85%A7%E8%BF%9B%E7%8E%B0%E5%AE%9E"
         },
         {
           "rank": 41,
-          "title": "AI能破解密码 存在银行的钱还安全吗",
-          "metric": "400.1万",
-          "tag": "",
-          "url": "https://www.baidu.com/s?wd=AI%E8%83%BD%E7%A0%B4%E8%A7%A3%E5%AF%86%E7%A0%81%20%E5%AD%98%E5%9C%A8%E9%93%B6%E8%A1%8C%E7%9A%84%E9%92%B1%E8%BF%98%E5%AE%89%E5%85%A8%E5%90%97"
+          "title": "唐嫣43岁生日大片",
+          "metric": "398.1万",
+          "tag": "百度",
+          "url": "https://www.baidu.com/s?wd=%E5%94%90%E5%AB%A343%E5%B2%81%E7%94%9F%E6%97%A5%E5%A4%A7%E7%89%87"
         },
         {
           "rank": 42,
-          "title": "张雪致谢再飚金句",
-          "metric": "389.0万",
-          "tag": "",
-          "url": "https://www.baidu.com/s?wd=%E5%BC%A0%E9%9B%AA%E8%87%B4%E8%B0%A2%E5%86%8D%E9%A3%9A%E9%87%91%E5%8F%A5"
+          "title": "故宫红墙白雪美如画",
+          "metric": "390.3万",
+          "tag": "百度",
+          "url": "https://www.baidu.com/s?wd=%E6%95%85%E5%AE%AB%E7%BA%A2%E5%A2%99%E7%99%BD%E9%9B%AA%E7%BE%8E%E5%A6%82%E7%94%BB"
         },
         {
           "rank": 43,
-          "title": "越剧表演艺术家尹小芳去世",
-          "metric": "380.3万",
-          "tag": "",
-          "url": "https://www.baidu.com/s?wd=%E8%B6%8A%E5%89%A7%E8%A1%A8%E6%BC%94%E8%89%BA%E6%9C%AF%E5%AE%B6%E5%B0%B9%E5%B0%8F%E8%8A%B3%E5%8E%BB%E4%B8%96"
+          "title": "“梁杰财就是我们”",
+          "metric": "379.1万",
+          "tag": "百度",
+          "url": "https://www.baidu.com/s?wd=%E2%80%9C%E6%A2%81%E6%9D%B0%E8%B4%A2%E5%B0%B1%E6%98%AF%E6%88%91%E4%BB%AC%E2%80%9D"
         },
         {
           "rank": 44,
-          "title": "快递茶叶罐藏金条被警方拦截",
-          "metric": "371.8万",
-          "tag": "",
-          "url": "https://www.baidu.com/s?wd=%E5%BF%AB%E9%80%92%E8%8C%B6%E5%8F%B6%E7%BD%90%E8%97%8F%E9%87%91%E6%9D%A1%E8%A2%AB%E8%AD%A6%E6%96%B9%E6%8B%A6%E6%88%AA"
+          "title": "战鹰：全场动作必须跟我整齐划一",
+          "metric": "371.2万",
+          "tag": "百度",
+          "url": "https://www.baidu.com/s?wd=%E6%88%98%E9%B9%B0%EF%BC%9A%E5%85%A8%E5%9C%BA%E5%8A%A8%E4%BD%9C%E5%BF%85%E9%A1%BB%E8%B7%9F%E6%88%91%E6%95%B4%E9%BD%90%E5%88%92%E4%B8%80"
         },
         {
           "rank": 45,
-          "title": "孕妇婴幼儿要少碰购物小票",
-          "metric": "360.4万",
-          "tag": "",
-          "url": "https://www.baidu.com/s?wd=%E5%AD%95%E5%A6%87%E5%A9%B4%E5%B9%BC%E5%84%BF%E8%A6%81%E5%B0%91%E7%A2%B0%E8%B4%AD%E7%89%A9%E5%B0%8F%E7%A5%A8"
+          "title": "各类水果怎么切",
+          "metric": "360.1万",
+          "tag": "百度",
+          "url": "https://www.baidu.com/s?wd=%E5%90%84%E7%B1%BB%E6%B0%B4%E6%9E%9C%E6%80%8E%E4%B9%88%E5%88%87"
         },
         {
           "rank": 46,
-          "title": "月球正面背面月壤同框亮相中国航展",
-          "metric": "350.7万",
-          "tag": "",
-          "url": "https://www.baidu.com/s?wd=%E6%9C%88%E7%90%83%E6%AD%A3%E9%9D%A2%E8%83%8C%E9%9D%A2%E6%9C%88%E5%A3%A4%E5%90%8C%E6%A1%86%E4%BA%AE%E7%9B%B8%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95"
+          "title": "普京深情凝视列宁格勒号入水",
+          "metric": "350.3万",
+          "tag": "百度",
+          "url": "https://www.baidu.com/s?wd=%E6%99%AE%E4%BA%AC%E6%B7%B1%E6%83%85%E5%87%9D%E8%A7%86%E5%88%97%E5%AE%81%E6%A0%BC%E5%8B%92%E5%8F%B7%E5%85%A5%E6%B0%B4"
         },
         {
           "rank": 47,
-          "title": "俄功勋飞行员抵珠海：这次不开飞机",
-          "metric": "340.6万",
-          "tag": "",
-          "url": "https://www.baidu.com/s?wd=%E4%BF%84%E5%8A%9F%E5%8B%8B%E9%A3%9E%E8%A1%8C%E5%91%98%E6%8A%B5%E7%8F%A0%E6%B5%B7%EF%BC%9A%E8%BF%99%E6%AC%A1%E4%B8%8D%E5%BC%80%E9%A3%9E%E6%9C%BA"
+          "title": "“手搓”羽绒服图什么",
+          "metric": "341.7万",
+          "tag": "百度",
+          "url": "https://www.baidu.com/s?wd=%E2%80%9C%E6%89%8B%E6%90%93%E2%80%9D%E7%BE%BD%E7%BB%92%E6%9C%8D%E5%9B%BE%E4%BB%80%E4%B9%88"
         },
         {
           "rank": 48,
-          "title": "马斯克为遇袭身亡华人厨师发声",
-          "metric": "332.6万",
-          "tag": "",
-          "url": "https://www.baidu.com/s?wd=%E9%A9%AC%E6%96%AF%E5%85%8B%E4%B8%BA%E9%81%87%E8%A2%AD%E8%BA%AB%E4%BA%A1%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E5%8F%91%E5%A3%B0"
+          "title": "陈妍希晒陈星星时装首秀照片",
+          "metric": "330.0万",
+          "tag": "百度",
+          "url": "https://www.baidu.com/s?wd=%E9%99%88%E5%A6%8D%E5%B8%8C%E6%99%92%E9%99%88%E6%98%9F%E6%98%9F%E6%97%B6%E8%A3%85%E9%A6%96%E7%A7%80%E7%85%A7%E7%89%87"
         },
         {
           "rank": 49,
-          "title": "《情深深雨濛濛》梦萍扮演者近况",
-          "metric": "322.1万",
-          "tag": "",
-          "url": "https://www.baidu.com/s?wd=%E3%80%8A%E6%83%85%E6%B7%B1%E6%B7%B1%E9%9B%A8%E6%BF%9B%E6%BF%9B%E3%80%8B%E6%A2%A6%E8%90%8D%E6%89%AE%E6%BC%94%E8%80%85%E8%BF%91%E5%86%B5"
+          "title": "吴宜泽：世锦赛冠军、世界第一我都有了",
+          "metric": "320.9万",
+          "tag": "百度",
+          "url": "https://www.baidu.com/s?wd=%E5%90%B4%E5%AE%9C%E6%B3%BD%EF%BC%9A%E4%B8%96%E9%94%A6%E8%B5%9B%E5%86%A0%E5%86%9B%E3%80%81%E4%B8%96%E7%95%8C%E7%AC%AC%E4%B8%80%E6%88%91%E9%83%BD%E6%9C%89%E4%BA%86"
         },
         {
           "rank": 50,
-          "title": "货车遗落带钢筋木板砸穿后车玻璃",
-          "metric": "314.2万",
-          "tag": "",
-          "url": "https://www.baidu.com/s?wd=%E8%B4%A7%E8%BD%A6%E9%81%97%E8%90%BD%E5%B8%A6%E9%92%A2%E7%AD%8B%E6%9C%A8%E6%9D%BF%E7%A0%B8%E7%A9%BF%E5%90%8E%E8%BD%A6%E7%8E%BB%E7%92%83"
+          "title": "男子不堪噪音用震楼器被罚款",
+          "metric": "313.3万",
+          "tag": "百度",
+          "url": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E4%B8%8D%E5%A0%AA%E5%99%AA%E9%9F%B3%E7%94%A8%E9%9C%87%E6%A5%BC%E5%99%A8%E8%A2%AB%E7%BD%9A%E6%AC%BE"
         }
       ]
     },
     {
       "platform": "今日头条",
       "status": "partial",
-      "snapshot_time": "2026-12-06 13:35 CST",
+      "snapshot_time": "2026-12-06 18:35 CST",
       "source_url": "https://www.toutiao.com/hot-event/hot-board/?origin=toutiao_pc",
       "items": [
         {
           "rank": 1,
           "title": "纽约万人游行为遇害华人厨师讨公道",
-          "metric": "81569017",
+          "metric": "60896521",
           "tag": "头条·热",
-          "url": "https://www.toutiao.com/trending/7716008774779162122"
+          "url": "https://www.toutiao.com/trending/7716008774779162122/"
         },
         {
           "rank": 2,
-          "title": "宁德市委书记：尽快查清事故直接原因",
-          "metric": "73806699",
+          "title": "男子腹痛进ICU体内抽出黑色液体",
+          "metric": "55101451",
           "tag": "头条·热",
-          "url": "https://www.toutiao.com/trending/7715992730761839130"
+          "url": "https://www.toutiao.com/trending/7712637563392999986/"
         },
         {
           "rank": 3,
-          "title": "多角度感知中国活力",
-          "metric": "66783063",
-          "tag": "头条",
-          "url": "https://www.toutiao.com/article/7715891650739880491"
+          "title": "外媒关注中国航空航天技术进步",
+          "metric": "49857854",
+          "tag": "头条·热",
+          "url": "https://www.toutiao.com/trending/7716085699178434058/"
         },
         {
           "rank": 4,
-          "title": "北京下雪了",
-          "metric": "60427814",
-          "tag": "头条",
-          "url": "https://webcast-open.douyin.com/open/media_live/832690370584"
+          "title": "《我不是药神》原型陆勇明年1月停药",
+          "metric": "45113252",
+          "tag": "头条·热",
+          "url": "https://www.toutiao.com/trending/7715791389958799398/"
         },
         {
           "rank": 5,
-          "title": "律师：隧道事故客车司机逃离或涉重罪",
-          "metric": "54677347",
+          "title": "吴宜泽首登斯诺克世界第一",
+          "metric": "40820158",
           "tag": "头条·热",
-          "url": "https://www.toutiao.com/trending/7715759335108444682"
+          "url": "https://www.toutiao.com/trending/7715966990053019172/"
         },
         {
           "rank": 6,
-          "title": "普京深情凝视列宁格勒号入水",
-          "metric": "49474110",
-          "tag": "头条",
-          "url": "https://www.toutiao.com/trending/7715839805707288630"
+          "title": "36岁满头白发母亲坟前看望去世孩子",
+          "metric": "36935607",
+          "tag": "头条·热",
+          "url": "https://www.toutiao.com/trending/7715571905038795302/"
         },
         {
           "rank": 7,
-          "title": "《我不是药神》原型陆勇明年1月停药",
-          "metric": "44766026",
-          "tag": "头条",
-          "url": "https://www.toutiao.com/trending/7715791389958799398"
+          "title": "马航MH370今日重启搜寻",
+          "metric": "33420719",
+          "tag": "头条·热",
+          "url": "https://www.toutiao.com/trending/7711311140384621065/"
         },
         {
           "rank": 8,
-          "title": "马航MH370今日重启搜寻",
-          "metric": "40505975",
-          "tag": "头条",
-          "url": "https://www.toutiao.com/trending/7711311140384621065"
+          "title": "特朗普回应美误打自家战机传闻",
+          "metric": "30240317",
+          "tag": "头条·热",
+          "url": "https://www.toutiao.com/trending/7715736852757643827/"
         },
         {
           "rank": 9,
-          "title": "吴宜泽首登斯诺克世界第一",
-          "metric": "36651322",
+          "title": "人民日报：静音车厢不应有掼蛋喧闹",
+          "metric": "27362570",
           "tag": "头条·热",
-          "url": "https://www.toutiao.com/trending/7715966990053019172"
+          "url": "https://www.toutiao.com/trending/7715704817808884250/"
         },
         {
           "rank": 10,
-          "title": "美媒：初步迹象显示美军误击己方F-16",
-          "metric": "33163487",
-          "tag": "头条",
-          "url": "https://www.toutiao.com/trending/7715977285970919987"
+          "title": "火箭军某部4位一级军士长光荣退休",
+          "metric": "24758677",
+          "tag": "头条·热",
+          "url": "https://www.toutiao.com/trending/7714671156468417062/"
         },
         {
           "rank": 11,
-          "title": "拆解关于流感疫苗的常见谣言",
-          "metric": "30007564",
-          "tag": "头条·辟谣",
-          "url": "https://www.toutiao.com/trending/7715340145481990185"
+          "title": "宁德市委书记：尽快查清事故直接原因",
+          "metric": "22402578",
+          "tag": "头条·热",
+          "url": "https://www.toutiao.com/trending/7715992730761839130/"
         },
         {
           "rank": 12,
-          "title": "比特币大跌黄金暴涨背后推手是谁",
-          "metric": "27151967",
-          "tag": "头条·新",
-          "url": "https://www.toutiao.com/trending/7716029528484613641"
+          "title": "大连警方辟谣老人遭男子呵斥殴打",
+          "metric": "20270691",
+          "tag": "头条·热",
+          "url": "https://www.toutiao.com/trending/7715724496363274802/"
         },
         {
           "rank": 13,
-          "title": "尖叫之夜内场黄景瑜沈腾聊嗨了",
-          "metric": "24568116",
-          "tag": "头条",
-          "url": "https://www.toutiao.com/trending/7715778623898173483"
+          "title": "宁波一高中生跑出世界冠军",
+          "metric": "18341679",
+          "tag": "头条·热",
+          "url": "https://www.toutiao.com/trending/7715846772182778395/"
         },
         {
           "rank": 14,
-          "title": "赵传在鸿蒙星光盛典上唱响经典老歌",
-          "metric": "22230150",
-          "tag": "头条",
-          "url": "https://www.toutiao.com/trending/7715817847058039323"
+          "title": "明日将迎大雪节气",
+          "metric": "16596238",
+          "tag": "头条·热",
+          "url": "https://www.toutiao.com/trending/7715884965003510322/"
         },
         {
           "rank": 15,
-          "title": "张雪狂夸海澜集团董事长",
-          "metric": "20114672",
-          "tag": "头条·新",
-          "url": "https://www.toutiao.com/trending/7716018916758274611"
+          "title": "未来房价还会不会涨",
+          "metric": "15016897",
+          "tag": "头条·热",
+          "url": "https://www.toutiao.com/trending/7715991966437084722/"
         },
         {
           "rank": 16,
-          "title": "宁波一高中生跑出世界冠军",
-          "metric": "18200508",
-          "tag": "头条·新",
-          "url": "https://www.toutiao.com/trending/7715846772182778395"
+          "title": "宝来与CC为何倒在同一个月",
+          "metric": "13587850",
+          "tag": "头条·热",
+          "url": "https://www.toutiao.com/trending/7715839861382450729/"
         },
         {
           "rank": 17,
-          "title": "火箭军某部4位一级军士长光荣退休",
-          "metric": "16468500",
-          "tag": "头条",
-          "url": "https://www.toutiao.com/trending/7714671156468417062"
+          "title": "美媒：美军误击己方F-16",
+          "metric": "12294795",
+          "tag": "头条·热",
+          "url": "https://www.toutiao.com/trending/7715977285970919987/"
         },
         {
           "rank": 18,
-          "title": "麻阳县委书记回应甩头哥商标被抢注",
-          "metric": "14901315",
-          "tag": "头条",
-          "url": "https://www.toutiao.com/trending/7715575557928321033"
+          "title": "“未来战士”来中国航展了",
+          "metric": "11124791",
+          "tag": "头条·热",
+          "url": "https://www.toutiao.com/trending/7715997705188786715/"
         },
         {
           "rank": 19,
-          "title": "国内成品油价格或迎上调",
-          "metric": "13483267",
-          "tag": "头条",
-          "url": "https://www.toutiao.com/trending/7715782722913026610"
+          "title": "普京深情凝视列宁格勒号入水",
+          "metric": "10066127",
+          "tag": "头条·热",
+          "url": "https://www.toutiao.com/trending/7715839805707288630/"
         },
         {
           "rank": 20,
-          "title": "明日将迎大雪节气",
-          "metric": "12200165",
-          "tag": "头条",
-          "url": "https://www.toutiao.com/trending/7715884965003510322"
+          "title": "尖叫之夜内场黄景瑜沈腾聊嗨了",
+          "metric": "9108208",
+          "tag": "头条·热",
+          "url": "https://www.toutiao.com/trending/7715778623898173483/"
         },
         {
           "rank": 21,
-          "title": "“未来战士”来中国航展了",
-          "metric": "11039166",
-          "tag": "头条·新",
-          "url": "https://www.toutiao.com/trending/7715997705188786715"
+          "title": "国内成品油价格或迎上调",
+          "metric": "8241447",
+          "tag": "头条·热",
+          "url": "https://www.toutiao.com/trending/7715782722913026610/"
         },
         {
           "rank": 22,
-          "title": "英伟达GPU价格首次环比下跌有何影响",
-          "metric": "9988650",
-          "tag": "头条·新",
-          "url": "https://www.toutiao.com/trending/7715981865455141426"
+          "title": "北京发布暴雪蓝色预警",
+          "metric": "7457170",
+          "tag": "头条·热",
+          "url": "https://www.toutiao.com/trending/7715297153396113451/"
         },
         {
           "rank": 23,
-          "title": "特朗普回应美误打自家战机传闻",
-          "metric": "9038104",
-          "tag": "头条·新",
-          "url": "https://www.toutiao.com/trending/7715736852757643827"
+          "title": "蒋万安谢票致电已婚女性遭其丈夫误解",
+          "metric": "6747526",
+          "tag": "头条·热",
+          "url": "https://www.toutiao.com/trending/7716006551529816614/"
         },
         {
           "rank": 24,
-          "title": "南方冬天30度是怎么形成的",
-          "metric": "8178015",
-          "tag": "头条·新",
-          "url": "https://www.toutiao.com/trending/7715770848296046116"
+          "title": "我国千架级反无人机攻防演练首次公开",
+          "metric": "6105414",
+          "tag": "头条·热",
+          "url": "https://www.toutiao.com/trending/7715983745321140786/"
         },
         {
           "rank": 25,
-          "title": "丁常琴首战深马夺冠",
-          "metric": "7399774",
-          "tag": "头条",
-          "url": "https://www.toutiao.com/trending/7715989661470687753"
+          "title": "王楚钦：中国队永远是最强的",
+          "metric": "5524407",
+          "tag": "头条·热",
+          "url": "https://www.toutiao.com/trending/7715806782907662345/"
         },
         {
           "rank": 26,
-          "title": "蒋万安谢票致电已婚女性遭其丈夫误解",
-          "metric": "6695592",
-          "tag": "头条·新",
-          "url": "https://www.toutiao.com/trending/7716006551529816614"
+          "title": "伊称五艘油轮在霍尔木兹海峡以东爆炸",
+          "metric": "4998690",
+          "tag": "头条·热",
+          "url": "https://www.toutiao.com/trending/7715118449147559990/"
         },
         {
           "rank": 27,
-          "title": "我国千架级反无人机攻防演练首次公开",
-          "metric": "6058422",
-          "tag": "头条·新",
-          "url": "https://www.toutiao.com/trending/7715983745321140786"
+          "title": "马斯克骂汉密尔顿伪君子",
+          "metric": "4523002",
+          "tag": "头条·热",
+          "url": "https://www.toutiao.com/trending/7715842502367903770/"
         },
         {
           "rank": 28,
-          "title": "深圳交警全力护航深马",
-          "metric": "5481887",
-          "tag": "头条",
-          "url": "https://www.toutiao.com/trending/7715428277385478682"
+          "title": "胡歌亮相爱奇艺尖叫大会",
+          "metric": "4092581",
+          "tag": "头条·热",
+          "url": "https://www.toutiao.com/trending/7715496675297559066/"
         },
         {
           "rank": 29,
-          "title": "王鸿薇：国民党不能被民进党牵制",
-          "metric": "4960217",
-          "tag": "头条",
-          "url": "https://www.toutiao.com/trending/7715772392769307146"
+          "title": "隧道起火如何科学自救",
+          "metric": "3703121",
+          "tag": "头条·热",
+          "url": "https://www.toutiao.com/trending/7715347508913983030/"
         },
         {
           "rank": 30,
-          "title": "未来房价还会不会涨",
-          "metric": "4488190",
-          "tag": "头条",
-          "url": "https://www.toutiao.com/trending/7715991966437084722"
+          "title": "南天门计划一战机可原地垂直起飞",
+          "metric": "3350722",
+          "tag": "头条·热",
+          "url": "https://www.toutiao.com/trending/7715749824766902811/"
         },
         {
           "rank": 31,
-          "title": "特斯拉无人驾驶出租车亮相郑州",
-          "metric": "4061082",
-          "tag": "头条·新",
-          "url": "https://www.toutiao.com/trending/7715707927969301043"
+          "title": "美国节目吐槽中美AI差距",
+          "metric": "3031859",
+          "tag": "头条·热",
+          "url": "https://www.toutiao.com/trending/7715073010281087497/"
         },
         {
           "rank": 32,
-          "title": "张雪机车两款厂队同款赛车发售",
-          "metric": "3674619",
-          "tag": "头条·新",
-          "url": "https://www.toutiao.com/trending/7716030909477683762"
+          "title": "为什么加息挡不住日元汇率暴跌",
+          "metric": "2743339",
+          "tag": "头条·热",
+          "url": "https://www.toutiao.com/trending/7715956232757972543/"
         },
         {
           "rank": 33,
-          "title": "国务院安委会挂牌督办26死隧道事故",
-          "metric": "3324932",
+          "title": "沈腾尖叫之夜落座就剥糖吃",
+          "metric": "2482276",
           "tag": "头条·热",
-          "url": "https://www.toutiao.com/trending/7715698554051759652"
+          "url": "https://www.toutiao.com/trending/7715786057736520230/"
         },
         {
           "rank": 34,
-          "title": "国际足联主席将现场观战足协杯决赛",
-          "metric": "3008523",
-          "tag": "头条",
-          "url": "https://www.toutiao.com/trending/7716022868954317338"
+          "title": "专家解释新疆阿勒泰鹅毛大雪成因",
+          "metric": "2246056",
+          "tag": "头条·热",
+          "url": "https://www.toutiao.com/trending/7712680848400138790/"
         },
         {
           "rank": 35,
-          "title": "宝来与CC为何倒在同一个月",
-          "metric": "2722224",
-          "tag": "头条",
-          "url": "https://www.toutiao.com/trending/7715839861382450729"
+          "title": "俄白发表联合声明宣布对北约立场",
+          "metric": "2032316",
+          "tag": "头条·热",
+          "url": "https://www.toutiao.com/trending/7715765441000325683/"
         },
         {
           "rank": 36,
-          "title": "香港13名公职人员涉集体偷懒被拘捕",
-          "metric": "2463170",
-          "tag": "头条",
-          "url": "https://www.toutiao.com/trending/7715626222889959963"
+          "title": "上海多种植物反季开花",
+          "metric": "1838915",
+          "tag": "头条·热",
+          "url": "https://www.toutiao.com/trending/7715771965210313243/"
         },
         {
           "rank": 37,
-          "title": "证监会严打内幕交易老鼠仓有何影响",
-          "metric": "2228769",
-          "tag": "头条",
-          "url": "https://www.toutiao.com/trending/7716021261356240420"
+          "title": "国产9000公斤级涡扇发动机亮相航展",
+          "metric": "1663919",
+          "tag": "头条·热",
+          "url": "https://www.toutiao.com/trending/7715621950538252838/"
         },
         {
           "rank": 38,
-          "title": "沈腾尖叫之夜落座就剥糖吃",
-          "metric": "2016673",
-          "tag": "头条",
-          "url": "https://www.toutiao.com/trending/7715786057736520230"
+          "title": "南方近500站打破12月高温纪录",
+          "metric": "1505576",
+          "tag": "头条·热",
+          "url": "https://www.toutiao.com/trending/7715845651807866387/"
         },
         {
           "rank": 39,
-          "title": "南天门计划一战机可原地垂直起飞",
-          "metric": "1824761",
-          "tag": "头条",
-          "url": "https://www.toutiao.com/trending/7715749824766902811"
+          "title": "赵传在鸿蒙星光盛典上唱响经典老歌",
+          "metric": "1362302",
+          "tag": "头条·热",
+          "url": "https://www.toutiao.com/trending/7715817847058039323/"
         },
         {
           "rank": 40,
-          "title": "隧道起火如何科学自救",
-          "metric": "1651112",
+          "title": "美官员称弹药缺口需耗资450亿美元",
+          "metric": "1232661",
           "tag": "头条·热",
-          "url": "https://www.toutiao.com/trending/7715347508913983030"
+          "url": "https://www.toutiao.com/trending/7715990130112643611/"
         },
         {
           "rank": 41,
-          "title": "成毅尖叫之夜开毯",
-          "metric": "1493988",
-          "tag": "头条",
-          "url": "https://www.toutiao.com/trending/7715729138074173961"
+          "title": "400公里时速高铁的经济账",
+          "metric": "1115358",
+          "tag": "头条·热",
+          "url": "https://www.toutiao.com/trending/7715824222089514505/"
         },
         {
           "rank": 42,
-          "title": "山东枣庄翼云机场正式建成通航",
-          "metric": "1351816",
-          "tag": "头条",
-          "url": "https://www.toutiao.com/trending/7714919454450188339"
+          "title": "国际足联主席将现场观战足协杯决赛",
+          "metric": "1009218",
+          "tag": "头条·热",
+          "url": "https://www.toutiao.com/trending/7716022868954317338/"
         },
         {
           "rank": 43,
-          "title": "詹姆斯现场观战二儿子比赛",
-          "metric": "1223174",
-          "tag": "头条",
-          "url": "https://www.toutiao.com/trending/7715875119156134427"
+          "title": "快递茶叶罐藏金条被警方拦截",
+          "metric": "913178",
+          "tag": "头条·热",
+          "url": "https://www.toutiao.com/trending/7715720006935822857/"
         },
         {
           "rank": 44,
-          "title": "李乃文录制小助理综艺玩开心了",
-          "metric": "1106774",
-          "tag": "头条·新",
-          "url": "https://www.toutiao.com/trending/7716009738073047578"
+          "title": "《逐玉》尖叫之夜获年度剧王",
+          "metric": "826278",
+          "tag": "头条·热",
+          "url": "https://www.toutiao.com/trending/7715318428169978377/"
         },
         {
           "rank": 45,
-          "title": "北京发布暴雪蓝色预警",
-          "metric": "1001450",
-          "tag": "头条",
-          "url": "https://www.toutiao.com/trending/7715297153396113451"
+          "title": "巴菲特低调下葬家乡墓园",
+          "metric": "747647",
+          "tag": "头条·热",
+          "url": "https://www.toutiao.com/trending/7715806620464022066/"
         },
         {
           "rank": 46,
-          "title": "警惕AI巨头的破坏式创收",
-          "metric": "906149",
-          "tag": "头条·新",
-          "url": "https://www.toutiao.com/trending/7716049007033716287"
+          "title": "我国为何研发单发隐身战斗机",
+          "metric": "676499",
+          "tag": "头条·热",
+          "url": "https://www.toutiao.com/trending/7715861382696013375/"
         },
         {
           "rank": 47,
-          "title": "美联储会成为压垮科技股的稻草吗",
-          "metric": "819918",
-          "tag": "头条",
-          "url": "https://www.toutiao.com/trending/7716014716488781354"
+          "title": "大雾暴雪寒潮强对流四预警齐发",
+          "metric": "612121",
+          "tag": "头条·热",
+          "url": "https://www.toutiao.com/trending/7715954234710065714/"
         },
         {
           "rank": 48,
-          "title": "南方近500站打破12月高温纪录",
-          "metric": "741892",
-          "tag": "头条",
-          "url": "https://www.toutiao.com/trending/7715845651807866387"
+          "title": "轰6K来航展盖上花棉袄",
+          "metric": "553870",
+          "tag": "头条·热",
+          "url": "https://www.toutiao.com/trending/7714960774669533247/"
         },
         {
           "rank": 49,
-          "title": "次仁措姆夺上马国内女子组冠军",
-          "metric": "607410",
-          "tag": "头条·新",
-          "url": "https://www.toutiao.com/trending/7715999878485361162"
+          "title": "小伙吃一次槟榔最终确诊口腔癌",
+          "metric": "501162",
+          "tag": "头条·热",
+          "url": "https://www.toutiao.com/trending/7715781496446943273/"
         },
         {
           "rank": 50,
-          "title": "起床后跟着骨科医生练3个动作",
-          "metric": "549607",
-          "tag": "头条",
-          "url": "https://www.toutiao.com/trending/7715982638586380809"
+          "title": "沈腾尖叫之夜分配任务笑点炸裂",
+          "metric": "453471",
+          "tag": "头条·热",
+          "url": "https://www.toutiao.com/trending/7715790598266995250/"
         }
       ]
     },
     {
       "platform": "快手",
       "status": "partial",
-      "snapshot_time": "2026-12-06 13:35 CST",
+      "snapshot_time": "2026-12-06 18:35 CST",
       "source_url": "https://whatshot.top/news/kuaishou?view=detail",
       "items": [
         {
           "rank": 1,
-          "title": "人民的苹果映照为民初心",
+          "title": "人民文艺为人民",
           "metric": "未显示",
-          "tag": "",
-          "url": "https://www.kuaishou.com/short-video/3xptj8jkj8f7tqu"
+          "tag": "快手",
+          "url": "https://www.kuaishou.com/short-video/3xv2kxhjswmic74"
         },
         {
           "rank": 2,
           "title": "马航MH370今日重启搜寻",
-          "metric": "1066.7万",
-          "tag": "",
+          "metric": "1336.5万",
+          "tag": "快手",
           "url": "https://www.kuaishou.com/short-video/3xnvtxx5zyziacm"
         },
         {
           "rank": 3,
           "title": "北京下雪啦",
-          "metric": "1066.2万",
-          "tag": "",
-          "url": "https://www.kuaishou.com/short-video/3xfpfsekavquw64"
+          "metric": "1265.5万",
+          "tag": "快手",
+          "url": "https://www.kuaishou.com/short-video/3xiavy53gmkbxgm"
         },
         {
           "rank": 4,
-          "title": "我国知识产权产品投资逆势上涨",
-          "metric": "1065.9万",
-          "tag": "",
-          "url": "https://www.kuaishou.com/short-video/3x8u474642h2fba"
+          "title": "我们的三十年蓝天传奇",
+          "metric": "1192.2万",
+          "tag": "快手",
+          "url": "https://www.kuaishou.com/short-video/3xytd99sec2azf4"
         },
         {
           "rank": 5,
-          "title": "五哈特别篇开播",
-          "metric": "1065.8万",
-          "tag": "",
-          "url": "https://www.kuaishou.com/short-video/3x8z83fj7vaqan4"
+          "title": "哈尔滨冰雪造型拍起来",
+          "metric": "1118.8万",
+          "tag": "快手",
+          "url": "https://www.kuaishou.com/short-video/3xeccykjripsq86"
         },
         {
           "rank": 6,
-          "title": "纽约华人厨师遭围殴致死引游行",
-          "metric": "1065.7万",
-          "tag": "",
-          "url": "https://www.kuaishou.com/short-video/3x8rrkgwzf3uzwy"
+          "title": "上海海港vs云南玉昆",
+          "metric": "1074.8万",
+          "tag": "快手",
+          "url": "https://www.kuaishou.com/short-video/3xhfgsrkagxyess"
         },
         {
           "rank": 7,
-          "title": "白鹿 王冠反戴女王时代",
-          "metric": "1021.4万",
-          "tag": "",
-          "url": "https://www.kuaishou.com/short-video/3x9462ksrpb9z62"
+          "title": "海警驱离日非法进入我领海船只",
+          "metric": "1052.4万",
+          "tag": "快手",
+          "url": "https://www.kuaishou.com/short-video/3x8xsj8f639wmjm"
         },
         {
           "rank": 8,
-          "title": "男子理发后女友表情绝望",
-          "metric": "1010.5万",
-          "tag": "",
-          "url": "https://www.kuaishou.com/short-video/3xrr45ed2i7x8qu"
+          "title": "雪雪雪雪老铁雪雪雪雪",
+          "metric": "1030.6万",
+          "tag": "快手",
+          "url": "https://www.kuaishou.com/short-video/3xd2k4g34wipdgi"
         },
         {
           "rank": 9,
-          "title": "山东省考强度有点高",
-          "metric": "1005.0万",
-          "tag": "",
-          "url": "https://www.kuaishou.com/short-video/3xjk6hx8ajq9hfm"
+          "title": "男子理发后女友表情绝望",
+          "metric": "1020.4万",
+          "tag": "快手",
+          "url": "https://www.kuaishou.com/short-video/3xrr45ed2i7x8qu"
         },
         {
           "rank": 10,
-          "title": "百万粉丝博主小水怪离世",
-          "metric": "999.5万",
-          "tag": "",
-          "url": "https://www.kuaishou.com/short-video/3xcuj68jrrcqfe6"
+          "title": "珠海舰 珠海见",
+          "metric": "1010.2万",
+          "tag": "快手",
+          "url": "https://www.kuaishou.com/short-video/3xsdbpnpzwfkarw"
         },
         {
           "rank": 11,
-          "title": "国务院安委会办公室约谈泉州太原",
-          "metric": "997.0万",
-          "tag": "",
-          "url": "https://www.kuaishou.com/short-video/3xb94597qkr324u"
+          "title": "贵州一煤矿4个探头3个被做手脚",
+          "metric": "1007.8万",
+          "tag": "快手",
+          "url": "https://www.kuaishou.com/short-video/3xbf3xvjz2kfnni"
         },
         {
           "rank": 12,
-          "title": "陈赫家迎来了最吵的一天",
-          "metric": "994.4万",
-          "tag": "",
-          "url": "https://www.kuaishou.com/short-video/3xqrdya6qyd9kri"
+          "title": "殴杀华人厨师主犯最高或拘18个月",
+          "metric": "1005.1万",
+          "tag": "快手",
+          "url": "https://www.kuaishou.com/short-video/3xpt7wxkt45gvtg"
         },
         {
           "rank": 13,
-          "title": "南方降温超20℃",
-          "metric": "991.9万",
-          "tag": "",
-          "url": "https://www.kuaishou.com/short-video/3xcj4r4vfdc78us"
+          "title": "李在明夫妇入住青瓦台",
+          "metric": "1002.4万",
+          "tag": "快手",
+          "url": "https://www.kuaishou.com/short-video/3xkcf9z8hqbu2pq"
         },
         {
           "rank": 14,
-          "title": "C罗父子现身UFC沙特站",
-          "metric": "988.9万",
-          "tag": "",
-          "url": "https://www.kuaishou.com/short-video/3xz5ntg89ca2hf4"
+          "title": "一下雪北京就成了北平",
+          "metric": "1000.1万",
+          "tag": "快手",
+          "url": "https://www.kuaishou.com/short-video/3x7stfn89uamf6q"
         },
         {
           "rank": 15,
-          "title": "央视起底神秘疗愈师套路",
-          "metric": "986.6万",
-          "tag": "",
-          "url": "https://www.kuaishou.com/short-video/3xnp5t4mdeibqr2"
+          "title": "今晚8点国乒决战日本",
+          "metric": "997.3万",
+          "tag": "快手",
+          "url": "https://www.kuaishou.com/short-video/3xbghqqvjahucvk"
         },
         {
           "rank": 16,
-          "title": "上海文印店老板回应甲亢哥跳舞",
-          "metric": "984.3万",
-          "tag": "",
-          "url": "https://www.kuaishou.com/short-video/3x8ke4ysfjjjt6c"
+          "title": "特朗普嘲笑伊朗总统穿棉衣办公",
+          "metric": "994.4万",
+          "tag": "快手",
+          "url": "https://www.kuaishou.com/short-video/3xt722d5czf3g6g"
         },
         {
           "rank": 17,
-          "title": "瑞雪兆丰年",
-          "metric": "981.7万",
-          "tag": "",
-          "url": "https://www.kuaishou.com/short-video/3x3zndypaqzdfzc"
+          "title": "东北人餐桌上少不了粘豆包",
+          "metric": "991.5万",
+          "tag": "快手",
+          "url": "https://www.kuaishou.com/short-video/3xqjg6a8m6kddfg"
         },
         {
           "rank": 18,
-          "title": "中央纪委国家监委河北暗访反馈会",
-          "metric": "979.2万",
-          "tag": "",
-          "url": "https://www.kuaishou.com/short-video/3xhnfjfg4dxdvy2"
+          "title": "吴宜泽vs特鲁姆普",
+          "metric": "986.2万",
+          "tag": "快手",
+          "url": "https://www.kuaishou.com/short-video/3xa6rm59sh2i6x2"
         },
         {
           "rank": 19,
-          "title": "陈桂清批民进党打压异己",
-          "metric": "974.6万",
-          "tag": "",
-          "url": "https://www.kuaishou.com/short-video/3xpkm8h2harstz2"
+          "title": "顾客网购鱼油品牌旗舰店称非正品",
+          "metric": "983.3万",
+          "tag": "快手",
+          "url": "https://www.kuaishou.com/short-video/3xquis4axa2wijq"
         },
         {
           "rank": 20,
-          "title": "田曦薇获得尖叫女演员",
-          "metric": "962.4万",
-          "tag": "",
-          "url": "https://www.kuaishou.com/short-video/3xvdmhyjcxtrjc2"
+          "title": "百万粉丝博主小水怪离世",
+          "metric": "980.5万",
+          "tag": "快手",
+          "url": "https://www.kuaishou.com/short-video/3xcuj68jrrcqfe6"
         },
         {
           "rank": 21,
-          "title": "撒贝宁盛典再现皮笑肉不笑",
-          "metric": "956.3万",
-          "tag": "",
-          "url": "https://www.kuaishou.com/short-video/3xx9h8x4jzbnw82"
+          "title": "糖葫芦的天花板究竟在哪里",
+          "metric": "978.0万",
+          "tag": "快手",
+          "url": "https://www.kuaishou.com/short-video/3x3qciw5bs3rnsa"
         },
         {
           "rank": 22,
-          "title": "白鹿获2027观众瞩目演员",
-          "metric": "953.2万",
-          "tag": "",
-          "url": "https://www.kuaishou.com/short-video/3xikp2wxv7yg2sk"
+          "title": "刘嘉玲梁朝伟同框庆生",
+          "metric": "974.1万",
+          "tag": "快手",
+          "url": "https://www.kuaishou.com/short-video/3xxk3v5cjdqt6fg"
         },
         {
           "rank": 23,
-          "title": "譬如我迎来了最好哭的一版",
-          "metric": "951.7万",
-          "tag": "",
-          "url": "https://www.kuaishou.com/short-video/3xppmjnfi25kr6c"
+          "title": "巴菲特长子称父亲已下葬",
+          "metric": "970.2万",
+          "tag": "快手",
+          "url": "https://www.kuaishou.com/short-video/3xrdhsn23nr7tnu"
         },
         {
           "rank": 24,
-          "title": "薛之谦赣州演唱会结束后被曝失聪",
-          "metric": "951.0万",
-          "tag": "",
-          "url": "https://www.kuaishou.com/short-video/3xdkvwrxm346b4i"
+          "title": "艾莎真回东北老家了",
+          "metric": "967.6万",
+          "tag": "快手",
+          "url": "https://www.kuaishou.com/short-video/3x6p5ug6iq88h2y"
         },
         {
           "rank": 25,
-          "title": "张凌赫好权威的一张脸",
-          "metric": "950.6万",
-          "tag": "",
-          "url": "https://www.kuaishou.com/short-video/3x3p7ny9wgcbne6"
+          "title": "黄景瑜掰手腕的权威",
+          "metric": "961.9万",
+          "tag": "快手",
+          "url": "https://www.kuaishou.com/short-video/3x3xkzy9a74ggqu"
         },
         {
           "rank": 26,
-          "title": "联合国秘书长批评以色列",
-          "metric": "950.2万",
-          "tag": "",
-          "url": "https://www.kuaishou.com/short-video/3x92bu4srpnpjsg"
+          "title": "王俊凯师姐竟是关晓彤",
+          "metric": "959.0万",
+          "tag": "快手",
+          "url": "https://www.kuaishou.com/short-video/3xk2zyf9u78svpe"
         },
         {
           "rank": 27,
-          "title": "李佳薇唱了甲乙丙丁",
-          "metric": "942.6万",
-          "tag": "",
-          "url": "https://www.kuaishou.com/short-video/3xf5kbtzzyesihk"
+          "title": "鹿晗把床单穿出高定感",
+          "metric": "957.6万",
+          "tag": "快手",
+          "url": "https://www.kuaishou.com/short-video/3xe9fdp3kzgq3zm"
         },
         {
           "rank": 28,
-          "title": "用譬如我打开虹猫蓝兔",
-          "metric": "938.9万",
-          "tag": "",
-          "url": "https://www.kuaishou.com/short-video/3xcmrifgzc5udgi"
+          "title": "上海文印店老板回应甲亢哥跳舞",
+          "metric": "956.2万",
+          "tag": "快手",
+          "url": "https://www.kuaishou.com/short-video/3x8ke4ysfjjjt6c"
         },
         {
           "rank": 29,
-          "title": "逐玉年度剧王",
-          "metric": "937.0万",
-          "tag": "",
-          "url": "https://www.kuaishou.com/short-video/3xu5jbriauafzi6"
+          "title": "浙江男子抱走散女童找到父母",
+          "metric": "953.9万",
+          "tag": "快手",
+          "url": "https://www.kuaishou.com/short-video/3xss5hm5s8fgtqs"
         },
         {
           "rank": 30,
-          "title": "鹿晗邓超上演人体喷泉",
-          "metric": "936.0万",
-          "tag": "",
-          "url": "https://www.kuaishou.com/short-video/3xkazpbahs588ys"
+          "title": "陈赫家迎来了最吵的一天",
+          "metric": "951.6万",
+          "tag": "快手",
+          "url": "https://www.kuaishou.com/short-video/3xqrdya6qyd9kri"
         },
         {
           "rank": 31,
-          "title": "刘晓艳来三角洲教四六级了",
-          "metric": "935.5万",
-          "tag": "",
-          "url": "https://www.kuaishou.com/short-video/3xf2u8vdw2yudjq"
+          "title": "中国多型新型装备首亮相珠海航展",
+          "metric": "949.3万",
+          "tag": "快手",
+          "url": "https://www.kuaishou.com/short-video/3x7sxw82pxjucmy"
         },
         {
           "rank": 32,
-          "title": "明日大雪",
-          "metric": "935.1万",
-          "tag": "",
-          "url": "https://www.kuaishou.com/short-video/3xnz3tje6586wgs"
+          "title": "美国枪击案凶手哈桑被枪决",
+          "metric": "946.9万",
+          "tag": "快手",
+          "url": "https://www.kuaishou.com/short-video/3xye9ws3ba8dy3q"
         },
         {
           "rank": 33,
-          "title": "斗罗大陆小舞后空翻名场面还原",
-          "metric": "929.9万",
-          "tag": "",
-          "url": "https://www.kuaishou.com/short-video/3xxv474xwbw66dc"
+          "title": "成都冬泳者救下落水老人",
+          "metric": "944.8万",
+          "tag": "快手",
+          "url": "https://www.kuaishou.com/short-video/3x4yqyiwmpjuuw4"
         },
         {
           "rank": 34,
-          "title": "张凌赫说离不开小田",
-          "metric": "924.7万",
-          "tag": "",
-          "url": "https://www.kuaishou.com/short-video/3xkx9ckn2wb64j2"
+          "title": "2026尖叫之夜",
+          "metric": "941.2万",
+          "tag": "快手",
+          "url": "https://www.kuaishou.com/short-video/3xrrgm4i7596hb4"
         },
         {
           "rank": 35,
-          "title": "混团世界杯中国队vs日本队",
-          "metric": "922.5万",
-          "tag": "",
-          "url": "https://www.kuaishou.com/short-video/3xhticirbkzwwrw"
+          "title": "越剧艺术家尹小芳去世",
+          "metric": "937.6万",
+          "tag": "快手",
+          "url": "https://www.kuaishou.com/short-video/3xpkvpf66yui7yy"
         },
         {
           "rank": 36,
-          "title": "戴军孙浩火锅局围炉开聊",
-          "metric": "919.5万",
-          "tag": "",
-          "url": "https://www.kuaishou.com/short-video/3xqej3j7fw8iw7y"
+          "title": "航展巡飞弹展区无人机挂弹亮相",
+          "metric": "934.8万",
+          "tag": "快手",
+          "url": "https://www.kuaishou.com/short-video/3x6xs6t2ek7h5my"
         },
         {
           "rank": 37,
-          "title": "巴啦啦小魔仙cos",
-          "metric": "916.6万",
-          "tag": "",
-          "url": "https://www.kuaishou.com/short-video/3xbhtqxriyckza4"
+          "title": "哈马斯军事负责人萨比赫被打死",
+          "metric": "932.2万",
+          "tag": "快手",
+          "url": "https://www.kuaishou.com/short-video/3xvyxwehkmbapsc"
         },
         {
           "rank": 38,
-          "title": "成毅获尖叫年度剧星",
-          "metric": "914.1万",
-          "tag": "",
-          "url": "https://www.kuaishou.com/short-video/3xi9mxu88ifc27u"
+          "title": "亲吻的敌人深圳开机",
+          "metric": "929.5万",
+          "tag": "快手",
+          "url": "https://www.kuaishou.com/short-video/3xwtyvvdbcir8uu"
         },
         {
           "rank": 39,
-          "title": "安琪摇原创舞蹈",
-          "metric": "911.5万",
-          "tag": "",
-          "url": "https://www.kuaishou.com/short-video/3x7s64ubya6cyje"
+          "title": "徐冬冬明年退圈转型",
+          "metric": "925.8万",
+          "tag": "快手",
+          "url": "https://www.kuaishou.com/short-video/3x7tph85i38bjem"
         },
         {
           "rank": 40,
-          "title": "蔡徐坤个人练习生C位出道",
-          "metric": "906.5万",
-          "tag": "",
-          "url": "https://www.kuaishou.com/short-video/3x3n5x8fuyd68a4"
+          "title": "926男团盛典观察室集体秀才艺",
+          "metric": "923.9万",
+          "tag": "快手",
+          "url": "https://www.kuaishou.com/short-video/3xepicnzm4ctnmu"
         },
         {
           "rank": 41,
-          "title": "霍启山娜然婚礼邀请函公开",
-          "metric": "904.0万",
-          "tag": "",
-          "url": "https://www.kuaishou.com/short-video/3xb32j8b5sts3hm"
+          "title": "吴宜泽6比4张安达晋级决赛",
+          "metric": "922.0万",
+          "tag": "快手",
+          "url": "https://www.kuaishou.com/short-video/3xfyzzz35sawnws"
         },
         {
           "rank": 42,
-          "title": "白鹿连续九年参加尖叫之夜",
-          "metric": "902.7万",
-          "tag": "",
-          "url": "https://www.kuaishou.com/short-video/3xnjxca696ypjds"
+          "title": "谁能拒绝一碗东北老式黏糊麻辣烫",
+          "metric": "919.0万",
+          "tag": "快手",
+          "url": "https://www.kuaishou.com/short-video/3xwutvz5248g9ke"
         },
         {
           "rank": 43,
-          "title": "中国驻沙特使馆发布安全提醒",
-          "metric": "901.5万",
-          "tag": "",
-          "url": "https://www.kuaishou.com/short-video/3x6ch8umys63vuk"
+          "title": "超级棒棒糖自制DIY教程",
+          "metric": "916.2万",
+          "tag": "快手",
+          "url": "https://www.kuaishou.com/short-video/3xc7nfbej8ethqw"
         },
         {
           "rank": 44,
-          "title": "驻日美军禁凌晨0至5点外出饮酒",
-          "metric": "898.8万",
-          "tag": "",
-          "url": "https://www.kuaishou.com/short-video/3x8p6i24v4eq3ps"
+          "title": "寒光乙型首次亮相航展",
+          "metric": "914.1万",
+          "tag": "快手",
+          "url": "https://www.kuaishou.com/short-video/3xtbzwpzbm76d6g"
         },
         {
           "rank": 45,
-          "title": "骑电动车这些细节别忽视",
-          "metric": "898.1万",
-          "tag": "",
-          "url": "https://www.kuaishou.com/short-video/3xyumy9ea2t4dfu"
+          "title": "该怎么写我最催泪的一版",
+          "metric": "911.7万",
+          "tag": "快手",
+          "url": "https://www.kuaishou.com/short-video/3xkkw3dd5i9qmzw"
         },
         {
           "rank": 46,
-          "title": "白鹿迪丽热巴同款动作",
-          "metric": "897.3万",
-          "tag": "",
-          "url": "https://www.kuaishou.com/short-video/3xdyxdpjjw2y2ie"
+          "title": "网约车送客上山200多车费未付",
+          "metric": "909.4万",
+          "tag": "快手",
+          "url": "https://www.kuaishou.com/short-video/3x6fph98wkt25t4"
         },
         {
           "rank": 47,
-          "title": "两岁宝宝照顾生理期狗狗",
-          "metric": "896.5万",
-          "tag": "",
-          "url": "https://www.kuaishou.com/short-video/3xc8bjgd3whc9kk"
+          "title": "张雪出征摩托车越野世锦赛",
+          "metric": "908.4万",
+          "tag": "快手",
+          "url": "https://www.kuaishou.com/short-video/3x8f2x4gpv8sz2k"
         },
         {
           "rank": 48,
-          "title": "这种寒冷的天气适合伏击",
-          "metric": "895.7万",
-          "tag": "",
-          "url": "https://www.kuaishou.com/short-video/3xs59hhyywpsgwa"
+          "title": "国务院安委会办公室约谈泉州太原",
+          "metric": "907.7万",
+          "tag": "快手",
+          "url": "https://www.kuaishou.com/short-video/3xhhkub8a583ysk"
         },
         {
           "rank": 49,
-          "title": "巴菲特低调下葬家乡墓园",
-          "metric": "895.2万",
-          "tag": "",
-          "url": "https://www.kuaishou.com/short-video/3xzcq3ayxzr6xve"
+          "title": "北京武警战士冒雪上岗执勤",
+          "metric": "907.2万",
+          "tag": "快手",
+          "url": "https://www.kuaishou.com/short-video/3x355p2e5nirm6m"
         }
       ]
     },
     {
       "platform": "腾讯新闻",
       "status": "partial",
-      "snapshot_time": "2026-12-06 13:35 CST",
+      "snapshot_time": "2026-12-06 18:35 CST",
       "source_url": "https://whatshot.top/news/qq-news?view=detail",
       "items": [
         {
           "rank": 1,
-          "title": "习近平总书记同文艺工作者的故事",
-          "metric": "125.4万",
-          "tag": "",
-          "url": "https://new.qq.com/rain/a/20261205A0DYSW00"
+          "title": "新华全媒头条｜为时代和人民放歌——习近平文化思想引领我国文艺事业展现新气象",
+          "metric": "52.5万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261206A0891C00"
         },
         {
           "rank": 2,
-          "title": "中央气象台发布暴雪黄色预警",
-          "metric": "236.0万",
-          "tag": "",
-          "url": "https://new.qq.com/rain/a/20261206A076ZS00"
+          "title": "点“经”之笔丨读懂中国经济发展中的“政策耐心”",
+          "metric": "235.6万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261206A099YC00"
         },
         {
           "rank": 3,
-          "title": "30秒！带你感受陆军特战队员的压迫感",
-          "metric": "215.6万",
-          "tag": "",
-          "url": "https://new.qq.com/rain/a/20261206A07P0400"
+          "title": "海军发言人回应现在有多少艘“万吨大驱”",
+          "metric": "215.3万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261206A0AIB200"
         },
         {
           "rank": 4,
-          "title": "视频丨从“走出去”到“扎下根” 我国机械工业出口量质双升",
-          "metric": "205.0万",
-          "tag": "",
-          "url": "https://new.qq.com/rain/a/20261206A04XYH00"
+          "title": "新华视点｜冬日风光正好 文旅活动精彩纷呈",
+          "metric": "204.7万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261206A081ZV00"
         },
         {
           "rank": 5,
-          "title": "“看！这是我的飞机！”女飞行员揭秘歼-11BS到底有多“重”？",
-          "metric": "199.4万",
-          "tag": "",
-          "url": "https://new.qq.com/rain/a/20261206V06TVN00"
+          "title": "视频丨中国海警依法驱离日非法进入我钓鱼岛领海船只",
+          "metric": "198.9万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261206A09LSF00"
         },
         {
           "rank": 6,
-          "title": "美国宇航员在国际空间站参加马拉松赛",
+          "title": "视频丨万吨大驱183舰正式命名为“珠海舰”",
           "metric": "196.1万",
-          "tag": "",
-          "url": "https://new.qq.com/rain/a/20261206A07REQ00"
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261206A096E400"
         },
         {
           "rank": 7,
-          "title": "视频丨二手平台卖闲置要交税？官方给说法了！",
-          "metric": "194.5万",
-          "tag": "",
-          "url": "https://new.qq.com/rain/a/20261206A078TX00"
+          "title": "中央气象台 暴雪 强对流 寒潮 大雾预警齐发 今天北方地区降雪范围最广 强度最强",
+          "metric": "193.8万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261206V09BH900"
         },
         {
           "rank": 8,
-          "title": "珠峰首次拍到黑色亚洲金猫",
-          "metric": "193.6万",
-          "tag": "",
-          "url": "https://new.qq.com/rain/a/20261206V06Q5O00"
+          "title": "视频丨月球正面背面月壤同框亮相中国航展",
+          "metric": "192.6万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261206A08AGX00"
         },
         {
           "rank": 9,
-          "title": "压迫感！中国机器虎扛着两个火箭筒亮相",
-          "metric": "192.4万",
-          "tag": "",
-          "url": "https://new.qq.com/rain/a/20261206V0672100"
+          "title": "中央军委政治工作部、中央军委纪律检查委员会、中央军委监察委员会，联合表彰",
+          "metric": "191.6万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261206A06LK500"
         },
         {
           "rank": 10,
-          "title": "航拍海军三舰夜泊珠海，威武又浪漫！",
-          "metric": "191.5万",
-          "tag": "",
-          "url": "https://new.qq.com/rain/a/20261206V083FN00"
+          "title": "北京迎来今冬明显降雪！城区雪花漫天飞舞 故宫红墙白雪美如画",
+          "metric": "190.7万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261206V08NIP00"
         },
         {
           "rank": 11,
           "title": "吃柚子能减肥？",
-          "metric": "190.4万",
-          "tag": "",
+          "metric": "190.3万",
+          "tag": "腾讯新闻",
           "url": "https://new.qq.com/rain/a/20261206A06PJM00"
         },
         {
           "rank": 12,
-          "title": "美国伙同个别国家出于政治目的发表所谓联合声明，炮制散播虚假信息，无端攻击中国人权状况，中方对此强烈不满、坚决反对、严正拒绝",
-          "metric": "189.8万",
-          "tag": "",
-          "url": "https://new.qq.com/rain/a/20261206A07ZBI00"
+          "title": "5万两白银打造的“永兴银楼”，再次流拍！",
+          "metric": "189.3万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261206A0ADYA00"
         },
         {
           "rank": 13,
-          "title": "女子骑电动车卷入渣土车车底，后自己从车底一点点爬出来了，网友调侃：命硬过螺纹钢",
-          "metric": "184.6万",
-          "tag": "",
-          "url": "https://new.qq.com/rain/a/20261206V07RIS00"
+          "title": "美国伙同个别国家出于政治目的发表所谓联合声明，炮制散播虚假信息，无端攻击中国人权状况，中方对此强烈不满、坚决反对、严正拒绝",
+          "metric": "180.5万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261206A07ZBI00"
         },
         {
           "rank": 14,
-          "title": "在泰失联的英语老师已找到 家属：目前他很安全，已赴泰准备接他回国",
-          "metric": "181.6万",
-          "tag": "",
-          "url": "https://new.qq.com/rain/a/20261206A07W3R00"
+          "title": "泽连斯基：特朗普邀请普京参加迈阿密G20峰会，但普京不去，我愿意去，可他们却没有邀请我",
+          "metric": "177.7万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261206A09G6900"
         },
         {
           "rank": 15,
-          "title": "在中国上学的华侨大学生，不愿意放弃中国籍",
-          "metric": "174.2万",
-          "tag": "",
-          "url": "https://new.qq.com/rain/a/20261206A020XA00"
+          "title": "藏族女飞行员格桑白珍、首位维吾尔族轰-6K飞行员亮相中国航展！“飞过祖国大好河山倍感自豪”",
+          "metric": "170.1万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261206A095Y600"
         },
         {
           "rank": 16,
-          "title": "马航MH370航班搜寻重启，政府与搜寻公司签7000万美元对赌协议，遇难者家属期盼解开多年谜团",
-          "metric": "163.9万",
-          "tag": "",
-          "url": "https://new.qq.com/rain/a/20261206A04Q2I00"
+          "title": "上海徐家汇气温今再创新百年纪录！全市多个站点实况气温超30℃",
+          "metric": "169.0万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261206A08UQP00"
         },
         {
           "rank": 17,
-          "title": "中央军委政治工作部、中央军委纪律检查委员会、中央军委监察委员会，联合表彰",
-          "metric": "162.5万",
-          "tag": "",
-          "url": "https://new.qq.com/rain/a/20261206A06LK500"
+          "title": "在泰失联的英语老师已找到 家属：目前他很安全，已赴泰准备接他回国",
+          "metric": "168.4万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261206A07W3R00"
         },
         {
           "rank": 18,
-          "title": "新华社：三连胜零失球，中国女足“变”了！",
-          "metric": "159.3万",
-          "tag": "",
-          "url": "https://new.qq.com/rain/a/20261206A055MR00"
+          "title": "国产第三代电磁枪首次亮相中国航展：口径加大，能自动测距",
+          "metric": "158.0万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261204A0C2NV00"
         },
         {
           "rank": 19,
-          "title": "“南天门计划”最新进展曝光",
-          "metric": "156.5万",
-          "tag": "",
-          "url": "https://new.qq.com/rain/a/20261205A0D4OV00"
+          "title": "北京城区大雪纷飞！记者实拍：一小时积雪已达一指节厚  街头变身银白世界",
+          "metric": "150.4万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261206V09HO600"
         },
         {
           "rank": 20,
-          "title": "梅赛德斯-奔驰与工会达成初步协议：保留德国所有工厂，员工同意延长工时",
-          "metric": "153.4万",
-          "tag": "",
-          "url": "https://new.qq.com/rain/a/20261206A0790W00"
+          "title": "猪价十年新低之后，初现反转四个信号",
+          "metric": "145.7万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261206A0A0RT00"
         },
         {
           "rank": 21,
-          "title": "官方：原中国U23男足主教练安东尼奥-普切出任U21男足主帅",
-          "metric": "148.8万",
-          "tag": "",
-          "url": "https://new.qq.com/rain/a/20261206A06I1X00"
+          "title": "梅赛德斯-奔驰与工会达成初步协议：保留德国所有工厂，员工同意延长工时",
+          "metric": "142.8万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261206A0790W00"
         },
         {
           "rank": 22,
-          "title": "“撞脸”胡歌的沈阳保洁大叔入职4A级景区，“继续做保洁工作”，直播间3万人在线观看，景区工作人员回应",
-          "metric": "144.6万",
-          "tag": "",
-          "url": "https://new.qq.com/rain/a/20261205A0CAF200"
+          "title": "女子骑电动车卷入渣土车车底，后自己从车底一点点爬出来了，网友调侃：命硬过螺纹钢",
+          "metric": "140.4万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261206V07RIS00"
         },
         {
           "rank": 23,
-          "title": "“投两万日赚三百”，多人称熟人介绍投资健康项目，两三个月后平台关闭老板失联；相关部门立案调查",
-          "metric": "134.9万",
-          "tag": "",
-          "url": "https://new.qq.com/rain/a/20261205A0B0PT00"
-        },
-        {
-          "rank": 24,
-          "title": "珠海航展30年，何以不平凡？",
-          "metric": "127.0万",
-          "tag": "",
-          "url": "https://new.qq.com/rain/a/20261206A0667H00"
-        },
-        {
-          "rank": 25,
-          "title": "今年，中国人把存下来的钱，放在3个地方",
-          "metric": "125.2万",
-          "tag": "",
-          "url": "https://new.qq.com/rain/a/20261205A0DY4Y00"
-        },
-        {
-          "rank": 26,
-          "title": "再创历史！中国选手郭朴蝉联霹雳舞世锦赛冠军",
-          "metric": "124.7万",
-          "tag": "",
-          "url": "https://new.qq.com/rain/a/20261206A05NO200"
-        },
-        {
-          "rank": 27,
-          "title": "视频丨国产9000公斤级涡扇发动机亮相中国航展",
-          "metric": "123.5万",
-          "tag": "",
-          "url": "https://new.qq.com/rain/a/20261206A04ROF00"
-        },
-        {
-          "rank": 28,
-          "title": "美国胡德堡军事基地枪击案凶手被执行死刑，特朗普发声",
-          "metric": "122.4万",
-          "tag": "",
-          "url": "https://new.qq.com/rain/a/20261206A06FYA00"
-        },
-        {
-          "rank": 29,
           "title": "具身公司的桌子要被掀翻了",
-          "metric": "121.6万",
-          "tag": "",
+          "metric": "135.1万",
+          "tag": "腾讯新闻",
           "url": "https://new.qq.com/rain/a/20261206A0569100"
         },
         {
+          "rank": 24,
+          "title": "视频丨路上快、订单多、田间新！多角度感知中国活力",
+          "metric": "133.7万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261206A02KDG00"
+        },
+        {
+          "rank": 25,
+          "title": "新华社：三连胜零失球，中国女足“变”了！",
+          "metric": "132.4万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261206A055MR00"
+        },
+        {
+          "rank": 26,
+          "title": "沙特与胡塞武装冲突再升级",
+          "metric": "129.2万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261206A09U2S00"
+        },
+        {
+          "rank": 27,
+          "title": "吴宜泽登顶绝不孤单！中国斯诺克凸显集团优势，或彻底打破英伦垄断",
+          "metric": "128.4万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261206A0B13I00"
+        },
+        {
+          "rank": 28,
+          "title": "“夹紧屁股”助眠法真的有用吗？医生：有用，本质是放松训练，对长期久坐的人群格外友好，但千万别用力过猛",
+          "metric": "127.0万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261206V07SZ100"
+        },
+        {
+          "rank": 29,
+          "title": "珠峰首次拍到黑色亚洲金猫",
+          "metric": "126.1万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261206V06Q5O00"
+        },
+        {
           "rank": 30,
-          "title": "创造历史！吴宜泽登顶世界第一时刻：伸出一根手指，父母现场见证",
-          "metric": "120.6万",
-          "tag": "",
-          "url": "https://new.qq.com/rain/a/20261206V05MEV00"
+          "title": "南京一业主家臭了两个月瘦十几斤：楼上私改管道，110毫米通气管改成50毫米",
+          "metric": "124.5万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261206V0974H00"
         },
         {
           "rank": 31,
-          "title": "“到哪去了？像不见了一样……”歼-35A当着全场记者的镜头隐身消失",
-          "metric": "118.1万",
-          "tag": "",
-          "url": "https://new.qq.com/rain/a/20261205V05GSG00"
+          "title": "李在明夫妇正式入住青瓦台总统官邸",
+          "metric": "123.2万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261206A0A01400"
         },
         {
           "rank": 32,
-          "title": "内塔尼亚胡，态度“180度大转弯”",
-          "metric": "117.1万",
-          "tag": "",
-          "url": "https://new.qq.com/rain/a/20261205A0C99400"
+          "title": "在中国上学的华侨大学生，不愿意放弃中国籍",
+          "metric": "121.6万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261206A020XA00"
         },
         {
           "rank": 33,
-          "title": "英伟达CPO，最新进展",
-          "metric": "114.7万",
-          "tag": "",
-          "url": "https://new.qq.com/rain/a/20261206A06XH000"
+          "title": "“南天门计划”最新进展曝光",
+          "metric": "120.7万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261205A0D4OV00"
         },
         {
           "rank": 34,
-          "title": "央视新闻独家调查丨起底速成“疗愈师”的生意经",
-          "metric": "113.8万",
-          "tag": "",
-          "url": "https://new.qq.com/rain/a/20261206A06PDC00"
+          "title": "我国发布首个重复使用运载火箭标准体系",
+          "metric": "120.2万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261206A0AZD400"
         },
         {
           "rank": 35,
-          "title": "“比offer先来的是应聘诈骗”，这局这么破",
-          "metric": "112.6万",
-          "tag": "",
-          "url": "https://new.qq.com/rain/a/20261206A07CQT00"
+          "title": "女子在文莱一酒店早餐区误食石栗仁，出现胸闷、腹痛等症状，酒店经理坚称可以食用；提醒：石栗仁看着像夏威夷果，吃着像榛子，极易认错",
+          "metric": "118.4万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261205A0DSNU00"
         },
         {
           "rank": 36,
-          "title": "视频丨磨损1克释放650万个微塑料？“魔力擦”还能用来洗碗吗",
-          "metric": "111.1万",
-          "tag": "",
-          "url": "https://new.qq.com/rain/a/20261206A040DG00"
+          "title": "视频丨国产9000公斤级涡扇发动机亮相中国航展",
+          "metric": "117.0万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261206A04ROF00"
         },
         {
           "rank": 37,
-          "title": "以色列测试新型远程反导系统",
-          "metric": "109.0万",
-          "tag": "",
-          "url": "https://new.qq.com/rain/a/20261205A0BULI00"
+          "title": "马航MH370航班搜寻重启，政府与搜寻公司签7000万美元对赌协议，遇难者家属期盼解开多年谜团",
+          "metric": "114.9万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261206A04Q2I00"
         },
         {
           "rank": 38,
-          "title": "“海马”号水下机器人完成1000潜次作业任务",
-          "metric": "108.2万",
-          "tag": "",
-          "url": "https://new.qq.com/rain/a/20261206A0791D00"
+          "title": "国泰民安一秒具象化 驱逐舰霸主055大驱今日开放 妈妈背着小孩上舰 炮塔下小孩哥该吃吃该睡睡",
+          "metric": "114.2万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261206V0AWVD00"
         },
         {
           "rank": 39,
-          "title": "下周一起，美股要“通宵”了！港交所、日交所坐不住了",
-          "metric": "107.4万",
-          "tag": "",
-          "url": "https://new.qq.com/rain/a/20261205A0AREV00"
+          "title": "“看！这是我的飞机！”女飞行员揭秘歼-11BS到底有多“重”？",
+          "metric": "113.2万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261206V06TVN00"
         },
         {
           "rank": 40,
-          "title": "视频丨月球正面背面月壤同框亮相中国航展",
-          "metric": "105.6万",
-          "tag": "",
-          "url": "https://new.qq.com/rain/a/20261206A08AGX00"
+          "title": "以色列测试新型远程反导系统",
+          "metric": "111.8万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261205A0BULI00"
         },
         {
           "rank": 41,
-          "title": "男友定期“上交工资”分手起诉女方返还，女方：自己花的比对方转的多，律师：转账备注“工资上缴”对女方非常不利",
-          "metric": "103.9万",
-          "tag": "",
-          "url": "https://new.qq.com/rain/a/20261205A0A8M100"
+          "title": "不看BBC也得交钱？英国民众炸锅，有人怒斥BBC是“寄生虫”和“吸血鬼”",
+          "metric": "111.0万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261206A0AYNX00"
         },
         {
           "rank": 42,
-          "title": "特朗普谈对伊军事行动：选举受损是“小代价”，暗示不排除再次动武",
-          "metric": "102.8万",
-          "tag": "",
-          "url": "https://new.qq.com/rain/a/20261205A0BT7900"
+          "title": "太强了！混合泳最后50米上演最疯狂冲刺，14岁于子迪狂飙破纪录",
+          "metric": "110.4万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261206V0B4B500"
         },
         {
           "rank": 43,
-          "title": "等你赴约！第十六届中国航展运-20B公众开放日活动预约指引",
-          "metric": "101.6万",
-          "tag": "",
-          "url": "https://new.qq.com/rain/a/20261206A06WQN00"
-        },
-        {
-          "rank": 44,
           "title": "人员锐减四成，美国航天科研重镇拉响警报",
-          "metric": "100.9万",
-          "tag": "",
+          "metric": "109.6万",
+          "tag": "腾讯新闻",
           "url": "https://new.qq.com/rain/a/20261205A0CISC00"
         },
         {
+          "rank": 44,
+          "title": "“超级央行周”来了，美联储加息几乎板上钉钉",
+          "metric": "108.0万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261206A09FST00"
+        },
+        {
           "rank": 45,
-          "title": "张展硕再破亚洲纪录",
-          "metric": "99.8万",
-          "tag": "",
-          "url": "https://new.qq.com/rain/a/20261205A0CPTE00"
+          "title": "特朗普谈对伊军事行动：选举受损是“小代价”，暗示不排除再次动武",
+          "metric": "107.0万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261205A0BT7900"
         },
         {
           "rank": 46,
-          "title": "视频丨公开！第一届中国航展珍贵影像",
-          "metric": "98.0万",
-          "tag": "",
-          "url": "https://new.qq.com/rain/a/20261206A03HX100"
+          "title": "“海马”号水下机器人完成1000潜次作业任务",
+          "metric": "106.0万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261206A0791D00"
         },
         {
           "rank": 47,
-          "title": "搅弄风云30年，“锦江系”资本大佬被“慢走规则”绊倒？",
-          "metric": "97.3万",
-          "tag": "",
-          "url": "https://new.qq.com/rain/a/20261205A0DKOT00"
+          "title": "视频丨公开！第一届中国航展珍贵影像",
+          "metric": "105.2万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261206A03HX100"
         },
         {
           "rank": 48,
-          "title": "内蒙古出现今冬首次“水煮黄河”奇观",
-          "metric": "96.3万",
-          "tag": "",
-          "url": "https://new.qq.com/rain/a/20261205V0C58J00"
+          "title": "搅弄风云30年，“锦江系”资本大佬被“慢走规则”绊倒？",
+          "metric": "104.4万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261205A0DKOT00"
         },
         {
           "rank": 49,
-          "title": "视频丨一键直达、预留号源……多地破解老年人就医难点",
-          "metric": "95.4万",
-          "tag": "",
-          "url": "https://new.qq.com/rain/a/20261205A09F0M00"
+          "title": "中国航展三十年的变与不变",
+          "metric": "104.0万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261206A093YV00"
         },
         {
           "rank": 50,
-          "title": "视频丨近70部影片定档 2026年电影贺岁档票房已超3亿元",
-          "metric": "94.8万",
-          "tag": "",
-          "url": "https://new.qq.com/rain/a/20261205A08BDA00"
+          "title": "中餐这锅“老汤”是怎么熬出来的",
+          "metric": "103.5万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261206A07U7C00"
         }
       ]
     },
     {
       "platform": "X",
       "status": "partial",
-      "snapshot_time": "2026-12-06 13:23 CST（JST 14:23）",
+      "snapshot_time": "2026-12-06 18:35 CST（JST 19:35）",
       "source_url": "https://twittrend.jp/world/",
       "items": [
         {
           "rank": 1,
           "title": "#WilliamEstConcertD2",
-          "metric": "51,839件のツイート",
+          "metric": "276,652件のツイート",
           "tag": "X全球",
           "url": "http://twitter.com/search?q=%23WilliamEstConcertD2&src=tren"
         },
         {
           "rank": 2,
+          "title": "#いれいすライブレポ",
+          "metric": "",
+          "tag": "X全球",
+          "url": "http://twitter.com/search?q=%23%E3%81%84%E3%82%8C%E3%81%84%E3%81%99%E3%83%A9%E3%82%A4%E3%83%96%E3%83%AC%E3%83%9D&src=tren"
+        },
+        {
+          "rank": 3,
+          "title": "#PBBCollab3ThirdNomi",
+          "metric": "11,857件のツイート",
+          "tag": "X全球",
+          "url": "http://twitter.com/search?q=%23PBBCollab3ThirdNomi&src=tren"
+        },
+        {
+          "rank": 4,
+          "title": "BBS RACE",
+          "metric": "11,366件のツイート",
+          "tag": "X全球",
+          "url": "http://twitter.com/search?q=%22BBS+RACE%22&src=tren"
+        },
+        {
+          "rank": 5,
           "title": "WILLIAMEST REIGN TOGETHER",
-          "metric": "109,810件のツイート",
+          "metric": "337,493件のツイート",
           "tag": "X全球",
           "url": "http://twitter.com/search?q=%22WILLIAMEST+REIGN+TOGETHER%22&src=tren"
         },
         {
-          "rank": 3,
-          "title": "UTSA",
-          "metric": "未显示",
+          "rank": 6,
+          "title": "BBS SHEA",
+          "metric": "",
           "tag": "X全球",
-          "url": "http://twitter.com/search?q=UTSA&src=tren"
+          "url": "http://twitter.com/search?q=%22BBS+SHEA%22&src=tren"
         },
         {
-          "rank": 4,
-          "title": "UCLA",
-          "metric": "21,481件のツイート",
+          "rank": 7,
+          "title": "#鉄腕DASH",
+          "metric": "",
           "tag": "X全球",
-          "url": "http://twitter.com/search?q=UCLA&src=tren"
+          "url": "http://twitter.com/search?q=%23%E9%89%84%E8%85%95DASH&src=tren"
         },
         {
-          "rank": 5,
+          "rank": 8,
+          "title": "ミッキー",
+          "metric": "56,468件のツイート",
+          "tag": "X全球",
+          "url": "http://twitter.com/search?q=%E3%83%9F%E3%83%83%E3%82%AD%E3%83%BC&src=tren"
+        },
+        {
+          "rank": 9,
+          "title": "ウィルソンテソーロ",
+          "metric": "27,368件のツイート",
+          "tag": "X全球",
+          "url": "http://twitter.com/search?q=%E3%82%A6%E3%82%A3%E3%83%AB%E3%82%BD%E3%83%B3%E3%83%86%E3%82%BD%E3%83%BC%E3%83%AD&src=tren"
+        },
+        {
+          "rank": 10,
+          "title": "BBS BELA",
+          "metric": "",
+          "tag": "X全球",
+          "url": "http://twitter.com/search?q=%22BBS+BELA%22&src=tren"
+        },
+        {
+          "rank": 11,
           "title": "#HappyBUSDAY2026_D2",
-          "metric": "未显示",
+          "metric": "24,914件のツイート",
           "tag": "X全球",
           "url": "http://twitter.com/search?q=%23HappyBUSDAY2026_D2&src=tren"
         },
         {
-          "rank": 6,
-          "title": "Cruz Azul",
-          "metric": "15,497件のツイート",
-          "tag": "X全球",
-          "url": "http://twitter.com/search?q=%22Cruz+Azul%22&src=tren"
-        },
-        {
-          "rank": 7,
-          "title": "#調色マスター",
-          "metric": "未显示",
-          "tag": "X全球",
-          "url": "http://twitter.com/search?q=%23%E8%AA%BF%E8%89%B2%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC&src=tren"
-        },
-        {
-          "rank": 8,
-          "title": "Indiana",
-          "metric": "33,590件のツイート",
-          "tag": "X全球",
-          "url": "http://twitter.com/search?q=Indiana&src=tren"
-        },
-        {
-          "rank": 9,
-          "title": "#โอ๋เอ๋อบอ้วม11เดือน",
-          "metric": "未显示",
-          "tag": "X全球",
-          "url": "http://twitter.com/search?q=%23%E0%B9%82%E0%B8%AD%E0%B9%8B%E0%B9%80%E0%B8%AD%E0%B9%8B%E0%B8%AD%E0%B8%9A%E0%B8%AD%E0%B9%89%E0%B8%A7%E0%B8%A111%E0%B9%80%E0%B8%94%E0%B8%B7%E0%B8%AD%E0%B8%99&src=tren"
-        },
-        {
-          "rank": 10,
-          "title": "#timeleszファミリア",
-          "metric": "未显示",
-          "tag": "X全球",
-          "url": "http://twitter.com/search?q=%23timelesz%E3%83%95%E3%82%A1%E3%83%9F%E3%83%AA%E3%82%A2&src=tren"
-        },
-        {
-          "rank": 11,
-          "title": "North Texas",
-          "metric": "14,209件のツイート",
-          "tag": "X全球",
-          "url": "http://twitter.com/search?q=%22North+Texas%22&src=tren"
-        },
-        {
           "rank": 12,
-          "title": "SRICHAND PICNIC WITH ZNN",
-          "metric": "未显示",
+          "title": "滝川クリステル",
+          "metric": "16,768件のツイート",
           "tag": "X全球",
-          "url": "http://twitter.com/search?q=%22SRICHAND+PICNIC+WITH+ZNN%22&src=tren"
+          "url": "http://twitter.com/search?q=%E6%BB%9D%E5%B7%9D%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%86%E3%83%AB&src=tren"
         },
         {
           "rank": 13,
-          "title": "Lawan Provokator Pemecah",
-          "metric": "未显示",
+          "title": "BBS RAHEEL",
+          "metric": "",
           "tag": "X全球",
-          "url": "http://twitter.com/search?q=%22Lawan+Provokator+Pemecah%22&src=tren"
+          "url": "http://twitter.com/search?q=%22BBS+RAHEEL%22&src=tren"
         },
         {
           "rank": 14,
-          "title": "Benavidez",
-          "metric": "未显示",
+          "title": "BBS LORELAINE",
+          "metric": "",
           "tag": "X全球",
-          "url": "http://twitter.com/search?q=Benavidez&src=tren"
+          "url": "http://twitter.com/search?q=%22BBS+LORELAINE%22&src=tren"
         },
         {
           "rank": 15,
-          "title": "भीमराव अंबेडकर",
-          "metric": "未显示",
+          "title": "骨盤骨折",
+          "metric": "10,586件のツイート",
           "tag": "X全球",
-          "url": "http://twitter.com/search?q=%22%E0%A4%AD%E0%A5%80%E0%A4%AE%E0%A4%B0%E0%A4%BE%E0%A4%B5+%E0%A4%85%E0%A4%82%E0%A4%AC%E0%A5%87%E0%A4%A1%E0%A4%95%E0%A4%B0%22&src=tren"
+          "url": "http://twitter.com/search?q=%E9%AA%A8%E7%9B%A4%E9%AA%A8%E6%8A%98&src=tren"
         },
         {
           "rank": 16,
-          "title": "メシアガレイド",
-          "metric": "28,419件のツイート",
+          "title": "SAFE SI GEHLEE JEBAL",
+          "metric": "51,211件のツイート",
           "tag": "X全球",
-          "url": "http://twitter.com/search?q=%E3%83%A1%E3%82%B7%E3%82%A2%E3%82%AC%E3%83%AC%E3%82%A4%E3%83%89&src=tren"
+          "url": "http://twitter.com/search?q=%22SAFE+SI+GEHLEE+JEBAL%22&src=tren"
         },
         {
           "rank": 17,
-          "title": "CL BIRTHDAY IN PHUKET D2",
-          "metric": "24,802件のツイート",
+          "title": "パイロマンサー",
+          "metric": "17,365件のツイート",
           "tag": "X全球",
-          "url": "http://twitter.com/search?q=%22CL+BIRTHDAY+IN+PHUKET+D2%22&src=tren"
+          "url": "http://twitter.com/search?q=%E3%83%91%E3%82%A4%E3%83%AD%E3%83%9E%E3%83%B3%E3%82%B5%E3%83%BC&src=tren"
         },
         {
           "rank": 18,
-          "title": "Toluca",
-          "metric": "12,473件のツイート",
+          "title": "警備員の男性",
+          "metric": "",
           "tag": "X全球",
-          "url": "http://twitter.com/search?q=Toluca&src=tren"
+          "url": "http://twitter.com/search?q=%E8%AD%A6%E5%82%99%E5%93%A1%E3%81%AE%E7%94%B7%E6%80%A7&src=tren"
         },
         {
           "rank": 19,
+          "title": "TTP CHOCO CRUSH",
+          "metric": "84,573件のツイート",
+          "tag": "X全球",
+          "url": "http://twitter.com/search?q=%22TTP+CHOCO+CRUSH%22&src=tren"
+        },
+        {
+          "rank": 20,
+          "title": "過失運転傷害の疑い",
+          "metric": "",
+          "tag": "X全球",
+          "url": "http://twitter.com/search?q=%E9%81%8E%E5%A4%B1%E9%81%8B%E8%BB%A2%E5%82%B7%E5%AE%B3%E3%81%AE%E7%96%91%E3%81%84&src=tren"
+        },
+        {
+          "rank": 21,
           "title": "チャンピオンズカップ",
-          "metric": "40,645件のツイート",
+          "metric": "76,923件のツイート",
           "tag": "X全球",
           "url": "http://twitter.com/search?q=%E3%83%81%E3%83%A3%E3%83%B3%E3%83%94%E3%82%AA%E3%83%B3%E3%82%BA%E3%82%AB%E3%83%83%E3%83%97&src=tren"
         },
         {
-          "rank": 20,
-          "title": "भारत रत्न",
-          "metric": "未显示",
-          "tag": "X全球",
-          "url": "http://twitter.com/search?q=%22%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4+%E0%A4%B0%E0%A4%A4%E0%A5%8D%E0%A4%A8%22&src=tren"
-        },
-        {
-          "rank": 21,
-          "title": "OHM ING AT ARRC 2026",
-          "metric": "14,736件のツイート",
-          "tag": "X全球",
-          "url": "http://twitter.com/search?q=%22OHM+ING+AT+ARRC+2026%22&src=tren"
-        },
-        {
           "rank": 22,
-          "title": "Asians",
-          "metric": "58,060件のツイート",
+          "title": "THE MANZAI",
+          "metric": "",
           "tag": "X全球",
-          "url": "http://twitter.com/search?q=Asians&src=tren"
+          "url": "http://twitter.com/search?q=%22THE+MANZAI%22&src=tren"
         },
         {
           "rank": 23,
-          "title": "Hoover",
-          "metric": "未显示",
+          "title": "カオナシ",
+          "metric": "13,788件のツイート",
           "tag": "X全球",
-          "url": "http://twitter.com/search?q=Hoover&src=tren"
+          "url": "http://twitter.com/search?q=%E3%82%AB%E3%82%AA%E3%83%8A%E3%82%B7&src=tren"
         },
         {
           "rank": 24,
-          "title": "MAS MAYASAYA PAG REALTIME",
-          "metric": "未显示",
+          "title": "ラムジェット",
+          "metric": "",
           "tag": "X全球",
-          "url": "http://twitter.com/search?q=%22MAS+MAYASAYA+PAG+REALTIME%22&src=tren"
+          "url": "http://twitter.com/search?q=%E3%83%A9%E3%83%A0%E3%82%B8%E3%82%A7%E3%83%83%E3%83%88&src=tren"
         },
         {
           "rank": 25,
-          "title": "ケンキョ",
-          "metric": "未显示",
+          "title": "COPTERBANK 1st STEP IN MACAU",
+          "metric": "140,309件のツイート",
           "tag": "X全球",
-          "url": "http://twitter.com/search?q=%E3%82%B1%E3%83%B3%E3%82%AD%E3%83%A7&src=tren"
+          "url": "http://twitter.com/search?q=%22COPTERBANK+1st+STEP+IN+MACAU%22&src=tren"
         },
         {
           "rank": 26,
-          "title": "テニミュ",
-          "metric": "未显示",
+          "title": "ルメール",
+          "metric": "",
           "tag": "X全球",
-          "url": "http://twitter.com/search?q=%E3%83%86%E3%83%8B%E3%83%9F%E3%83%A5&src=tren"
+          "url": "http://twitter.com/search?q=%E3%83%AB%E3%83%A1%E3%83%BC%E3%83%AB&src=tren"
         },
         {
           "rank": 27,
-          "title": "KEONHO STEALS THE SPOTLIGHT",
-          "metric": "未显示",
+          "title": "JEOLEEvel UP THE BOND",
+          "metric": "17,457件のツイート",
           "tag": "X全球",
-          "url": "http://twitter.com/search?q=%22KEONHO+STEALS+THE+SPOTLIGHT%22&src=tren"
+          "url": "http://twitter.com/search?q=%22JEOLEEvel+UP+THE+BOND%22&src=tren"
         },
         {
           "rank": 28,
-          "title": "ミッキーファイト",
-          "metric": "17,006件のツイート",
+          "title": "BBS MIKEE",
+          "metric": "",
           "tag": "X全球",
-          "url": "http://twitter.com/search?q=%E3%83%9F%E3%83%83%E3%82%AD%E3%83%BC%E3%83%95%E3%82%A1%E3%82%A4%E3%83%88&src=tren"
+          "url": "http://twitter.com/search?q=%22BBS+MIKEE%22&src=tren"
         },
         {
           "rank": 29,
-          "title": "ALL AURA AROUND JUHOON",
-          "metric": "未显示",
+          "title": "LINGtask SLAYER JEO",
+          "metric": "12,792件のツイート",
           "tag": "X全球",
-          "url": "http://twitter.com/search?q=%22ALL+AURA+AROUND+JUHOON%22&src=tren"
+          "url": "http://twitter.com/search?q=%22LINGtask+SLAYER+JEO%22&src=tren"
         },
         {
           "rank": 30,
-          "title": "私の同居相手",
-          "metric": "未显示",
+          "title": "CL BIRTHDAY IN PHUKET D2",
+          "metric": "135,470件のツイート",
           "tag": "X全球",
-          "url": "http://twitter.com/search?q=%E7%A7%81%E3%81%AE%E5%90%8C%E5%B1%85%E7%9B%B8%E6%89%8B&src=tren"
+          "url": "http://twitter.com/search?q=%22CL+BIRTHDAY+IN+PHUKET+D2%22&src=tren"
         },
         {
           "rank": 31,
-          "title": "ナゾリ博士の翻訳",
-          "metric": "未显示",
+          "title": "CUPIDS LOVE DOMINOS",
+          "metric": "15,870件のツイート",
           "tag": "X全球",
-          "url": "http://twitter.com/search?q=%E3%83%8A%E3%82%BE%E3%83%AA%E5%8D%9A%E5%A3%AB%E3%81%AE%E7%BF%BB%E8%A8%B3&src=tren"
+          "url": "http://twitter.com/search?q=%22CUPIDS+LOVE+DOMINOS%22&src=tren"
         },
         {
           "rank": 32,
-          "title": "Jeff Traylor",
-          "metric": "未显示",
+          "title": "PHUWIN WITH LENSKART SG",
+          "metric": "27,487件のツイート",
           "tag": "X全球",
-          "url": "http://twitter.com/search?q=%22Jeff+Traylor%22&src=tren"
+          "url": "http://twitter.com/search?q=%22PHUWIN+WITH+LENSKART+SG%22&src=tren"
         },
         {
           "rank": 33,
-          "title": "Cam Spencer",
-          "metric": "未显示",
+          "title": "Discovery Channel",
+          "metric": "",
           "tag": "X全球",
-          "url": "http://twitter.com/search?q=%22Cam+Spencer%22&src=tren"
+          "url": "http://twitter.com/search?q=%22Discovery+Channel%22&src=tren"
         },
         {
           "rank": 34,
-          "title": "Huiqui",
-          "metric": "未显示",
-          "tag": "X全球",
-          "url": "http://twitter.com/search?q=Huiqui&src=tren"
-        },
-        {
-          "rank": 35,
-          "title": "オメガホーン",
-          "metric": "31,908件のツイート",
-          "tag": "X全球",
-          "url": "http://twitter.com/search?q=%E3%82%AA%E3%83%A1%E3%82%AC%E3%83%9B%E3%83%BC%E3%83%B3&src=tren"
-        },
-        {
-          "rank": 36,
-          "title": "JJUIMPACT",
-          "metric": "未显示",
-          "tag": "X全球",
-          "url": "http://twitter.com/search?q=JJUIMPACT&src=tren"
-        },
-        {
-          "rank": 37,
-          "title": "全国立海",
-          "metric": "未显示",
-          "tag": "X全球",
-          "url": "http://twitter.com/search?q=%E5%85%A8%E5%9B%BD%E7%AB%8B%E6%B5%B7&src=tren"
-        },
-        {
-          "rank": 38,
-          "title": "Curt Cignetti",
-          "metric": "未显示",
-          "tag": "X全球",
-          "url": "http://twitter.com/search?q=%22Curt+Cignetti%22&src=tren"
-        },
-        {
-          "rank": 39,
-          "title": "Georgia",
-          "metric": "88,993件のツイート",
-          "tag": "X全球",
-          "url": "http://twitter.com/search?q=Georgia&src=tren"
-        },
-        {
-          "rank": 40,
-          "title": "SEONGHYEON OWNS AAA",
-          "metric": "未显示",
-          "tag": "X全球",
-          "url": "http://twitter.com/search?q=%22SEONGHYEON+OWNS+AAA%22&src=tren"
-        },
-        {
-          "rank": 41,
-          "title": "ポートライナー",
-          "metric": "未显示",
-          "tag": "X全球",
-          "url": "http://twitter.com/search?q=%E3%83%9D%E3%83%BC%E3%83%88%E3%83%A9%E3%82%A4%E3%83%8A%E3%83%BC&src=tren"
-        },
-        {
-          "rank": 42,
-          "title": "そくほー",
-          "metric": "未显示",
-          "tag": "X全球",
-          "url": "http://twitter.com/search?q=%E3%81%9D%E3%81%8F%E3%81%BB%E3%83%BC&src=tren"
-        },
-        {
-          "rank": 43,
-          "title": "JJUSTAR",
-          "metric": "未显示",
-          "tag": "X全球",
-          "url": "http://twitter.com/search?q=JJUSTAR&src=tren"
-        },
-        {
-          "rank": 44,
-          "title": "ケーキ派",
-          "metric": "未显示",
-          "tag": "X全球",
-          "url": "http://twitter.com/search?q=%E3%82%B1%E3%83%BC%E3%82%AD%E6%B4%BE&src=tren"
-        },
-        {
-          "rank": 45,
-          "title": "Miku",
-          "metric": "94,774件のツイート",
-          "tag": "X全球",
-          "url": "http://twitter.com/search?q=Miku&src=tren"
-        },
-        {
-          "rank": 46,
-          "title": "Charlie Becker",
-          "metric": "未显示",
-          "tag": "X全球",
-          "url": "http://twitter.com/search?q=%22Charlie+Becker%22&src=tren"
-        },
-        {
-          "rank": 47,
-          "title": "Blessed Sunday",
-          "metric": "未显示",
-          "tag": "X全球",
-          "url": "http://twitter.com/search?q=%22Blessed+Sunday%22&src=tren"
-        },
-        {
-          "rank": 48,
-          "title": "ハマスタ",
-          "metric": "未显示",
-          "tag": "X全球",
-          "url": "http://twitter.com/search?q=%E3%83%8F%E3%83%9E%E3%82%B9%E3%82%BF&src=tren"
-        },
-        {
-          "rank": 49,
           "title": "チャンピオンズC",
-          "metric": "28,222件のツイート",
+          "metric": "42,268件のツイート",
           "tag": "X全球",
           "url": "http://twitter.com/search?q=%E3%83%81%E3%83%A3%E3%83%B3%E3%83%94%E3%82%AA%E3%83%B3%E3%82%BAC&src=tren"
         },
         {
-          "rank": 50,
-          "title": "土砂降り",
-          "metric": "未显示",
+          "rank": 35,
+          "title": "バディナナ",
+          "metric": "",
           "tag": "X全球",
-          "url": "http://twitter.com/search?q=%E5%9C%9F%E7%A0%82%E9%99%8D%E3%82%8A&src=tren"
+          "url": "http://twitter.com/search?q=%E3%83%90%E3%83%87%E3%82%A3%E3%83%8A%E3%83%8A&src=tren"
+        },
+        {
+          "rank": 36,
+          "title": "ダブルハートボンド",
+          "metric": "13,905件のツイート",
+          "tag": "X全球",
+          "url": "http://twitter.com/search?q=%E3%83%80%E3%83%96%E3%83%AB%E3%83%8F%E3%83%BC%E3%83%88%E3%83%9C%E3%83%B3%E3%83%89&src=tren"
+        },
+        {
+          "rank": 37,
+          "title": "Alex Dunne",
+          "metric": "",
+          "tag": "X全球",
+          "url": "http://twitter.com/search?q=%22Alex+Dunne%22&src=tren"
+        },
+        {
+          "rank": 38,
+          "title": "125MaddeAnayasaFondaUygula",
+          "metric": "",
+          "tag": "X全球",
+          "url": "http://twitter.com/search?q=125MaddeAnayasaFondaUygula&src=tren"
+        },
+        {
+          "rank": 39,
+          "title": "Nikolaus",
+          "metric": "",
+          "tag": "X全球",
+          "url": "http://twitter.com/search?q=Nikolaus&src=tren"
+        },
+        {
+          "rank": 40,
+          "title": "MuratAgirelSerbestBirakilsin",
+          "metric": "",
+          "tag": "X全球",
+          "url": "http://twitter.com/search?q=MuratAgirelSerbestBirakilsin&src=tren"
+        },
+        {
+          "rank": 41,
+          "title": "Turkcell",
+          "metric": "",
+          "tag": "X全球",
+          "url": "http://twitter.com/search?q=Turkcell&src=tren"
+        },
+        {
+          "rank": 42,
+          "title": "FonMagdurlariGazeteciyle",
+          "metric": "",
+          "tag": "X全球",
+          "url": "http://twitter.com/search?q=FonMagdurlariGazeteciyle&src=tren"
+        },
+        {
+          "rank": 43,
+          "title": "かまいたち",
+          "metric": "",
+          "tag": "X全球",
+          "url": "http://twitter.com/search?q=%E3%81%8B%E3%81%BE%E3%81%84%E3%81%9F%E3%81%A1&src=tren"
+        },
+        {
+          "rank": 44,
+          "title": "鴨志田検定",
+          "metric": "",
+          "tag": "X全球",
+          "url": "http://twitter.com/search?q=%E9%B4%A8%E5%BF%97%E7%94%B0%E6%A4%9C%E5%AE%9A&src=tren"
+        },
+        {
+          "rank": 45,
+          "title": "警備員さん",
+          "metric": "",
+          "tag": "X全球",
+          "url": "http://twitter.com/search?q=%E8%AD%A6%E5%82%99%E5%93%A1%E3%81%95%E3%82%93&src=tren"
+        },
+        {
+          "rank": 46,
+          "title": "新型スカイライン",
+          "metric": "",
+          "tag": "X全球",
+          "url": "http://twitter.com/search?q=%E6%96%B0%E5%9E%8B%E3%82%B9%E3%82%AB%E3%82%A4%E3%83%A9%E3%82%A4%E3%83%B3&src=tren"
+        },
+        {
+          "rank": 47,
+          "title": "ココロヒトツ",
+          "metric": "",
+          "tag": "X全球",
+          "url": "http://twitter.com/search?q=%E3%82%B3%E3%82%B3%E3%83%AD%E3%83%92%E3%83%88%E3%83%84&src=tren"
+        },
+        {
+          "rank": 48,
+          "title": "年末特番",
+          "metric": "",
+          "tag": "X全球",
+          "url": "http://twitter.com/search?q=%E5%B9%B4%E6%9C%AB%E7%89%B9%E7%95%AA&src=tren"
+        },
+        {
+          "rank": 49,
+          "title": "ナショナル麻布",
+          "metric": "",
+          "tag": "X全球",
+          "url": "http://twitter.com/search?q=%E3%83%8A%E3%82%B7%E3%83%A7%E3%83%8A%E3%83%AB%E9%BA%BB%E5%B8%83&src=tren"
+        },
+        {
+          "rank": 50,
+          "title": "じさんじ学院",
+          "metric": "12,467件のツイート",
+          "tag": "X全球",
+          "url": "http://twitter.com/search?q=%E3%81%98%E3%81%95%E3%82%93%E3%81%98%E5%AD%A6%E9%99%A2&src=tren"
         }
       ]
     }
   ],
   "methodology_notes": [
-    "v2.4.1 管道标准：所有榜单数据来自真实工具检索（curl 采集 + 提取器解析），禁止编造。",
-    "L1官方源：抖音官方热搜API（iesdouyin.com，50条满额，status=ok，active_time 2026-12-06 13:31:27）；知乎官方热榜API（api.zhihu.com topstory/hot-list，本轮30条全量、detail_text热度完整「938 万热度」等，status=ok）。",
-    "L2聚合源：rebang.today（微博20条、B站19条；微博 s.weibo.com 登录墙、B站官方口径不足，均降级 L2 提取器）、whatshot.top（百度50条、快手50条、腾讯新闻50条满额）、今日头条Web热榜API（官方直连Web快照口径，50条满额，HotValue完整，partial）、twittrend.jp/world（X全球区50条，JST 14:23 快照）。",
-    "百度 top.baidu.com L1 本轮 curl 超时 http=000 不可达，按协议降级 L2 whatshot.top/news/baidu 成功提取50条，status=partial（较 R2/R3 的 unavailable 恢复）。",
-    "快手/腾讯新闻/百度：whatshot.top 本时刻均满额50条；热度原样保留（如「1066.7万」），名次与热度不单调不修正；源站未显示热度写「未显示」。",
-    "热度口径：各平台原始字面值保留（抖音 hot_value 整数如 12377057、微博「146万热度」、知乎「938 万热度」、头条 HotValue 整数如 81569017、快手「1066.7万」、百度「780.8万」、X「件ツイート数」），不换算、不相加。",
-    "R4 常规采集轮（非重检）：2026-12-06 为周日（weekday=6）非周一，缓存 monthly_people_fetch.json target_date=2026-12 与当月一致，needs_monthly_recheck=False，monthly_people.json 写空数组，构建层从工作区根缓存回填10人，未改写缓存；当日真实人物热点已并入 daily_people_top10 与 highlights。",
-    "X 平台无官方公开热度榜，固定采用 L2 聚合 Twittrend 全球（世界）趋势快照 https://twittrend.jp/world/ ，status=partial，快照 JST 14:23（=UTC+8 13:23），不伪装官方榜；metric保留「件ツイート数」原字面值，部分条目无推文数字面写「未显示」。",
-    "今日头条热度取自 Web热榜API HotValue 原始字段（如 81569017），逐条保留不做换算。",
+    "v2.4.1 管道标准：所有榜单数据来自真实工具检索（curl 采集 + 提取器解析），禁止编造；热度保留原字面值、不换算、不相加。",
+    "L1官方源：抖音官方热搜API（iesdouyin.com，50条满额，status=ok，active_time 2026-12-06 18:31:59）；知乎官方热榜API（api.zhihu.com topstory/hot-list，30条全量、detail_text热度完整，status=ok）。",
+    "L1 Web API：今日头条 Web 热榜 API（toutiao.com/hot-event/hot-board，50条满额、HotValue完整，status=partial，官方直连Web快照口径）。",
+    "L2聚合源：rebang.today（微博20条、B站19条；微博 s.weibo.com 登录墙、B站官方口径不足，均降级 L2 提取器）、whatshot.top（百度50条、快手49条、腾讯新闻50条）、twittrend.jp/world（X全球区50条，JST 19:22 快照=UTC+8 18:22）。",
+    "百度 top.baidu.com L1 本轮 curl 超时 rc=28/size=0 不可达，按协议降级 L2 whatshot.top/news/baidu 成功提取50条，status=partial（较 2026-12-05 的 unavailable 恢复）。",
+    "快手/腾讯新闻/百度 whatshot 本时刻均满额（快手49条、榜首热度span缺失写「未显示」）；名次与热度原样保留不修正。",
+    "热度口径：各平台原始字面值保留（抖音 hot_value 整数如 11893831、微博「105万热度」、知乎「957 万热度」、头条 HotValue 整数如 60896521、快手「1336.5万」、百度「780.9万」、X「件ツイート数」），不换算、不相加。",
+    "X 平台无官方公开热度榜，固定采用 L2 聚合 Twittrend 全球（世界）趋势快照，status=partial，快照 JST 19:22（=UTC+8 18:22），metric 保留「件ツイート数」原字面值、部分条目无推文数写「未显示」。",
+    "R3 常规采集轮（非重检）：2026-12-06 为周日（weekday=6）非周一，缓存 monthly_people_fetch.json target_date=2026-12 与当月一致，needs_monthly_recheck=False，monthly_people.json 写空数组、构建层从工作区根缓存回填10人，未改写缓存；当日真实人物热点已并入 daily_people_top10 与 highlights。",
     "快照时区均为 Asia/Shanghai（CST）。",
     "管道化说明（方案 B）：构建层从 data/raw/2026-12-06/ 标准输入组装，脚本不含任何词条字面量；异动雷达/平台 SLA/月度累计由历史快照计算。"
   ],
@@ -3556,108 +3476,88 @@
       "available": true,
       "new_events": [
         {
-          "title": "马航MH370失联12年后重启搜寻",
+          "title": "北京今冬最强降雪",
           "category": "社会民生",
           "platforms": [
-            "快手",
             "抖音",
-            "腾讯新闻",
-            "今日头条",
-            "百度"
+            "快手",
+            "百度",
+            "知乎"
           ],
           "rank": 1
         },
         {
-          "title": "北京下雪，北方迎降雪最强一天",
+          "title": "马航MH370失联12年后重启搜寻",
           "category": "社会民生",
           "platforms": [
-            "微博",
-            "抖音",
-            "今日头条",
             "快手",
-            "百度",
+            "今日头条",
+            "抖音",
             "腾讯新闻"
           ],
           "rank": 2
         },
         {
-          "title": "吴宜泽首登斯诺克世界第一",
+          "title": "吴宜泽成首位00后斯诺克世界第一",
           "category": "体育",
           "platforms": [
             "抖音",
             "今日头条",
-            "百度",
+            "快手",
+            "微博",
             "腾讯新闻"
           ],
           "rank": 3
         },
         {
-          "title": "纽约游行为遇害华人厨师梁杰才讨公道",
+          "title": "纽约遇害华人厨师梁杰才案",
           "category": "社会民生",
           "platforms": [
             "今日头条",
-            "百度",
             "快手",
-            "知乎",
-            "微博"
+            "微博",
+            "百度"
           ],
           "rank": 4
         },
         {
-          "title": "珠海/中国航展30周年首秀密集",
-          "category": "科技AI",
+          "title": "万吨大驱183舰命名珠海舰",
+          "category": "时政军事",
           "platforms": [
-            "知乎",
+            "快手",
             "腾讯新闻",
-            "今日头条",
             "百度"
           ],
           "rank": 5
         },
         {
-          "title": "「南天门计划」战机可原地垂直起飞",
+          "title": "珠海航展航天密集亮相",
           "category": "时政军事",
           "platforms": [
-            "腾讯新闻",
-            "百度"
+            "知乎",
+            "微博",
+            "今日头条",
+            "腾讯新闻"
           ],
           "rank": 6
         },
         {
-          "title": "吉坑隧道起火事故，国务院安委会约谈",
+          "title": "贵州煤矿探头被做手脚",
           "category": "社会民生",
           "platforms": [
-            "抖音",
-            "百度",
             "快手",
-            "今日头条"
+            "今日头条",
+            "百度"
           ],
           "rank": 7
         },
         {
-          "title": "曼联3:1考文垂终结连败",
-          "category": "体育",
-          "platforms": [
-            "抖音"
-          ],
-          "rank": 8
-        },
-        {
-          "title": "张雪峰离世后峰学蔚来或将拥抱AI",
+          "title": "《我不是药神》原型陆勇明年1月停药",
           "category": "社会民生",
           "platforms": [
-            "知乎"
+            "今日头条"
           ],
-          "rank": 9
-        },
-        {
-          "title": "比尔盖茨炮轰马斯克公开争执",
-          "category": "科技AI",
-          "platforms": [
-            "知乎",
-            "抖音"
-          ],
-          "rank": 10
+          "rank": 8
         }
       ],
       "gone_events": [
@@ -3756,115 +3656,115 @@
       "rank_moves": [],
       "platform_new_entries": {
         "微博": [
-          "OpenAI后量子迁移提前",
-          "中国深空探测新突破",
-          "北京下雪",
-          "北方大雪暴雪大暴雪来了",
-          "多方回应深圳27天女婴夭折",
-          "尖叫之夜数据",
-          "山东省考",
-          "张凌赫跑过去和田曦薇合影",
-          "故宫",
-          "曝江疏影结婚了"
+          "60万房贷钱炒币全爆仓",
+          "Anthropic和OpenAI罕见联合声明",
+          "乘客砸窗自救反被批评教育",
+          "华人厨师遭殴打去世检察官发声",
+          "南天门计划一战机原地垂直起飞",
+          "又有3550枚BTC被激活",
+          "吴宜泽6比4张安达",
+          "天问二号首次成功开展小行星采样",
+          "家里恶臭瘦十几斤竟因楼上私改管道",
+          "张凌赫点头回应田曦薇公主礼"
         ],
         "抖音": [
+          "2026CFS世界总决赛决战武汉",
           "2026上海马拉松鸣枪起跑",
-          "5米高花馍喜狮祝贺中餐申遗成功",
-          "TF家族也来跳要抱抱手势舞",
-          "一个人孤独的自由",
           "一代人有一代人的电子手办",
+          "一场雪解锁北京的中式浪漫",
           "东北没有让人失望的冬天",
           "云初令虞书欣手撕凤凰男全家",
-          "内娱进入神图单发时代",
-          "冷都女妆容的韩系御姐味拉满了",
-          "凯尔特人117:103战胜活塞"
+          "今年雪落故宫终于来了",
+          "任重蒋欣网速恐怕在我之上",
+          "关于我的属性",
+          "内娱进入神图单发时代"
         ],
         "知乎": [
+          "2627赛季英超联赛英超第14轮切尔西 3:0 利物浦，如何评价这场比赛？",
+          "BLG 离队视频被指区别对待，对此你怎么看？",
           "《家有儿女》主角一家的生活水平在中国社会算什么水平？",
+          "为什么张本智和的风评变好了？",
           "为什么户外圈爆火的纯羊毛速干衣，奥运会上的专业运动员几乎从来不穿？",
           "为什么是“一匹马”，却不是“一头马”？",
-          "为什么英语“black tea”会被中国人翻译为“红茶”？",
-          "为啥 AI 剧里的人脸长得都很像？是训练素材或模型局限只能生成这样的，还是工作人员偷懒只生成这样的？",
+          "为什么王漫妮在上海当个柜员，都能当出优越感，觉得比公务员强？",
           "刘冲带着Vogue时尚编辑精心搭配的优衣库系列，为什么会被说土？",
-          "华人厨师梁杰财遭美国未成年围殴致死，检方将申请把17 岁主嫌控罪升级为二级谋杀，目前定罪有哪些难点？",
-          "南京「零元面馆」殷巷店暂停营业，从免费到经营模式调整，停业是其必然结局吗？这类公益面馆落地有哪些难点？",
-          "如何看曼联切尔西争抢赵松源？",
-          "如何评价明日方舟SideStory活动剧情《星星不愿入睡》?"
+          "北京城区迎来今冬首场降雪，短时内遍地银装，你那里雪大吗？拍到了哪些好看的雪景？",
+          "南京「零元面馆」殷巷店暂停营业，从免费到经营模式调整，停业是其必然结局吗？这类公益面馆落地有哪些难点？"
         ],
         "B站": [
           "#手工制作绘本 我的第四本《狼笑了》 #改编 #寓言故事 #原创绘画 #生命是什么",
           "“当你背起母亲那一刻，就已经是你的成人礼了”",
           "《G T A : 上 海》",
-          "《临阵突破》",
-          "《白银之城》「代号：贪渎之屋」宣传PV | 贪渎之约",
+          "《病因找到了系列动画》（1~9合集）【AI全民制作人】",
           "《白银之城》公测前瞻特别节目回顾",
-          "【AI娘在大学】5~8集合集篇",
-          "【战双帕弥什】「愿你生于明日」版本PV",
+          "【ZYL】挽昼，新生之结65000分/绝境库萨里库44730",
+          "【传奇耐熬王】🫐蓝莓耐饿王....高难度芬兰地图资源极度匮乏😱下了船生命就要开始倒计时~",
+          "【抢先版】别人政客忙着捞选票， 我刷民生顺便狂赚美金!!!",
           "【独家】《灵笼:落子无悔》前瞻PV",
           "【独家】牧神记 第112集 陷阱"
         ],
         "百度": [
-          "1分钟了解吉坑隧道起火事故始末",
-          "42天1万5的月嫂被曝虐待婴儿",
-          "AI能破解密码 存在银行的钱还安全吗",
-          "“南天门计划”新机型可原地垂直起飞",
+          "00后研究生创业 120元1小时陪老人",
+          "211毕业生转行AI漫剧剪辑师月入8000",
+          "27天女婴候诊插队无果夭折",
+          "BLG运营被指控评内涵Bin",
+          "MH370搜寻公司签7000万美元对赌协议",
+          "“手搓”羽绒服图什么",
+          "“明天大雪节气 今天还在穿短袖”",
+          "“梁杰财就是我们”",
           "“爷爷手写退货申请书”是剧本",
-          "《情深深雨濛濛》梦萍扮演者近况",
-          "中国航展首公开无人机饱和攻击",
-          "伊朗：五艘油轮在霍尔木兹海峡爆炸",
-          "俄功勋飞行员抵珠海：这次不开飞机",
-          "北京下雪"
+          "上海 穿上短袖"
         ],
         "今日头条": [
+          "36岁满头白发母亲坟前看望去世孩子",
+          "400公里时速高铁的经济账",
           "“未来战士”来中国航展了",
           "《我不是药神》原型陆勇明年1月停药",
-          "丁常琴首战深马夺冠",
-          "北京下雪了",
-          "北京发布暴雪蓝色预警",
-          "南天门计划一战机可原地垂直起飞",
-          "南方冬天30度是怎么形成的",
-          "南方近500站打破12月高温纪录",
-          "吴宜泽首登斯诺克世界第一",
-          "国内成品油价格或迎上调"
+          "《逐玉》尖叫之夜获年度剧王",
+          "上海多种植物反季开花",
+          "专家解释新疆阿勒泰鹅毛大雪成因",
+          "为什么加息挡不住日元汇率暴跌",
+          "人民日报：静音车厢不应有掼蛋喧闹",
+          "伊称五艘油轮在霍尔木兹海峡以东爆炸"
         ],
         "快手": [
-          "C罗父子现身UFC沙特站",
+          "2026尖叫之夜",
+          "926男团盛典观察室集体秀才艺",
+          "一下雪北京就成了北平",
           "上海文印店老板回应甲亢哥跳舞",
-          "两岁宝宝照顾生理期狗狗",
-          "中国驻沙特使馆发布安全提醒",
-          "五哈特别篇开播",
-          "人民的苹果映照为民初心",
-          "刘晓艳来三角洲教四六级了",
-          "北京下雪啦",
-          "南方降温超20℃",
-          "国务院安委会办公室约谈泉州太原"
+          "上海海港vs云南玉昆",
+          "东北人餐桌上少不了粘豆包",
+          "中国多型新型装备首亮相珠海航展",
+          "亲吻的敌人深圳开机",
+          "人民文艺为人民",
+          "今晚8点国乒决战日本"
         ],
         "腾讯新闻": [
-          "30秒！带你感受陆军特战队员的压迫感",
-          "“到哪去了？像不见了一样……”歼-35A当着全场记者的镜头隐身消失",
+          "5万两白银打造的“永兴银楼”，再次流拍！",
           "“南天门计划”最新进展曝光",
-          "“投两万日赚三百”，多人称熟人介绍投资健康项目，两三个月后平台关闭老板失联；相关部门立案调查",
-          "“撞脸”胡歌的沈阳保洁大叔入职4A级景区，“继续做保洁工作”，直播间3万人在线观看，景区工作人员回应",
-          "“比offer先来的是应聘诈骗”，这局这么破",
+          "“夹紧屁股”助眠法真的有用吗？医生：有用，本质是放松训练，对长期久坐的人群格外友好，但千万别用力过猛",
           "“海马”号水下机器人完成1000潜次作业任务",
           "“看！这是我的飞机！”女飞行员揭秘歼-11BS到底有多“重”？",
-          "下周一起，美股要“通宵”了！港交所、日交所坐不住了",
+          "“超级央行周”来了，美联储加息几乎板上钉钉",
+          "上海徐家汇气温今再创新百年纪录！全市多个站点实况气温超30℃",
+          "不看BBC也得交钱？英国民众炸锅，有人怒斥BBC是“寄生虫”和“吸血鬼”",
+          "中国航展三十年的变与不变",
           "中央军委政治工作部、中央军委纪律检查委员会、中央军委监察委员会，联合表彰"
         ],
         "X": [
           "#HappyBUSDAY2026_D2",
+          "#PBBCollab3ThirdNomi",
           "#WilliamEstConcertD2",
-          "#timeleszファミリア",
-          "#โอ๋เอ๋อบอ้วม11เดือน",
-          "#調色マスター",
-          "ALL AURA AROUND JUHOON",
-          "Asians",
-          "Benavidez",
-          "Blessed Sunday",
-          "CL BIRTHDAY IN PHUKET D2"
+          "#いれいすライブレポ",
+          "#鉄腕DASH",
+          "125MaddeAnayasaFondaUygula",
+          "Alex Dunne",
+          "BBS BELA",
+          "BBS LORELAINE",
+          "BBS MIKEE"
         ]
       },
-      "summary": "较昨日新增 10 条事件、10 条退出、0 条位次变动；平台新增词条合计 90 条。"
+      "summary": "较昨日新增 8 条事件、10 条退出、0 条位次变动；平台新增词条合计 90 条。"
     },
     "sla": {
       "window_start": "2026-11-07",
@@ -3934,7 +3834,7 @@
             "unavailable": 1
           },
           "availability_rate": 0.429,
-          "tier": "L2"
+          "tier": "L1"
         },
         {
           "platform": "快手",
@@ -4019,8 +3919,9 @@
           "best_rank": 1,
           "platforms": [
             "今日头条",
+            "微博",
+            "快手",
             "抖音",
-            "百度",
             "腾讯新闻"
           ],
           "dates": [
@@ -4030,34 +3931,6 @@
         },
         {
           "rank": 4,
-          "name": "巴菲特",
-          "days_on_board": 2,
-          "best_rank": 3,
-          "platforms": [
-            "快手",
-            "抖音"
-          ],
-          "dates": [
-            "2026-12-03",
-            "2026-12-06"
-          ]
-        },
-        {
-          "rank": 5,
-          "name": "张雪峰",
-          "days_on_board": 2,
-          "best_rank": 4,
-          "platforms": [
-            "微博",
-            "知乎"
-          ],
-          "dates": [
-            "2026-12-03",
-            "2026-12-06"
-          ]
-        },
-        {
-          "rank": 6,
           "name": "特朗普",
           "days_on_board": 2,
           "best_rank": 5,
@@ -4070,36 +3943,7 @@
           ]
         },
         {
-          "rank": 7,
-          "name": "马斯克",
-          "days_on_board": 2,
-          "best_rank": 6,
-          "platforms": [
-            "今日头条",
-            "百度",
-            "知乎"
-          ],
-          "dates": [
-            "2026-12-04",
-            "2026-12-06"
-          ]
-        },
-        {
-          "rank": 8,
-          "name": "张展硕",
-          "days_on_board": 2,
-          "best_rank": 7,
-          "platforms": [
-            "抖音",
-            "腾讯新闻"
-          ],
-          "dates": [
-            "2026-12-04",
-            "2026-12-06"
-          ]
-        },
-        {
-          "rank": 9,
+          "rank": 5,
           "name": "“股神”巴菲特去世",
           "days_on_board": 1,
           "best_rank": 1,
@@ -4111,7 +3955,7 @@
           ]
         },
         {
-          "rank": 10,
+          "rank": 6,
           "name": "习近平",
           "days_on_board": 1,
           "best_rank": 1,
@@ -4121,6 +3965,58 @@
           ],
           "dates": [
             "2026-12-03"
+          ]
+        },
+        {
+          "rank": 7,
+          "name": "杜兰特（勇士-快船战）",
+          "days_on_board": 1,
+          "best_rank": 2,
+          "platforms": [
+            "今日头条",
+            "微博",
+            "抖音",
+            "百度"
+          ],
+          "dates": [
+            "2026-11-30"
+          ]
+        },
+        {
+          "rank": 8,
+          "name": "丁俊晖",
+          "days_on_board": 1,
+          "best_rank": 2,
+          "platforms": [
+            "快手",
+            "抖音"
+          ],
+          "dates": [
+            "2026-12-01"
+          ]
+        },
+        {
+          "rank": 9,
+          "name": "12月必跳的丁程鑫舞蹈挑战",
+          "days_on_board": 1,
+          "best_rank": 2,
+          "platforms": [
+            "抖音"
+          ],
+          "dates": [
+            "2026-12-02"
+          ]
+        },
+        {
+          "rank": 10,
+          "name": "李佳琦",
+          "days_on_board": 1,
+          "best_rank": 2,
+          "platforms": [
+            "微博"
+          ],
+          "dates": [
+            "2026-12-04"
           ]
         }
       ]
@@ -4455,47 +4351,39 @@
         }
       },
       "2026-12-06": {
-        "headline": "12月6日午间：马航MH370搜寻重启、北京迎今冬最强降雪、吴宜泽登顶斯诺克世界第一",
+        "headline": "12月6日17:30常规轮：北京迎今冬最强降雪、马航MH370搜寻重启、吴宜泽登顶斯诺克世界第一",
         "cross_platform_highlights": [
+          {
+            "title_or_person": "北京今冬最强降雪",
+            "category": "社会民生"
+          },
           {
             "title_or_person": "马航MH370失联12年后重启搜寻",
             "category": "社会民生"
           },
           {
-            "title_or_person": "北京下雪，北方迎降雪最强一天",
-            "category": "社会民生"
-          },
-          {
-            "title_or_person": "吴宜泽首登斯诺克世界第一",
+            "title_or_person": "吴宜泽成首位00后斯诺克世界第一",
             "category": "体育"
           },
           {
-            "title_or_person": "纽约游行为遇害华人厨师梁杰才讨公道",
+            "title_or_person": "纽约遇害华人厨师梁杰才案",
             "category": "社会民生"
           },
           {
-            "title_or_person": "珠海/中国航展30周年首秀密集",
-            "category": "科技AI"
-          },
-          {
-            "title_or_person": "「南天门计划」战机可原地垂直起飞",
+            "title_or_person": "万吨大驱183舰命名珠海舰",
             "category": "时政军事"
           },
           {
-            "title_or_person": "吉坑隧道起火事故，国务院安委会约谈",
+            "title_or_person": "珠海航展航天密集亮相",
+            "category": "时政军事"
+          },
+          {
+            "title_or_person": "贵州煤矿探头被做手脚",
             "category": "社会民生"
           },
           {
-            "title_or_person": "曼联3:1考文垂终结连败",
-            "category": "体育"
-          },
-          {
-            "title_or_person": "张雪峰离世后峰学蔚来或将拥抱AI",
+            "title_or_person": "《我不是药神》原型陆勇明年1月停药",
             "category": "社会民生"
-          },
-          {
-            "title_or_person": "比尔盖茨炮轰马斯克公开争执",
-            "category": "科技AI"
           }
         ],
         "platform_status": {
