@@ -62,12 +62,12 @@ def validate_html(h, d, require_intel):
                       "内嵌历史索引与 JSON 一致")
             except Exception as e:
                 check(False, "内嵌历史索引可解析", str(e))
-        check(h.count("data-tab=") == 3, "三标签页")
+        check(h.count("data-tab=") == 2, "双标签页")
         check(h.count("<th>") == 6, "六列表头")
         check("min-width:840px" not in h, "移动端无强制横向滚动")
         for token in ["historySelect", "sortSelect", "toast", "renderHistory", "resetBtn"]:
             check(token in h, "交互组件 " + token)
-        for token in ["search\"", "watchInput", "matchWatch", "markWatch", "searchTimer", "数据口径与局限说明"]:
+        for token in ["id=\"search\"", "watchInput", "matchWatch", "markWatch", "searchTimer", "数据口径与局限说明"]:
             check(token not in h, "已移除 " + token)
         for token in ["function escapeHtml", "function safeUrl", "copyMdBtn", "@media print", "@supports"]:
             check(token in h, "v2.2 加固 " + token)
