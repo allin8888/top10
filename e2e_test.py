@@ -38,10 +38,11 @@ def main():
             p.goto("file:///" + page.replace("\\", "/"), wait_until="load")
             rec("页面加载无 JS 错误", not errors, ";".join(errors)[:200])
 
-            # 三标签页切换
+            # 双标签页切换（v2.5：月度人物仅归档，不进页面）
             tabs = p.locator(".tab")
-            rec("三标签页存在", tabs.count() == 3, "count=%d" % tabs.count())
-            for i, label in enumerate(["每日热点事件", "每日热点人物 TOP10", "月度热点人物 TOP10"]):
+            rec("双标签页存在（v2.5）", tabs.count() == 2, "count=%d" % tabs.count())
+            rec("月度标签已移除（v2.5）", p.locator('[data-tab="monthly_people"]').count() == 0)
+            for i, label in enumerate(["每日热点事件", "每日热点人物 TOP10"]):
                 tabs.nth(i).click()
                 rows = p.locator("#tableBody tr:not(.empty-row)").count()
                 rec("标签[%s]有数据行" % label, rows > 0, "rows=%d" % rows)
@@ -54,8 +55,10 @@ def main():
                 rec("分类筛选后行数收缩", p.locator("#tableBody tr:not(.empty-row)").count() >= 0, "ok")
                 fb.nth(0).click()
 
-            # 自 v2.3 起：实时搜索与关注词订阅已取消（v2.4 沿用）
-            rec("实时搜索控件已移除", p.locator("#search").count() == 0)
+            # 自 v2.3 起旧搜索/关注词取消；v2.5 引入 quickSearch（唯一允许搜索实现）
+            rec("旧实时搜索控件已移除", p.locator("#search").count() == 0)
+            rec("v2.5 quickSearch 在场", p.locator("#quickSearch").count() == 1)
+            rec("v2.5 回到顶部按钮在场", p.locator("#toTop").count() == 1)
             rec("关注词控件已移除", p.locator("#watchInput").count() == 0)
             rec("口径审计区已移除", p.locator("#notes").count() == 0)
 
