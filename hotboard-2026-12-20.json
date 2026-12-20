@@ -1,0 +1,6515 @@
+{
+  "meta": {
+    "version": "2.4",
+    "mode": "daily_events",
+    "target_date": "2026-12-20",
+    "generated_at": "2026-12-20T08:47:42+08:00",
+    "active_platforms": [
+      "抖音",
+      "知乎",
+      "今日头条",
+      "微博",
+      "B站",
+      "百度",
+      "快手",
+      "腾讯新闻",
+      "X"
+    ],
+    "unavailable_platforms": [],
+    "pipeline_version": "2.4",
+    "monthly_target": "2026-12",
+    "view_mode": "unified_hotboard",
+    "history_window_days": 30,
+    "monthly_recheck": false,
+    "monthly_cache_target": "2026-12",
+    "schedule_times": [
+      "08:30",
+      "15:00",
+      "22:30"
+    ],
+    "x_board_source": "worldwide(woeid=1)",
+    "x_lang_priority": [
+      "zh",
+      "ja",
+      "en",
+      "other"
+    ]
+  },
+  "summary": {
+    "headline": "特朗普涉芯片台言论与日本安保三文件引爆时政，吴宜泽斯诺克逆转希金斯登顶抖音，章莹颖遇害10年热度回潮",
+    "key_themes": [
+      "特朗普涉芯片与台言论",
+      "日本安保三文件与扩军",
+      "吴宜泽斯诺克晋级决赛",
+      "章莹颖遇害10年",
+      "伍佳丽/魏东离世",
+      "复联5 口碑风波",
+      "石宇奇人机大战"
+    ]
+  },
+  "cross_platform_highlights": [
+    {
+      "rank": 1,
+      "title_or_person": "特朗普涉芯片与台言论，盛赞中美关系",
+      "brief": "知乎 #1 769 万热度；微博 #5 51.7万",
+      "reason": "特朗普涉华芯片、台表态与盛赞中美关系多平台并发（知乎 #1 / 微博 #5 / 快手 #20/#47 / 百度 #20）",
+      "category": "时政军事",
+      "platforms": [
+        "知乎",
+        "微博",
+        "快手",
+        "百度",
+        "今日头条"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "知乎",
+          "metric": "知乎 #1 769 万热度; 微博 #5 51.7万; 快手 #20 994.4万; 百度 #20 598.5万; 今日头条 #21 1576016"
+        }
+      ],
+      "sources": [
+        "https://api.zhihu.com/topstory/hot-list?limit=50"
+      ]
+    },
+    {
+      "rank": 2,
+      "title_or_person": "日本新「安保三文件」与远程导弹六连射引爆防务争议",
+      "brief": "今日头条 #1 11645276；快手 #33 956.1万",
+      "reason": "日本防务扩张、安保文件修订多平台共振（头条 #1 / 快手 #31 / 腾讯 #17 / 百度 #18）",
+      "category": "时政军事",
+      "platforms": [
+        "今日头条",
+        "快手",
+        "腾讯新闻",
+        "百度"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "今日头条",
+          "metric": "今日头条 #1 11645276; 快手 #33 956.1万; 腾讯新闻 #20 116.9万; 百度 #1 780.8万"
+        }
+      ],
+      "sources": [
+        "https://www.toutiao.com/hot-event/hot-board/?origin=toutiao_pc"
+      ]
+    },
+    {
+      "rank": 3,
+      "title_or_person": "斯诺克苏格兰赛吴宜泽 6:5 逆转希金斯晋级决赛，登顶抖音热榜",
+      "brief": "抖音 #1 12060555；快手 #18 1001.6万",
+      "reason": "斯诺克吴宜泽逆转希金斯晋级决赛，全网第一热点（抖音 #1 / 头条 #6 / 百度 #9 / 快手 #18）",
+      "category": "体育",
+      "platforms": [
+        "抖音",
+        "今日头条",
+        "百度",
+        "快手"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "抖音",
+          "metric": "抖音 #1 12060555; 今日头条 #6 7063217; 百度 #9 704.1万; 快手 #18 1001.6万"
+        }
+      ],
+      "sources": [
+        "https://www.iesdouyin.com/web/api/v2/hotsearch/billboard/word/"
+      ]
+    },
+    {
+      "rank": 4,
+      "title_or_person": "章莹颖遇害 10 年，遗体未寻、男友未成家再引热议",
+      "brief": "今日头条 #2 10537082；快手 #26 979.7万",
+      "reason": "悬案 10 年热度回潮，社会民生焦点（头条 #2 / 微博 #8 / 百度 #28/#36 / 快手 #26）",
+      "category": "社会民生",
+      "platforms": [
+        "今日头条",
+        "微博",
+        "百度",
+        "快手"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "今日头条",
+          "metric": "今日头条 #2 10537082; 快手 #26 979.7万; 微博 #8 26.6万; 百度 #48 330.5万"
+        }
+      ],
+      "sources": [
+        "https://www.toutiao.com/hot-event/hot-board/?origin=toutiao_pc"
+      ]
+    },
+    {
+      "rank": 5,
+      "title_or_person": "「中国好声音」歌手伍佳丽病逝，年仅 40 岁",
+      "brief": "快手 #3 1165.7万；微博 #4 66.3万",
+      "reason": "艺人离世四平台确认（快手 #3 / 头条 #13 / 微博 #4 / 抖音 #15）",
+      "category": "文娱",
+      "platforms": [
+        "快手",
+        "今日头条",
+        "微博",
+        "抖音"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "快手",
+          "metric": "快手 #3 1165.7万; 今日头条 #13 3507489; 微博 #4 66.3万; 抖音 #15 8529107"
+        }
+      ],
+      "sources": [
+        "https://whatshot.top/news/kuaishou?view=detail"
+      ]
+    },
+    {
+      "rank": 6,
+      "title_or_person": "导演魏东去世，享年 58 岁",
+      "brief": "百度 #5 742.8万；快手 #14 1011.5万",
+      "reason": "影视导演离世双平台确认（百度 #5 / 快手 #14）",
+      "category": "文娱",
+      "platforms": [
+        "百度",
+        "快手"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "百度",
+          "metric": "百度 #5 742.8万; 快手 #14 1011.5万"
+        }
+      ],
+      "sources": [
+        "https://whatshot.top/news/baidu?view=detail"
+      ]
+    },
+    {
+      "rank": 7,
+      "title_or_person": "《复仇者联盟 5》口碑塌，上映首日遭退票、预测总票房砍半",
+      "brief": "知乎 #29 57 万热度；B站 #26 234.2万",
+      "reason": "复联5 首日退票风波，文娱圈跨平台热议（知乎 #6/#29 / B站 #26 / 抖音 #26）",
+      "category": "文娱",
+      "platforms": [
+        "知乎",
+        "B站",
+        "抖音"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "知乎",
+          "metric": "知乎 #29 57 万热度; B站 #26 234.2万; 抖音 #26 7758850; 知乎 #29 57 万热度"
+        }
+      ],
+      "sources": [
+        "https://api.zhihu.com/topstory/hot-list?limit=50"
+      ]
+    },
+    {
+      "rank": 8,
+      "title_or_person": "羽毛球人机大战，石宇奇 2:1 逆转险胜机器人",
+      "brief": "百度 #31 495.7万；腾讯新闻 #12 141.5万",
+      "reason": "国羽人机大战上演，体育焦点（百度 #31 / 腾讯 #12）",
+      "category": "体育",
+      "platforms": [
+        "百度",
+        "腾讯新闻"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "百度",
+          "metric": "百度 #31 495.7万; 腾讯新闻 #12 141.5万"
+        }
+      ],
+      "sources": [
+        "https://whatshot.top/news/baidu?view=detail"
+      ]
+    },
+    {
+      "rank": 9,
+      "title_or_person": "李斌穿妻子旗下服饰出席活动引争议",
+      "brief": "今日头条 #9 5232560",
+      "reason": "车企老板穿自家品牌出席活动热议（头条 #9）",
+      "category": "财经",
+      "platforms": [
+        "今日头条"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "今日头条",
+          "metric": "今日头条 #9 5232560"
+        }
+      ],
+      "sources": [
+        "https://www.toutiao.com/hot-event/hot-board/?origin=toutiao_pc"
+      ]
+    },
+    {
+      "rank": 10,
+      "title_or_person": "郑智离任成都蓉城，降薪与数字谈不拢",
+      "brief": "腾讯新闻 #21 114.8万",
+      "reason": "中超郑智离任原因曝光，体育圈热议（腾讯 #21）",
+      "category": "体育",
+      "platforms": [
+        "腾讯新闻"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "腾讯新闻",
+          "metric": "腾讯新闻 #21 114.8万"
+        }
+      ],
+      "sources": [
+        "https://whatshot.top/news/qq-news?view=detail"
+      ]
+    },
+    {
+      "rank": 11,
+      "title_or_person": "多地鼓励「一周休 2.5 天」，4.5 天工作制扩散",
+      "brief": "今日头条 #5 7806062",
+      "reason": "工作制改革话题多平台扩散（头条 #20）",
+      "category": "社会民生",
+      "platforms": [
+        "今日头条"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "今日头条",
+          "metric": "今日头条 #5 7806062"
+        }
+      ],
+      "sources": [
+        "https://www.toutiao.com/hot-event/hot-board/?origin=toutiao_pc"
+      ]
+    }
+  ],
+  "daily_people_top10": [
+    {
+      "rank": 1,
+      "title_or_person": "吴宜泽",
+      "brief": "斯诺克苏格兰赛 6:5 逆转希金斯晋级决赛，登顶抖音全网第一热点",
+      "trigger": "逆转希金斯晋级决赛",
+      "category": "体育",
+      "platforms": [
+        "抖音",
+        "今日头条",
+        "百度",
+        "快手"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "抖音",
+          "metric": "抖音 #1 12060555; 今日头条 #6 7063217; 百度 #9 704.1万; 快手 #18 1001.6万"
+        }
+      ],
+      "sources": [
+        "https://www.iesdouyin.com/web/api/v2/hotsearch/billboard/word/"
+      ],
+      "reason": ""
+    },
+    {
+      "rank": 2,
+      "title_or_person": "特朗普",
+      "brief": "涉芯片与台言论、盛赞中美关系，多平台并发",
+      "trigger": "涉华芯片台言论",
+      "category": "时政军事",
+      "platforms": [
+        "知乎",
+        "微博",
+        "快手",
+        "百度",
+        "今日头条"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "知乎",
+          "metric": "知乎 #1 769 万热度; 微博 #5 51.7万; 快手 #20 994.4万; 百度 #20 598.5万"
+        }
+      ],
+      "sources": [
+        "https://api.zhihu.com/topstory/hot-list?limit=50"
+      ],
+      "reason": ""
+    },
+    {
+      "rank": 3,
+      "title_or_person": "章莹颖",
+      "brief": "遇害 10 年，遗体未寻、男友未成家再引热议",
+      "trigger": "悬案 10 年热度回潮",
+      "category": "社会民生",
+      "platforms": [
+        "今日头条",
+        "微博",
+        "百度",
+        "快手"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "今日头条",
+          "metric": "今日头条 #2 10537082; 快手 #26 979.7万; 微博 #8 26.6万"
+        }
+      ],
+      "sources": [
+        "https://www.toutiao.com/hot-event/hot-board/?origin=toutiao_pc"
+      ],
+      "reason": ""
+    },
+    {
+      "rank": 4,
+      "title_or_person": "伍佳丽",
+      "brief": "「中国好声音」歌手病逝，年仅 40 岁",
+      "trigger": "艺人离世",
+      "category": "文娱",
+      "platforms": [
+        "快手",
+        "今日头条",
+        "微博",
+        "抖音"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "快手",
+          "metric": "快手 #3 1165.7万; 今日头条 #13 3507489; 微博 #4 66.3万"
+        }
+      ],
+      "sources": [
+        "https://whatshot.top/news/kuaishou?view=detail"
+      ],
+      "reason": ""
+    },
+    {
+      "rank": 5,
+      "title_or_person": "刘德华",
+      "brief": "红馆演唱会半个港圈到场，本人公开朱丽倩结婚油画",
+      "trigger": "演唱会与婚讯",
+      "category": "文娱",
+      "platforms": [
+        "快手",
+        "今日头条",
+        "抖音"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "快手",
+          "metric": "快手 #25 981.6万; 今日头条 #12 3876375; 抖音 #16 8160717"
+        }
+      ],
+      "sources": [
+        "https://whatshot.top/news/kuaishou?view=detail"
+      ],
+      "reason": ""
+    },
+    {
+      "rank": 6,
+      "title_or_person": "石宇奇",
+      "brief": "「国羽一哥」人机大战 2:1 逆转险胜机器人，首局仅得 4 分",
+      "trigger": "人机大战逆转",
+      "category": "体育",
+      "platforms": [
+        "百度",
+        "腾讯新闻"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "百度",
+          "metric": "百度 #31 495.7万; 腾讯新闻 #12 141.5万"
+        }
+      ],
+      "sources": [
+        "https://whatshot.top/news/baidu?view=detail"
+      ],
+      "reason": ""
+    },
+    {
+      "rank": 7,
+      "title_or_person": "魏东",
+      "brief": "导演魏东去世，享年 58 岁",
+      "trigger": "导演离世",
+      "category": "文娱",
+      "platforms": [
+        "百度",
+        "快手"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "百度",
+          "metric": "百度 #5 742.8万; 快手 #14 1011.5万"
+        }
+      ],
+      "sources": [
+        "https://whatshot.top/news/baidu?view=detail"
+      ],
+      "reason": ""
+    },
+    {
+      "rank": 8,
+      "title_or_person": "罗素兄弟",
+      "brief": "直言《复联5》不打安全牌、上映前已清楚争议点，口碑与票房话题延续",
+      "trigger": "复联5 口碑争议",
+      "category": "文娱",
+      "platforms": [
+        "知乎",
+        "B站"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "知乎",
+          "metric": "知乎 #6 132 万热度; B站 #26 234.2万"
+        }
+      ],
+      "sources": [
+        "https://api.zhihu.com/topstory/hot-list?limit=50"
+      ],
+      "reason": ""
+    },
+    {
+      "rank": 9,
+      "title_or_person": "李斌",
+      "brief": "穿妻子旗下服饰出席活动引争议",
+      "trigger": "车企老板穿自家品牌",
+      "category": "财经",
+      "platforms": [
+        "今日头条"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "今日头条",
+          "metric": "今日头条 #9 5232560"
+        }
+      ],
+      "sources": [
+        "https://www.toutiao.com/hot-event/hot-board/?origin=toutiao_pc"
+      ],
+      "reason": ""
+    },
+    {
+      "rank": 10,
+      "title_or_person": "郑智",
+      "brief": "离任成都蓉城，媒体人称不接受降薪、数字谈不拢",
+      "trigger": "离任原因曝光",
+      "category": "体育",
+      "platforms": [
+        "腾讯新闻"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "腾讯新闻",
+          "metric": "腾讯新闻 #21 114.8万"
+        }
+      ],
+      "sources": [
+        "https://whatshot.top/news/qq-news?view=detail"
+      ],
+      "reason": ""
+    }
+  ],
+  "monthly_people_top10": [
+    {
+      "rank": 1,
+      "title_or_person": "特朗普",
+      "brief": "G20 迈阿密峰会：发文欢迎中美元首会晤、戴棒球帽赴会场，年内第四次中美高层会晤。",
+      "reason": "12-14 头条#2(15235140)、百度#2(771.4万)、微博「一起秒懂G20」多平台时政焦点，12 月 G20 主线人物。",
+      "category": "时政军事",
+      "platforms": [
+        "今日头条",
+        "百度",
+        "微博"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "今日头条",
+          "metric": "15235140（#2，12-14 快照）"
+        },
+        {
+          "platform": "百度",
+          "metric": "771.4万（#2，12-14 whatshot L2）"
+        },
+        {
+          "platform": "微博",
+          "metric": "「一起秒懂G20」多平台刷屏（#3）"
+        }
+      ],
+      "sources": [
+        "https://www.toutiao.com/hot-event/hot-board/?origin=toutiao_pc",
+        "https://www.zaobao.com"
+      ],
+      "verification": "多源交叉核验：12-14 头条#2+百度#2 双平台实时榜 + ddgs 复核 G20 迈阿密会晤为 12 月首要时政话题"
+    },
+    {
+      "rank": 2,
+      "title_or_person": "王楚钦",
+      "brief": "重返男单世界第二；WTT 香港总决赛与孙颖莎夺混双冠军。",
+      "reason": "12-14 微博#2(81万热度)，12-08 混双冠军多平台上榜，12 月国乒核心焦点。",
+      "category": "体育",
+      "platforms": [
+        "微博"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "微博",
+          "metric": "81万（#2，12-14 快照）"
+        }
+      ],
+      "sources": [
+        "https://rebang.today/?tab=weibo",
+        "https://www.sohu.com"
+      ],
+      "verification": "多源交叉核验：12-14 微博#2 实时榜 + 搜狐 WTT 混双冠军报道；ddgs 复核 12 月世界排名回升"
+    },
+    {
+      "rank": 3,
+      "title_or_person": "孙颖莎",
+      "brief": "WTT 香港总决赛女单 4-3 胜王艺迪夺冠，5 天夺 5 冠、获 56 万奖金。",
+      "reason": "12-14 抖音#12(7703792)、快手「孙颖莎」多平台上榜，12 月国乒女单头号热点。",
+      "category": "体育",
+      "platforms": [
+        "抖音",
+        "快手"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "抖音",
+          "metric": "7703792（#12，12-14 快照）"
+        }
+      ],
+      "sources": [
+        "https://www.iesdouyin.com/web/api/v2/hotsearch/billboard/word/",
+        "https://www.sohu.com"
+      ],
+      "verification": "多源交叉核验：12-14 抖音#12 实时榜 + 搜狐 12-11/12 「4夺总决赛女单冠军」报道；ddgs 复核 12 月仍为焦点"
+    },
+    {
+      "rank": 4,
+      "title_or_person": "雨果",
+      "brief": "WTT 香港总决赛男单 4-3 险胜户上隼辅，首夺总决赛男单冠军。",
+      "reason": "12-14 百度#7(723.3万)、知乎#3(338万)、微博#5「雨果总决赛冠军」多平台上榜。",
+      "category": "体育",
+      "platforms": [
+        "百度",
+        "知乎",
+        "微博"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "百度",
+          "metric": "723.3万（#7，12-14 whatshot L2）"
+        },
+        {
+          "platform": "知乎",
+          "metric": "338万（#3，12-14 L1 API）"
+        }
+      ],
+      "sources": [
+        "https://api.zhihu.com/topstory/hot-list?limit=30",
+        "https://www.zaker.com"
+      ],
+      "verification": "多源交叉核验：12-14 知乎#3+百度#7 双平台 + ZAKER 12-13「4-3 险胜户上隼辅首夺」报道；ddgs 复核"
+    },
+    {
+      "rank": 5,
+      "title_or_person": "赵丽颖",
+      "brief": "浪琴门店不当回复风波，母公司上半年营业利润降逾两成，品牌方致歉。",
+      "reason": "12-08 凤凰网/东方财富「浪琴向赵丽颖致歉」报道，12 月文娱代言热点。",
+      "category": "文娱",
+      "platforms": [
+        "微博",
+        "抖音"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "微博",
+          "metric": "抖音/微博文娱话题持续发酵（12-08 起）"
+        }
+      ],
+      "sources": [
+        "https://feng.ifeng.com",
+        "https://www.eastmoney.com"
+      ],
+      "verification": "多源交叉核验：凤凰网财经 12-08 + 东方财富 12-08「代言人风波近十年」双源一致；ddgs 复核 12 月发酵"
+    },
+    {
+      "rank": 6,
+      "title_or_person": "唐国强",
+      "brief": "74 岁相隔 32 年再塑诸葛亮，央视舞台亮相。",
+      "reason": "12-09/12 搜狐「央视一套官宣 74 岁唐国强重演经典」多平台报道，12 月文娱焦点。",
+      "category": "文娱",
+      "platforms": [
+        "微博",
+        "快手"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "微博",
+          "metric": "搜狐 12-11「74 岁唐国强再塑诸葛亮」多平台上榜"
+        }
+      ],
+      "sources": [
+        "https://www.sohu.com"
+      ],
+      "verification": "多源交叉核验：搜狐 12-09 央视官宣 + 12-11/12 舞台亮相报道；ddgs 复核 12 月 CCTV 播出信息一致"
+    },
+    {
+      "rank": 7,
+      "title_or_person": "马斯克",
+      "brief": "特斯拉 AI5 芯片算力提升 12 倍、Optimus 部署；微博「马斯克连发四个 Wow」。",
+      "reason": "12-12 微博热搜「马斯克连发四个 Wow」、12-08 GitHub huashu-skills，12 月科技 AI 焦点。",
+      "category": "科技AI",
+      "platforms": [
+        "微博",
+        "X"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "微博",
+          "metric": "「马斯克连发四个Wow」12-12 热搜榜"
+        }
+      ],
+      "sources": [
+        "https://www.sina.com.cn",
+        "https://www.ithome.com"
+      ],
+      "verification": "多源交叉核验：新浪 12-12「马斯克连发四个Wow」热搜 + 快科技 11-25 特斯拉 AI5 芯片算力报道；ddgs 复核科技线"
+    },
+    {
+      "rank": 8,
+      "title_or_person": "吴宜泽",
+      "brief": "斯诺克锁定世界第一，成史上第三年轻纪录保持者。",
+      "reason": "12-13 搜狐「吴宜泽锁定世界第一，赵心童纪录保持 99 天」，12 月体育焦点。",
+      "category": "体育",
+      "platforms": [
+        "腾讯新闻",
+        "百度"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "腾讯新闻",
+          "metric": "搜狐 12-13「中国斯诺克大获全胜，吴宜泽」多平台上榜"
+        }
+      ],
+      "sources": [
+        "https://www.sohu.com"
+      ],
+      "verification": "多源交叉核验：搜狐 12-13「锁定世界第一」+ 12-06/13 三篇报道一致；ddgs 复核 12 月斯诺克焦点"
+    },
+    {
+      "rank": 9,
+      "title_or_person": "拉夫罗夫",
+      "brief": "俄外长抵达美国迈阿密，出席 G20 相关外交活动。",
+      "reason": "12-14 抖音#1(12137170)，G20 迈阿密峰会外交线焦点。",
+      "category": "时政军事",
+      "platforms": [
+        "抖音"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "抖音",
+          "metric": "12137170（#1，12-14 快照）"
+        }
+      ],
+      "sources": [
+        "https://www.iesdouyin.com/web/api/v2/hotsearch/billboard/word/"
+      ],
+      "verification": "多源交叉核验：12-14 抖音#1 实时榜 + G20 迈阿密峰会外交背景；ddgs 复核 G20 俄方出席"
+    },
+    {
+      "rank": 10,
+      "title_or_person": "杨超越",
+      "brief": "相关作品豆瓣 8.0，12 月热度持续发酵。",
+      "reason": "12 月文娱线持续上榜，豆瓣 8.0 数据与热榜话题吻合。",
+      "category": "文娱",
+      "platforms": [
+        "知乎",
+        "微博"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "知乎",
+          "metric": "豆瓣 8.0 数据与 12 月热榜话题吻合（待核实）"
+        }
+      ],
+      "sources": [
+        "https://www.zhihu.com"
+      ],
+      "verification": "单源核验+依据：知乎热榜话题 + 豆瓣 8.0 数据；12 月持续发酵，第二独立源待核实"
+    }
+  ],
+  "platform_boards": [
+    {
+      "platform": "抖音",
+      "status": "ok",
+      "snapshot_time": "2026-12-20 08:37:26（L1 官方 API active_time=2026-12-20 08:37:26 快照，UTC+8）",
+      "source_url": "https://www.iesdouyin.com/web/api/v2/hotsearch/billboard/word/",
+      "items": [
+        {
+          "rank": 1,
+          "title": "吴宜泽6:5希金斯晋级决赛",
+          "metric": "12060555",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/%E5%90%B4%E5%AE%9C%E6%B3%BD6%3A5%E5%B8%8C%E9%87%91%E6%96%AF%E6%99%8B%E7%BA%A7%E5%86%B3%E8%B5%9B",
+          "source_rank": 1
+        },
+        {
+          "rank": 2,
+          "title": "西湖初雪美成古风壁纸",
+          "metric": "12001040",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/%E8%A5%BF%E6%B9%96%E5%88%9D%E9%9B%AA%E7%BE%8E%E6%88%90%E5%8F%A4%E9%A3%8E%E5%A3%81%E7%BA%B8",
+          "source_rank": 2
+        },
+        {
+          "rank": 3,
+          "title": "农业强链激发乡村新活力",
+          "metric": "11960722",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/%E5%86%9C%E4%B8%9A%E5%BC%BA%E9%93%BE%E6%BF%80%E5%8F%91%E4%B9%A1%E6%9D%91%E6%96%B0%E6%B4%BB%E5%8A%9B",
+          "source_rank": 3
+        },
+        {
+          "rank": 4,
+          "title": "特朗普警告韩国不给钱就撤军",
+          "metric": "11313921",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/%E7%89%B9%E6%9C%97%E6%99%AE%E8%AD%A6%E5%91%8A%E9%9F%A9%E5%9B%BD%E4%B8%8D%E7%BB%99%E9%92%B1%E5%B0%B1%E6%92%A4%E5%86%9B",
+          "source_rank": 4
+        },
+        {
+          "rank": 5,
+          "title": "2026最值得打卡的机位",
+          "metric": "10564230",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/2026%E6%9C%80%E5%80%BC%E5%BE%97%E6%89%93%E5%8D%A1%E7%9A%84%E6%9C%BA%E4%BD%8D",
+          "source_rank": 5
+        },
+        {
+          "rank": 6,
+          "title": "2026南宁马拉松开跑",
+          "metric": "10430619",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/2026%E5%8D%97%E5%AE%81%E9%A9%AC%E6%8B%89%E6%9D%BE%E5%BC%80%E8%B7%91",
+          "source_rank": 6
+        },
+        {
+          "rank": 7,
+          "title": "全网沦陷雪中悍刀行",
+          "metric": "9283359",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/%E5%85%A8%E7%BD%91%E6%B2%A6%E9%99%B7%E9%9B%AA%E4%B8%AD%E6%82%8D%E5%88%80%E8%A1%8C",
+          "source_rank": 7
+        },
+        {
+          "rank": 8,
+          "title": "武动乾坤林动绝境反杀",
+          "metric": "9270770",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/%E6%AD%A6%E5%8A%A8%E4%B9%BE%E5%9D%A4%E6%9E%97%E5%8A%A8%E7%BB%9D%E5%A2%83%E5%8F%8D%E6%9D%80",
+          "source_rank": 8
+        },
+        {
+          "rank": 9,
+          "title": "2027考研开考",
+          "metric": "9268446",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/2027%E8%80%83%E7%A0%94%E5%BC%80%E8%80%83",
+          "source_rank": 9
+        },
+        {
+          "rank": 10,
+          "title": "澳门回归祖国27周年",
+          "metric": "9075498",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/%E6%BE%B3%E9%97%A8%E5%9B%9E%E5%BD%92%E7%A5%96%E5%9B%BD27%E5%91%A8%E5%B9%B4",
+          "source_rank": 10
+        },
+        {
+          "rank": 11,
+          "title": "周跃龙连赢四局逆转威尔逊",
+          "metric": "9011553",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/%E5%91%A8%E8%B7%83%E9%BE%99%E8%BF%9E%E8%B5%A2%E5%9B%9B%E5%B1%80%E9%80%86%E8%BD%AC%E5%A8%81%E5%B0%94%E9%80%8A",
+          "source_rank": 11
+        },
+        {
+          "rank": 12,
+          "title": "杭州初雪西湖开启抗雪防冻模式",
+          "metric": "8848488",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/%E6%9D%AD%E5%B7%9E%E5%88%9D%E9%9B%AA%E8%A5%BF%E6%B9%96%E5%BC%80%E5%90%AF%E6%8A%97%E9%9B%AA%E9%98%B2%E5%86%BB%E6%A8%A1%E5%BC%8F",
+          "source_rank": 12
+        },
+        {
+          "rank": 13,
+          "title": "热敏纸经常摸会致癌吗",
+          "metric": "8821254",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/%E7%83%AD%E6%95%8F%E7%BA%B8%E7%BB%8F%E5%B8%B8%E6%91%B8%E4%BC%9A%E8%87%B4%E7%99%8C%E5%90%97",
+          "source_rank": 13
+        },
+        {
+          "rank": 14,
+          "title": "不小心拍出了人生街拍",
+          "metric": "8745721",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/%E4%B8%8D%E5%B0%8F%E5%BF%83%E6%8B%8D%E5%87%BA%E4%BA%86%E4%BA%BA%E7%94%9F%E8%A1%97%E6%8B%8D",
+          "source_rank": 14
+        },
+        {
+          "rank": 15,
+          "title": "歌手伍佳丽病逝年仅40岁",
+          "metric": "8529107",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/%E6%AD%8C%E6%89%8B%E4%BC%8D%E4%BD%B3%E4%B8%BD%E7%97%85%E9%80%9D%E5%B9%B4%E4%BB%8540%E5%B2%81",
+          "source_rank": 15
+        },
+        {
+          "rank": 16,
+          "title": "刘德华香港演唱会直拍",
+          "metric": "8160717",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/%E5%88%98%E5%BE%B7%E5%8D%8E%E9%A6%99%E6%B8%AF%E6%BC%94%E5%94%B1%E4%BC%9A%E7%9B%B4%E6%8B%8D",
+          "source_rank": 16
+        },
+        {
+          "rank": 17,
+          "title": "心诉观后感",
+          "metric": "7844371",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/%E5%BF%83%E8%AF%89%E8%A7%82%E5%90%8E%E6%84%9F",
+          "source_rank": 17
+        },
+        {
+          "rank": 18,
+          "title": "同曦董事长质疑CBA裁判判罚",
+          "metric": "7840711",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/%E5%90%8C%E6%9B%A6%E8%91%A3%E4%BA%8B%E9%95%BF%E8%B4%A8%E7%96%91CBA%E8%A3%81%E5%88%A4%E5%88%A4%E7%BD%9A",
+          "source_rank": 18
+        },
+        {
+          "rank": 19,
+          "title": "新年将至手势舞",
+          "metric": "7815817",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/%E6%96%B0%E5%B9%B4%E5%B0%86%E8%87%B3%E6%89%8B%E5%8A%BF%E8%88%9E",
+          "source_rank": 19
+        },
+        {
+          "rank": 20,
+          "title": "抖音非遗年终大赏来了",
+          "metric": "7806676",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/%E6%8A%96%E9%9F%B3%E9%9D%9E%E9%81%97%E5%B9%B4%E7%BB%88%E5%A4%A7%E8%B5%8F%E6%9D%A5%E4%BA%86",
+          "source_rank": 20
+        },
+        {
+          "rank": 21,
+          "title": "广州马拉松我来了",
+          "metric": "7801997",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/%E5%B9%BF%E5%B7%9E%E9%A9%AC%E6%8B%89%E6%9D%BE%E6%88%91%E6%9D%A5%E4%BA%86",
+          "source_rank": 21
+        },
+        {
+          "rank": 22,
+          "title": "这届网友开始自己手搓春晚短片",
+          "metric": "7783202",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/%E8%BF%99%E5%B1%8A%E7%BD%91%E5%8F%8B%E5%BC%80%E5%A7%8B%E8%87%AA%E5%B7%B1%E6%89%8B%E6%90%93%E6%98%A5%E6%99%9A%E7%9F%AD%E7%89%87",
+          "source_rank": 22
+        },
+        {
+          "rank": 23,
+          "title": "永劫无间凡人修仙传联动",
+          "metric": "7778476",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/%E6%B0%B8%E5%8A%AB%E6%97%A0%E9%97%B4%E5%87%A1%E4%BA%BA%E4%BF%AE%E4%BB%99%E4%BC%A0%E8%81%94%E5%8A%A8",
+          "source_rank": 23
+        },
+        {
+          "rank": 24,
+          "title": "王嘉尔合肥演唱会",
+          "metric": "7771657",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/%E7%8E%8B%E5%98%89%E5%B0%94%E5%90%88%E8%82%A5%E6%BC%94%E5%94%B1%E4%BC%9A",
+          "source_rank": 24
+        },
+        {
+          "rank": 25,
+          "title": "王小羽vs羽毛球机器人",
+          "metric": "7766575",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/%E7%8E%8B%E5%B0%8F%E7%BE%BDvs%E7%BE%BD%E6%AF%9B%E7%90%83%E6%9C%BA%E5%99%A8%E4%BA%BA",
+          "source_rank": 25
+        },
+        {
+          "rank": 26,
+          "title": "复联5细节越扒越有",
+          "metric": "7758850",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/%E5%A4%8D%E8%81%945%E7%BB%86%E8%8A%82%E8%B6%8A%E6%89%92%E8%B6%8A%E6%9C%89",
+          "source_rank": 26
+        },
+        {
+          "rank": 27,
+          "title": "周末熟人见面不咕嘟",
+          "metric": "7756634",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/%E5%91%A8%E6%9C%AB%E7%86%9F%E4%BA%BA%E8%A7%81%E9%9D%A2%E4%B8%8D%E5%92%95%E5%98%9F",
+          "source_rank": 27
+        },
+        {
+          "rank": 28,
+          "title": "剑出鞘恩怨了谁笑",
+          "metric": "7750742",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/%E5%89%91%E5%87%BA%E9%9E%98%E6%81%A9%E6%80%A8%E4%BA%86%E8%B0%81%E7%AC%91",
+          "source_rank": 28
+        },
+        {
+          "rank": 29,
+          "title": "雪花多舍不得冬天",
+          "metric": "7750558",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/%E9%9B%AA%E8%8A%B1%E5%A4%9A%E8%88%8D%E4%B8%8D%E5%BE%97%E5%86%AC%E5%A4%A9",
+          "source_rank": 29
+        },
+        {
+          "rank": 30,
+          "title": "檀健次看长沙初雪",
+          "metric": "7737532",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/%E6%AA%80%E5%81%A5%E6%AC%A1%E7%9C%8B%E9%95%BF%E6%B2%99%E5%88%9D%E9%9B%AA",
+          "source_rank": 30
+        },
+        {
+          "rank": 31,
+          "title": "今年考研政治难吗",
+          "metric": "7736561",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/%E4%BB%8A%E5%B9%B4%E8%80%83%E7%A0%94%E6%94%BF%E6%B2%BB%E9%9A%BE%E5%90%97",
+          "source_rank": 31
+        },
+        {
+          "rank": 32,
+          "title": "冷都女的衣橱不止黑色",
+          "metric": "7732553",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/%E5%86%B7%E9%83%BD%E5%A5%B3%E7%9A%84%E8%A1%A3%E6%A9%B1%E4%B8%8D%E6%AD%A2%E9%BB%91%E8%89%B2",
+          "source_rank": 32
+        },
+        {
+          "rank": 33,
+          "title": "火影手游coke杯官宣",
+          "metric": "7730670",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/%E7%81%AB%E5%BD%B1%E6%89%8B%E6%B8%B8coke%E6%9D%AF%E5%AE%98%E5%AE%A3",
+          "source_rank": 33
+        },
+        {
+          "rank": 34,
+          "title": "终于知道黄子韬在家跳啥舞了",
+          "metric": "7729591",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/%E7%BB%88%E4%BA%8E%E7%9F%A5%E9%81%93%E9%BB%84%E5%AD%90%E9%9F%AC%E5%9C%A8%E5%AE%B6%E8%B7%B3%E5%95%A5%E8%88%9E%E4%BA%86",
+          "source_rank": 34
+        },
+        {
+          "rank": 35,
+          "title": "考研英语二难度",
+          "metric": "7727462",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/%E8%80%83%E7%A0%94%E8%8B%B1%E8%AF%AD%E4%BA%8C%E9%9A%BE%E5%BA%A6",
+          "source_rank": 35
+        },
+        {
+          "rank": 36,
+          "title": "锐评考研英语一",
+          "metric": "7727049",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/%E9%94%90%E8%AF%84%E8%80%83%E7%A0%94%E8%8B%B1%E8%AF%AD%E4%B8%80",
+          "source_rank": 36
+        },
+        {
+          "rank": 37,
+          "title": "隐瞒之事每个人都好疯",
+          "metric": "7726606",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/%E9%9A%90%E7%9E%92%E4%B9%8B%E4%BA%8B%E6%AF%8F%E4%B8%AA%E4%BA%BA%E9%83%BD%E5%A5%BD%E7%96%AF",
+          "source_rank": 37
+        },
+        {
+          "rank": 38,
+          "title": "当你的发丝微乱有阵风吹过",
+          "metric": "7723394",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/%E5%BD%93%E4%BD%A0%E7%9A%84%E5%8F%91%E4%B8%9D%E5%BE%AE%E4%B9%B1%E6%9C%89%E9%98%B5%E9%A3%8E%E5%90%B9%E8%BF%87",
+          "source_rank": 38
+        },
+        {
+          "rank": 39,
+          "title": "小个子的跨年穿搭",
+          "metric": "7719954",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/%E5%B0%8F%E4%B8%AA%E5%AD%90%E7%9A%84%E8%B7%A8%E5%B9%B4%E7%A9%BF%E6%90%AD",
+          "source_rank": 39
+        },
+        {
+          "rank": 40,
+          "title": "烽火夸雪中动画做得好",
+          "metric": "7719358",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/%E7%83%BD%E7%81%AB%E5%A4%B8%E9%9B%AA%E4%B8%AD%E5%8A%A8%E7%94%BB%E5%81%9A%E5%BE%97%E5%A5%BD",
+          "source_rank": 40
+        },
+        {
+          "rank": 41,
+          "title": "水手服配高跟鞋穿搭",
+          "metric": "7716329",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/%E6%B0%B4%E6%89%8B%E6%9C%8D%E9%85%8D%E9%AB%98%E8%B7%9F%E9%9E%8B%E7%A9%BF%E6%90%AD",
+          "source_rank": 41
+        },
+        {
+          "rank": 42,
+          "title": "王鹤棣回应自己身上最离谱的新闻",
+          "metric": "7716135",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/%E7%8E%8B%E9%B9%A4%E6%A3%A3%E5%9B%9E%E5%BA%94%E8%87%AA%E5%B7%B1%E8%BA%AB%E4%B8%8A%E6%9C%80%E7%A6%BB%E8%B0%B1%E7%9A%84%E6%96%B0%E9%97%BB",
+          "source_rank": 42
+        },
+        {
+          "rank": 43,
+          "title": "雪中悍刀行动画世子归来",
+          "metric": "7712626",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/%E9%9B%AA%E4%B8%AD%E6%82%8D%E5%88%80%E8%A1%8C%E5%8A%A8%E7%94%BB%E4%B8%96%E5%AD%90%E5%BD%92%E6%9D%A5",
+          "source_rank": 43
+        },
+        {
+          "rank": 44,
+          "title": "雪中徐家军全员硬骨头",
+          "metric": "7702899",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/%E9%9B%AA%E4%B8%AD%E5%BE%90%E5%AE%B6%E5%86%9B%E5%85%A8%E5%91%98%E7%A1%AC%E9%AA%A8%E5%A4%B4",
+          "source_rank": 44
+        },
+        {
+          "rank": 45,
+          "title": "抖音画师集体请客吃粮",
+          "metric": "7695409",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/%E6%8A%96%E9%9F%B3%E7%94%BB%E5%B8%88%E9%9B%86%E4%BD%93%E8%AF%B7%E5%AE%A2%E5%90%83%E7%B2%AE",
+          "source_rank": 45
+        },
+        {
+          "rank": 46,
+          "title": "恭喜老己拿到大奖状了",
+          "metric": "7693025",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/%E6%81%AD%E5%96%9C%E8%80%81%E5%B7%B1%E6%8B%BF%E5%88%B0%E5%A4%A7%E5%A5%96%E7%8A%B6%E4%BA%86",
+          "source_rank": 46
+        },
+        {
+          "rank": 47,
+          "title": "小姨牌噜噜鞋太可爱了叭",
+          "metric": "7692824",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/%E5%B0%8F%E5%A7%A8%E7%89%8C%E5%99%9C%E5%99%9C%E9%9E%8B%E5%A4%AA%E5%8F%AF%E7%88%B1%E4%BA%86%E5%8F%AD",
+          "source_rank": 47
+        },
+        {
+          "rank": 48,
+          "title": "10后最强小孩哥硬碰许涛",
+          "metric": "7690226",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/10%E5%90%8E%E6%9C%80%E5%BC%BA%E5%B0%8F%E5%AD%A9%E5%93%A5%E7%A1%AC%E7%A2%B0%E8%AE%B8%E6%B6%9B",
+          "source_rank": 48
+        },
+        {
+          "rank": 49,
+          "title": "吃货界有自己的年度大考",
+          "metric": "7690174",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/%E5%90%83%E8%B4%A7%E7%95%8C%E6%9C%89%E8%87%AA%E5%B7%B1%E7%9A%84%E5%B9%B4%E5%BA%A6%E5%A4%A7%E8%80%83",
+          "source_rank": 49
+        },
+        {
+          "rank": 50,
+          "title": "复联5结尾最后一分钟好震撼",
+          "metric": "7689525",
+          "tag": "抖音热搜",
+          "url": "https://www.douyin.com/search/%E5%A4%8D%E8%81%945%E7%BB%93%E5%B0%BE%E6%9C%80%E5%90%8E%E4%B8%80%E5%88%86%E9%92%9F%E5%A5%BD%E9%9C%87%E6%92%BC",
+          "source_rank": 50
+        }
+      ]
+    },
+    {
+      "platform": "知乎",
+      "status": "ok",
+      "snapshot_time": "2026-12-20 08:40（UTC+8）（L1 官方热榜 API，30 条全量，UTC+8）",
+      "source_url": "https://api.zhihu.com/topstory/hot-list?limit=50",
+      "items": [
+        {
+          "rank": 1,
+          "title": "如何看待特朗普称「芯片是在中国生产的，准确说是中国台湾，我们讨论不把芯片卖给生产芯片的地方相当荒唐」？",
+          "metric": "769 万热度",
+          "tag": "知乎热榜",
+          "url": "https://www.zhihu.com/question/2117742550350160135",
+          "source_rank": 1
+        },
+        {
+          "rank": 2,
+          "title": "日本关西经济界代表团将访问北京，访华团规模约 80 人，释放了哪些信号？哪些信息值得关注？",
+          "metric": "280 万热度",
+          "tag": "知乎热榜",
+          "url": "https://www.zhihu.com/question/2117654940298638639",
+          "source_rank": 2
+        },
+        {
+          "rank": 3,
+          "title": "郑州一烧烤店遭同行刷近千条恶意差评，3元一条的差评拖垮60万的小店，暴露出哪些问题？商家该如何维权？",
+          "metric": "189 万热度",
+          "tag": "知乎热榜",
+          "url": "https://www.zhihu.com/question/2117644265862067478",
+          "source_rank": 3
+        },
+        {
+          "rank": 4,
+          "title": "怎么看 OpenAI 用AI给 DeepSeek 和 Kimi 做性能优化，推理速度最高提升116%？",
+          "metric": "165 万热度",
+          "tag": "知乎热榜",
+          "url": "https://www.zhihu.com/question/2117571799584133320",
+          "source_rank": 4
+        },
+        {
+          "rank": 5,
+          "title": "“004型航母”会成为全球史上最大战舰吗？",
+          "metric": "144 万热度",
+          "tag": "知乎热榜",
+          "url": "https://www.zhihu.com/question/2007777533496677142",
+          "source_rank": 5
+        },
+        {
+          "rank": 6,
+          "title": "罗素兄弟直言《复联 5》不是打安全牌的电影，上映前已清楚哪里会有争议，并深思熟虑过，怎样看待这一表态？",
+          "metric": "132 万热度",
+          "tag": "知乎热榜",
+          "url": "https://www.zhihu.com/question/2117579452280595716",
+          "source_rank": 6
+        },
+        {
+          "rank": 7,
+          "title": "胖东来称卡蓓诺洗发水品牌和质量没有问题，是因价格及品牌营销模式问题下架，是这样吗？后续将如何处理？",
+          "metric": "124 万热度",
+          "tag": "知乎热榜",
+          "url": "https://www.zhihu.com/question/2117704458897584565",
+          "source_rank": 7
+        },
+        {
+          "rank": 8,
+          "title": "如何看待比亚迪在英国硬刚捷豹路虎，正式起诉依法维护自身设计权益？",
+          "metric": "92 万热度",
+          "tag": "知乎热榜",
+          "url": "https://www.zhihu.com/question/2116843018527438646",
+          "source_rank": 8
+        },
+        {
+          "rank": 9,
+          "title": "中国移动设计院因围标串标被暂停全军采购资格，什么是围标串标？哪些信息值得关注？",
+          "metric": "91 万热度",
+          "tag": "知乎热榜",
+          "url": "https://www.zhihu.com/question/2117254698457744552",
+          "source_rank": 9
+        },
+        {
+          "rank": 10,
+          "title": "博主称向甘肃灾区捐款 100 万元，实际仅捐 0.1 元，已被行政拘留，他还将承担哪些法律责任？",
+          "metric": "89 万热度",
+          "tag": "知乎热榜",
+          "url": "https://www.zhihu.com/question/2117004512871446450",
+          "source_rank": 10
+        },
+        {
+          "rank": 11,
+          "title": "网友拍到哈尔滨极地公园的企鹅抖个不停，是因为冷吗？为啥企鹅也会被冻得发抖？",
+          "metric": "86 万热度",
+          "tag": "知乎热榜",
+          "url": "https://www.zhihu.com/question/2116295283046999441",
+          "source_rank": 11
+        },
+        {
+          "rank": 12,
+          "title": "Science 把 2026 年度科学突破授予「AI 改变数学」，对于这个结果你会意外吗？",
+          "metric": "85 万热度",
+          "tag": "知乎热榜",
+          "url": "https://www.zhihu.com/question/2117316254675628189",
+          "source_rank": 12
+        },
+        {
+          "rank": 13,
+          "title": "英国首相伯纳姆提议废除近700年历史的贵族院，王室罕见表态，他能做到么，君主立宪制会受影响吗？",
+          "metric": "84 万热度",
+          "tag": "知乎热榜",
+          "url": "https://www.zhihu.com/question/2116993718838416263",
+          "source_rank": 13
+        },
+        {
+          "rank": 14,
+          "title": "如何评价《现在就出发4》最后一期金晨回归？",
+          "metric": "83 万热度",
+          "tag": "知乎热榜",
+          "url": "https://www.zhihu.com/question/2116604214394753666",
+          "source_rank": 14
+        },
+        {
+          "rank": 15,
+          "title": "怎么看 DeepSeek 回应用 Claude Code 跑分，称绝不会像某些模型一样只适配自家产品？",
+          "metric": "76 万热度",
+          "tag": "知乎热榜",
+          "url": "https://www.zhihu.com/question/2117543860473684943",
+          "source_rank": 15
+        },
+        {
+          "rank": 16,
+          "title": "为什么王力宏这种六边形战士都会在婚恋上翻车？",
+          "metric": "76 万热度",
+          "tag": "知乎热榜",
+          "url": "https://www.zhihu.com/question/2116642261735949983",
+          "source_rank": 16
+        },
+        {
+          "rank": 17,
+          "title": "服务器 DDR5 内存现货价格较峰值下跌近四成，为啥装电脑买内存还是这么贵？现在继续当「等等党」吗？",
+          "metric": "75 万热度",
+          "tag": "知乎热榜",
+          "url": "https://www.zhihu.com/question/2116897274458661401",
+          "source_rank": 17
+        },
+        {
+          "rank": 18,
+          "title": "尊界V800刹车支架断裂，给汽车研发中「沿用件」的使用和验证带来什么启示？",
+          "metric": "73 万热度",
+          "tag": "知乎热榜",
+          "url": "https://www.zhihu.com/question/2117555463487349178",
+          "source_rank": 18
+        },
+        {
+          "rank": 19,
+          "title": "如何评价网友爆料“赵一鸣零食”责成门店员工自掏腰包买下店内未售完的临期商品？",
+          "metric": "71 万热度",
+          "tag": "知乎热榜",
+          "url": "https://www.zhihu.com/question/2115244752308270598",
+          "source_rank": 19
+        },
+        {
+          "rank": 20,
+          "title": "为什么有些人存款已经有50万了，买一杯20元的奶茶还是要犹豫半天？",
+          "metric": "65 万热度",
+          "tag": "知乎热榜",
+          "url": "https://www.zhihu.com/question/2113663642373837377",
+          "source_rank": 20
+        },
+        {
+          "rank": 21,
+          "title": "给古代军队每人每天一瓶550 毫升的矿泉水、一罐红牛、一桶泡面，三选一哪项能对军队的加成更大？",
+          "metric": "65 万热度",
+          "tag": "知乎热榜",
+          "url": "https://www.zhihu.com/question/2095250067158463978",
+          "source_rank": 21
+        },
+        {
+          "rank": 22,
+          "title": "2026 年有哪些糟糕的游戏活动运营案例？它失败在哪？",
+          "metric": "63 万热度",
+          "tag": "知乎热榜",
+          "url": "https://www.zhihu.com/question/2111863779403232372",
+          "source_rank": 22
+        },
+        {
+          "rank": 23,
+          "title": "和最好的朋友慢慢走散之后，你有没有想过主动联系他一次？",
+          "metric": "63 万热度",
+          "tag": "知乎热榜",
+          "url": "https://www.zhihu.com/question/2117171985369261447",
+          "source_rank": 23
+        },
+        {
+          "rank": 24,
+          "title": "为什么现在很多90后，00后对领导缺乏敬畏之心？",
+          "metric": "59 万热度",
+          "tag": "知乎热榜",
+          "url": "https://www.zhihu.com/question/2116090977890977578",
+          "source_rank": 24
+        },
+        {
+          "rank": 25,
+          "title": "天冷的时候，你们最爱炖什么汤？",
+          "metric": "57 万热度",
+          "tag": "知乎热榜",
+          "url": "https://www.zhihu.com/question/2102077311860348528",
+          "source_rank": 25
+        },
+        {
+          "rank": 26,
+          "title": "当身边同龄人不断买贵的东西，你要如何抵抗这种来自周围的消费压力？",
+          "metric": "57 万热度",
+          "tag": "知乎热榜",
+          "url": "https://www.zhihu.com/question/2117595565177450764",
+          "source_rank": 26
+        },
+        {
+          "rank": 27,
+          "title": "大家都是怎么度过自己的至暗时刻（灵魂暗夜）的？",
+          "metric": "57 万热度",
+          "tag": "知乎热榜",
+          "url": "https://www.zhihu.com/question/2117572321686902275",
+          "source_rank": 27
+        },
+        {
+          "rank": 28,
+          "title": "如何看待足协主席宋凯说「做足球，稳定很重要」，并点名成都蓉城「董事长三年换了仨，总经理换了俩」？",
+          "metric": "57 万热度",
+          "tag": "知乎热榜",
+          "url": "https://www.zhihu.com/question/2117326455273285495",
+          "source_rank": 28
+        },
+        {
+          "rank": 29,
+          "title": "复联5口碑塌了，上映首日遭百万退票，预测总票房将砍半，你认为这是什么造成的？",
+          "metric": "57 万热度",
+          "tag": "知乎热榜",
+          "url": "https://www.zhihu.com/question/2117224982627591986",
+          "source_rank": 29
+        },
+        {
+          "rank": 30,
+          "title": "如何看待诺奖得主 David Baker 用 AI 自查实验室论文，结果发现 4 篇有问题的论文？",
+          "metric": "56 万热度",
+          "tag": "知乎热榜",
+          "url": "https://www.zhihu.com/question/2117572483922633444",
+          "source_rank": 30
+        }
+      ]
+    },
+    {
+      "platform": "今日头条",
+      "status": "ok",
+      "snapshot_time": "2026-12-20 08:40（UTC+8）（L1 官方热榜 API，50 条满额，UTC+8）",
+      "source_url": "https://www.toutiao.com/hot-event/hot-board/?origin=toutiao_pc",
+      "items": [
+        {
+          "rank": 1,
+          "title": "远程导弹六连射 日本为何肆无忌惮",
+          "metric": "11645276",
+          "tag": "头条·hot",
+          "url": "https://www.toutiao.com/trending/7721005403115504178/",
+          "source_rank": 1
+        },
+        {
+          "rank": 2,
+          "title": "章莹颖遇害10年男友至今未成家",
+          "metric": "10537082",
+          "tag": "头条·hot",
+          "url": "https://www.toutiao.com/trending/7720877790509187081/",
+          "source_rank": 2
+        },
+        {
+          "rank": 3,
+          "title": "“三农”发展新图景",
+          "metric": "9534346",
+          "tag": "头条·hot",
+          "url": "https://www.toutiao.com/trending/7720932217950044186/",
+          "source_rank": 3
+        },
+        {
+          "rank": 4,
+          "title": "广东还要冷多久",
+          "metric": "8627033",
+          "tag": "头条·hot",
+          "url": "https://www.toutiao.com/trending/7721140242446568970/",
+          "source_rank": 4
+        },
+        {
+          "rank": 5,
+          "title": "多地鼓励一周休2.5天",
+          "metric": "7806062",
+          "tag": "头条·hot",
+          "url": "https://www.toutiao.com/trending/7720214222348714003/",
+          "source_rank": 5
+        },
+        {
+          "rank": 6,
+          "title": "吴宜泽晋级苏格兰赛决赛",
+          "metric": "7063217",
+          "tag": "头条·hot",
+          "url": "https://www.toutiao.com/trending/7721159517651602987/",
+          "source_rank": 6
+        },
+        {
+          "rank": 7,
+          "title": "《沙丘3》中国发行商道歉",
+          "metric": "6391063",
+          "tag": "头条·hot",
+          "url": "https://www.toutiao.com/trending/7721166590904913462/",
+          "source_rank": 7
+        },
+        {
+          "rank": 8,
+          "title": "泽连斯基感谢日本追加35亿美元援助",
+          "metric": "5782873",
+          "tag": "头条·hot",
+          "url": "https://www.toutiao.com/trending/7720963114124182067/",
+          "source_rank": 8
+        },
+        {
+          "rank": 9,
+          "title": "李斌穿妻子旗下服饰出席活动",
+          "metric": "5232560",
+          "tag": "头条·hot",
+          "url": "https://www.toutiao.com/trending/7721050226514281010/",
+          "source_rank": 9
+        },
+        {
+          "rank": 10,
+          "title": "民航局提倡非必要不携带充电宝乘机",
+          "metric": "4734616",
+          "tag": "头条·hot",
+          "url": "https://www.toutiao.com/trending/7721038560328945203/",
+          "source_rank": 10
+        },
+        {
+          "rank": 11,
+          "title": "5个辐射谣言别信",
+          "metric": "4284057",
+          "tag": "头条·hot",
+          "url": "https://www.toutiao.com/trending/7715424589337395721/",
+          "source_rank": 11
+        },
+        {
+          "rank": 12,
+          "title": "为什么刘德华始终在香港娱乐圈中心",
+          "metric": "3876375",
+          "tag": "头条·hot",
+          "url": "https://www.toutiao.com/trending/7721137452492000787/",
+          "source_rank": 12
+        },
+        {
+          "rank": 13,
+          "title": "中国好声音女歌手伍佳丽病逝 年仅40岁",
+          "metric": "3507489",
+          "tag": "头条·hot",
+          "url": "https://www.toutiao.com/trending/7721025755970293311/",
+          "source_rank": 13
+        },
+        {
+          "rank": 14,
+          "title": "萧敬腾“雨神”的含金量还在上升",
+          "metric": "3173708",
+          "tag": "头条·hot",
+          "url": "https://www.toutiao.com/trending/7721034863314715145/",
+          "source_rank": 14
+        },
+        {
+          "rank": 15,
+          "title": "多数985高校已出现本研倒挂现象",
+          "metric": "2871689",
+          "tag": "头条·hot",
+          "url": "https://www.toutiao.com/trending/7720818658071364147/",
+          "source_rank": 15
+        },
+        {
+          "rank": 16,
+          "title": "现在买纯油车需要算哪三笔账",
+          "metric": "2598412",
+          "tag": "头条·hot",
+          "url": "https://www.toutiao.com/trending/7717087898000654858/",
+          "source_rank": 16
+        },
+        {
+          "rank": 17,
+          "title": "新能源车电池为何寿命短",
+          "metric": "2351140",
+          "tag": "头条·hot",
+          "url": "https://www.toutiao.com/trending/7720866514811109938/",
+          "source_rank": 17
+        },
+        {
+          "rank": 18,
+          "title": "有考生被考研英语一难哭",
+          "metric": "2127400",
+          "tag": "头条·hot",
+          "url": "https://www.toutiao.com/trending/7720974818937622066/",
+          "source_rank": 18
+        },
+        {
+          "rank": 19,
+          "title": "男子将烟气吹进瓶中11天瓶内挂满油垢",
+          "metric": "1924951",
+          "tag": "头条·hot",
+          "url": "https://www.toutiao.com/trending/7720595125084144179/",
+          "source_rank": 19
+        },
+        {
+          "rank": 20,
+          "title": "二手车市场彻底崩盘了吗",
+          "metric": "1741767",
+          "tag": "头条·hot",
+          "url": "https://www.toutiao.com/trending/7721097562816676378/",
+          "source_rank": 20
+        },
+        {
+          "rank": 21,
+          "title": "特朗普一天两次盛赞中美关系",
+          "metric": "1576016",
+          "tag": "头条·hot",
+          "url": "https://www.toutiao.com/trending/7720595270471581723/",
+          "source_rank": 21
+        },
+        {
+          "rank": 22,
+          "title": "吉林：发生重大事故县党政一把手停职",
+          "metric": "1426038",
+          "tag": "头条·hot",
+          "url": "https://www.toutiao.com/trending/7720598236725346842/",
+          "source_rank": 22
+        },
+        {
+          "rank": 23,
+          "title": "清华博士用AI攻破数学难题为何被封号",
+          "metric": "1290333",
+          "tag": "头条·hot",
+          "url": "https://www.toutiao.com/trending/7720202798935147058/",
+          "source_rank": 23
+        },
+        {
+          "rank": 24,
+          "title": "大风低温双预警齐发 多地气温偏低",
+          "metric": "1167541",
+          "tag": "头条·hot",
+          "url": "https://www.toutiao.com/trending/7721158444891246131/",
+          "source_rank": 24
+        },
+        {
+          "rank": 25,
+          "title": "高市早苗G20之行为何尴尬",
+          "metric": "1056435",
+          "tag": "头条·hot",
+          "url": "https://www.toutiao.com/trending/7720863757768855076/",
+          "source_rank": 25
+        },
+        {
+          "rank": 26,
+          "title": "高层住宅未来怎么办",
+          "metric": "955902",
+          "tag": "头条·hot",
+          "url": "https://www.toutiao.com/trending/7720974397535686186/",
+          "source_rank": 26
+        },
+        {
+          "rank": 27,
+          "title": "弗格：我们有很大空间继续往上冲",
+          "metric": "864936",
+          "tag": "头条·hot",
+          "url": "https://www.toutiao.com/trending/7721018800457024051/",
+          "source_rank": 27
+        },
+        {
+          "rank": 28,
+          "title": "澳门回归27周年",
+          "metric": "782626",
+          "tag": "头条·hot",
+          "url": "https://www.toutiao.com/trending/7720935529537224742/",
+          "source_rank": 28
+        },
+        {
+          "rank": 29,
+          "title": "持械入宋编剧：失败是我前半生底色",
+          "metric": "708150",
+          "tag": "头条·hot",
+          "url": "https://www.toutiao.com/trending/7720884773337563657/",
+          "source_rank": 29
+        },
+        {
+          "rank": 30,
+          "title": "社保最低缴费年限已满就不用缴费了吗",
+          "metric": "640760",
+          "tag": "头条·hot",
+          "url": "https://www.toutiao.com/trending/7719786375876657714/",
+          "source_rank": 30
+        },
+        {
+          "rank": 31,
+          "title": "美国女子为护女开枪打死两女孩",
+          "metric": "579784",
+          "tag": "头条·hot",
+          "url": "https://www.toutiao.com/trending/7720890606415266354/",
+          "source_rank": 31
+        },
+        {
+          "rank": 32,
+          "title": "梁朝伟刘嘉玲都去看刘德华演唱会",
+          "metric": "524610",
+          "tag": "头条·hot",
+          "url": "https://www.toutiao.com/trending/7720995957534343690/",
+          "source_rank": 32
+        },
+        {
+          "rank": 33,
+          "title": "奔驰新S级101.6万起有何看点",
+          "metric": "474687",
+          "tag": "头条·hot",
+          "url": "https://www.toutiao.com/trending/7720872148110262793/",
+          "source_rank": 33
+        },
+        {
+          "rank": 34,
+          "title": "朝鲜俄罗斯韩国同一天谴责日本",
+          "metric": "429514",
+          "tag": "头条·hot",
+          "url": "https://www.toutiao.com/trending/7720889817245073449/",
+          "source_rank": 34
+        },
+        {
+          "rank": 35,
+          "title": "10岁女孩偷拿12700元买苹果手机",
+          "metric": "388640",
+          "tag": "头条·hot",
+          "url": "https://www.toutiao.com/trending/7717991260577464841/",
+          "source_rank": 35
+        },
+        {
+          "rank": 36,
+          "title": "3元一条差评搞垮60万小店",
+          "metric": "351656",
+          "tag": "头条·hot",
+          "url": "https://www.toutiao.com/trending/7720490001271783467/",
+          "source_rank": 36
+        },
+        {
+          "rank": 37,
+          "title": "十人巴萨3-0完胜皇家社会",
+          "metric": "318192",
+          "tag": "头条·hot",
+          "url": "https://www.toutiao.com/trending/7721111023222587930/",
+          "source_rank": 37
+        },
+        {
+          "rank": 38,
+          "title": "一部委原副司长、原司长接连主动投案",
+          "metric": "287912",
+          "tag": "头条·hot",
+          "url": "https://www.toutiao.com/trending/7720932207275019819/",
+          "source_rank": 38
+        },
+        {
+          "rank": 39,
+          "title": "广东男篮103-98击败北控男篮",
+          "metric": "260513",
+          "tag": "头条·hot",
+          "url": "https://www.toutiao.com/trending/7721013645051822642/",
+          "source_rank": 39
+        },
+        {
+          "rank": 40,
+          "title": "刘德华红馆开唱半个港圈都来了",
+          "metric": "235722",
+          "tag": "头条·hot",
+          "url": "https://www.toutiao.com/trending/7720620986500792858/",
+          "source_rank": 40
+        },
+        {
+          "rank": 41,
+          "title": "扎卢日内辞职或为参选乌总统布局",
+          "metric": "213290",
+          "tag": "头条·hot",
+          "url": "https://www.toutiao.com/trending/7720948994272281139/",
+          "source_rank": 41
+        },
+        {
+          "rank": 42,
+          "title": "广东主帅：我们展现了坚韧的性格",
+          "metric": "192993",
+          "tag": "头条·hot",
+          "url": "https://www.toutiao.com/trending/7721010390507176458/",
+          "source_rank": 42
+        },
+        {
+          "rank": 43,
+          "title": "网红保洁大叔：母亲翻来覆去刷我视频",
+          "metric": "174627",
+          "tag": "头条·hot",
+          "url": "https://www.toutiao.com/trending/7720997775085896219/",
+          "source_rank": 43
+        },
+        {
+          "rank": 44,
+          "title": "俄方回应英首相拒邀普京参加明年G20",
+          "metric": "158009",
+          "tag": "头条·hot",
+          "url": "https://www.toutiao.com/trending/7720127052137103401/",
+          "source_rank": 44
+        },
+        {
+          "rank": 45,
+          "title": "刘德华罕见秀恩爱告白妻子",
+          "metric": "142973",
+          "tag": "头条·hot",
+          "url": "https://www.toutiao.com/trending/7720843910076039707/",
+          "source_rank": 45
+        },
+        {
+          "rank": 46,
+          "title": "主力资金集中抢筹“易中天”",
+          "metric": "129367",
+          "tag": "头条·hot",
+          "url": "https://www.toutiao.com/trending/7720923688808055322/",
+          "source_rank": 46
+        },
+        {
+          "rank": 47,
+          "title": "美称塞尔维亚军工厂爆炸系俄方所为",
+          "metric": "117056",
+          "tag": "头条·hot",
+          "url": "https://www.toutiao.com/trending/7721163384049110538/",
+          "source_rank": 47
+        },
+        {
+          "rank": 48,
+          "title": "汽车电动化下半场拼什么",
+          "metric": "105917",
+          "tag": "头条·hot",
+          "url": "https://www.toutiao.com/trending/7721001021996011051/",
+          "source_rank": 48
+        },
+        {
+          "rank": 49,
+          "title": "人民日报：心疼骑手不点外卖有错吗",
+          "metric": "95837",
+          "tag": "头条·hot",
+          "url": "https://www.toutiao.com/trending/7720213028134666267/",
+          "source_rank": 49
+        },
+        {
+          "rank": 50,
+          "title": "阿富汗500万人将进入紧急饥饿状态",
+          "metric": "86717",
+          "tag": "头条·hot",
+          "url": "https://www.toutiao.com/trending/7717885858271937062/",
+          "source_rank": 50
+        }
+      ]
+    },
+    {
+      "platform": "微博",
+      "status": "partial",
+      "snapshot_time": "2026-12-20 08:40（UTC+8）（L2 whatshot.top 提取器实时快照（s.weibo.com 官方榜），UTC+8）",
+      "source_url": "https://whatshot.top/news/weibo?view=detail",
+      "items": [
+        {
+          "rank": 1,
+          "title": "日本上空出现大量乌鸦宛如末日景象",
+          "metric": "132.6万",
+          "tag": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%97%A5%E6%9C%AC%E4%B8%8A%E7%A9%BA%E5%87%BA%E7%8E%B0%E5%A4%A7%E9%87%8F%E4%B9%8C%E9%B8%A6%E5%AE%9B%E5%A6%82%E6%9C%AB%E6%97%A5%E6%99%AF%E8%B1%A1%23",
+          "source_rank": 1
+        },
+        {
+          "rank": 2,
+          "title": "脑瘫女孩被帅小伙倒追已结婚怀孕",
+          "metric": "85.7万",
+          "tag": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%84%91%E7%98%AB%E5%A5%B3%E5%AD%A9%E8%A2%AB%E5%B8%85%E5%B0%8F%E4%BC%99%E5%80%92%E8%BF%BD%E5%B7%B2%E7%BB%93%E5%A9%9A%E6%80%80%E5%AD%95%23",
+          "source_rank": 2
+        },
+        {
+          "rank": 3,
+          "title": "中国以自身发展为世界提供新机遇",
+          "metric": "68.1万",
+          "tag": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E4%BB%A5%E8%87%AA%E8%BA%AB%E5%8F%91%E5%B1%95%E4%B8%BA%E4%B8%96%E7%95%8C%E6%8F%90%E4%BE%9B%E6%96%B0%E6%9C%BA%E9%81%87%23",
+          "source_rank": 3
+        },
+        {
+          "rank": 4,
+          "title": "好声音学员伍佳丽离世",
+          "metric": "66.3万",
+          "tag": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%A5%BD%E5%A3%B0%E9%9F%B3%E5%AD%A6%E5%91%98%E4%BC%8D%E4%BD%B3%E4%B8%BD%E7%A6%BB%E4%B8%96%23",
+          "source_rank": 4
+        },
+        {
+          "rank": 5,
+          "title": "特朗普称中国台湾让台当局气急败坏",
+          "metric": "51.7万",
+          "tag": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E4%B8%AD%E5%9B%BD%E5%8F%B0%E6%B9%BE%E8%AE%A9%E5%8F%B0%E5%BD%93%E5%B1%80%E6%B0%94%E6%80%A5%E8%B4%A5%E5%9D%8F%23",
+          "source_rank": 5
+        },
+        {
+          "rank": 6,
+          "title": "睡大觉正在成为一种新型成功学",
+          "metric": "39.2万",
+          "tag": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%9D%A1%E5%A4%A7%E8%A7%89%E6%AD%A3%E5%9C%A8%E6%88%90%E4%B8%BA%E4%B8%80%E7%A7%8D%E6%96%B0%E5%9E%8B%E6%88%90%E5%8A%9F%E5%AD%A6%23",
+          "source_rank": 6
+        },
+        {
+          "rank": 7,
+          "title": "沙丘3发行商道歉",
+          "metric": "32.6万",
+          "tag": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%B2%99%E4%B8%983%E5%8F%91%E8%A1%8C%E5%95%86%E9%81%93%E6%AD%89%23",
+          "source_rank": 7
+        },
+        {
+          "rank": 8,
+          "title": "章莹颖男友讲述遗体搜寻受阻原因",
+          "metric": "26.6万",
+          "tag": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%AB%A0%E8%8E%B9%E9%A2%96%E7%94%B7%E5%8F%8B%E8%AE%B2%E8%BF%B0%E9%81%97%E4%BD%93%E6%90%9C%E5%AF%BB%E5%8F%97%E9%98%BB%E5%8E%9F%E5%9B%A0%23",
+          "source_rank": 8
+        },
+        {
+          "rank": 9,
+          "title": "金饰克价年内已暴跌超600元",
+          "metric": "22.3万",
+          "tag": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E9%A5%B0%E5%85%8B%E4%BB%B7%E5%B9%B4%E5%86%85%E5%B7%B2%E6%9A%B4%E8%B7%8C%E8%B6%85600%E5%85%83%23",
+          "source_rank": 9
+        },
+        {
+          "rank": 10,
+          "title": "兰香如故一晚拿了8个奖",
+          "metric": "21.6万",
+          "tag": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85%E4%B8%80%E6%99%9A%E6%8B%BF%E4%BA%868%E4%B8%AA%E5%A5%96%23",
+          "source_rank": 10
+        },
+        {
+          "rank": 11,
+          "title": "钟丽缇冻得全程捂着肚子",
+          "metric": "21.6万",
+          "tag": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%92%9F%E4%B8%BD%E7%BC%87%E5%86%BB%E5%BE%97%E5%85%A8%E7%A8%8B%E6%8D%82%E7%9D%80%E8%82%9A%E5%AD%90%23",
+          "source_rank": 11
+        },
+        {
+          "rank": 12,
+          "title": "唐艺昕瘦成这样了礼服还勒",
+          "metric": "21.5万",
+          "tag": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%94%90%E8%89%BA%E6%98%95%E7%98%A6%E6%88%90%E8%BF%99%E6%A0%B7%E4%BA%86%E7%A4%BC%E6%9C%8D%E8%BF%98%E5%8B%92%23",
+          "source_rank": 12
+        },
+        {
+          "rank": 13,
+          "title": "白小纯输了粉丝群发言",
+          "metric": "21.5万",
+          "tag": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E8%BE%93%E4%BA%86%E7%B2%89%E4%B8%9D%E7%BE%A4%E5%8F%91%E8%A8%80%23",
+          "source_rank": 13
+        },
+        {
+          "rank": 14,
+          "title": "笔记本电脑价格涨疯了商家愁死了",
+          "metric": "21.4万",
+          "tag": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%AC%94%E8%AE%B0%E6%9C%AC%E7%94%B5%E8%84%91%E4%BB%B7%E6%A0%BC%E6%B6%A8%E7%96%AF%E4%BA%86%E5%95%86%E5%AE%B6%E6%84%81%E6%AD%BB%E4%BA%86%23",
+          "source_rank": 14
+        },
+        {
+          "rank": 15,
+          "title": "22岁的张杰vs44岁的张杰",
+          "metric": "20.4万",
+          "tag": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%2322%E5%B2%81%E7%9A%84%E5%BC%A0%E6%9D%B0vs44%E5%B2%81%E7%9A%84%E5%BC%A0%E6%9D%B0%23",
+          "source_rank": 15
+        },
+        {
+          "rank": 16,
+          "title": "10多只老虎组团上冰玩把冰踩塌了",
+          "metric": "19.7万",
+          "tag": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%2310%E5%A4%9A%E5%8F%AA%E8%80%81%E8%99%8E%E7%BB%84%E5%9B%A2%E4%B8%8A%E5%86%B0%E7%8E%A9%E6%8A%8A%E5%86%B0%E8%B8%A9%E5%A1%8C%E4%BA%86%23",
+          "source_rank": 16
+        },
+        {
+          "rank": 17,
+          "title": "纯稚混合双打吒宝",
+          "metric": "19.4万",
+          "tag": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%BA%AF%E7%A8%9A%E6%B7%B7%E5%90%88%E5%8F%8C%E6%89%93%E5%90%92%E5%AE%9D%23",
+          "source_rank": 17
+        },
+        {
+          "rank": 18,
+          "title": "大奉打更人",
+          "metric": "19.1万",
+          "tag": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%A4%A7%E5%A5%89%E6%89%93%E6%9B%B4%E4%BA%BA%23",
+          "source_rank": 18
+        },
+        {
+          "rank": 19,
+          "title": "AG领域直播",
+          "metric": "18.9万",
+          "tag": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%23AG%E9%A2%86%E5%9F%9F%E7%9B%B4%E6%92%AD%23",
+          "source_rank": 19
+        },
+        {
+          "rank": 20,
+          "title": "蔚来et5t",
+          "metric": "17.9万",
+          "tag": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%94%9A%E6%9D%A5et5t%23",
+          "source_rank": 20
+        },
+        {
+          "rank": 21,
+          "title": "降低体脂率的7个技巧",
+          "metric": "17.7万",
+          "tag": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%99%8D%E4%BD%8E%E4%BD%93%E8%84%82%E7%8E%87%E7%9A%847%E4%B8%AA%E6%8A%80%E5%B7%A7%23",
+          "source_rank": 21
+        },
+        {
+          "rank": 22,
+          "title": "倒车10分钟被奔驰男求加微信",
+          "metric": "17.5万",
+          "tag": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%80%92%E8%BD%A610%E5%88%86%E9%92%9F%E8%A2%AB%E5%A5%94%E9%A9%B0%E7%94%B7%E6%B1%82%E5%8A%A0%E5%BE%AE%E4%BF%A1%23",
+          "source_rank": 22
+        },
+        {
+          "rank": 23,
+          "title": "白敬亭给鹅加了范丞丞欧巴BGM",
+          "metric": "17.2万",
+          "tag": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E6%95%AC%E4%BA%AD%E7%BB%99%E9%B9%85%E5%8A%A0%E4%BA%86%E8%8C%83%E4%B8%9E%E4%B8%9E%E6%AC%A7%E5%B7%B4BGM%23",
+          "source_rank": 23
+        },
+        {
+          "rank": 24,
+          "title": "白日提灯",
+          "metric": "14.7万",
+          "tag": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E6%97%A5%E6%8F%90%E7%81%AF%23",
+          "source_rank": 24
+        },
+        {
+          "rank": 25,
+          "title": "领域铁了心要嗑纯稚",
+          "metric": "14.1万",
+          "tag": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%A2%86%E5%9F%9F%E9%93%81%E4%BA%86%E5%BF%83%E8%A6%81%E5%97%91%E7%BA%AF%E7%A8%9A%23",
+          "source_rank": 25
+        },
+        {
+          "rank": 26,
+          "title": "王鹤棣圈内人口碑",
+          "metric": "14.1万",
+          "tag": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E9%B9%A4%E6%A3%A3%E5%9C%88%E5%86%85%E4%BA%BA%E5%8F%A3%E7%A2%91%23",
+          "source_rank": 26
+        },
+        {
+          "rank": 27,
+          "title": "台舆论称特朗普提中国台湾并非口误",
+          "metric": "13.4万",
+          "tag": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%8F%B0%E8%88%86%E8%AE%BA%E7%A7%B0%E7%89%B9%E6%9C%97%E6%99%AE%E6%8F%90%E4%B8%AD%E5%9B%BD%E5%8F%B0%E6%B9%BE%E5%B9%B6%E9%9D%9E%E5%8F%A3%E8%AF%AF%23",
+          "source_rank": 27
+        },
+        {
+          "rank": 28,
+          "title": "领域谢礼物",
+          "metric": "12.7万",
+          "tag": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%A2%86%E5%9F%9F%E8%B0%A2%E7%A4%BC%E7%89%A9%23",
+          "source_rank": 28
+        },
+        {
+          "rank": 29,
+          "title": "金鹅荣誉没有尚公主",
+          "metric": "12.7万",
+          "tag": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E9%B9%85%E8%8D%A3%E8%AA%89%E6%B2%A1%E6%9C%89%E5%B0%9A%E5%85%AC%E4%B8%BB%23",
+          "source_rank": 29
+        },
+        {
+          "rank": 30,
+          "title": "监控AI思考只剩3到12个月",
+          "metric": "12.7万",
+          "tag": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%9B%91%E6%8E%A7AI%E6%80%9D%E8%80%83%E5%8F%AA%E5%89%A93%E5%88%B012%E4%B8%AA%E6%9C%88%23",
+          "source_rank": 30
+        },
+        {
+          "rank": 31,
+          "title": "白小纯输了",
+          "metric": "12.7万",
+          "tag": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E8%BE%93%E4%BA%86%23",
+          "source_rank": 31
+        },
+        {
+          "rank": 32,
+          "title": "星星人跟羊有啥关系",
+          "metric": "12.6万",
+          "tag": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%98%9F%E6%98%9F%E4%BA%BA%E8%B7%9F%E7%BE%8A%E6%9C%89%E5%95%A5%E5%85%B3%E7%B3%BB%23",
+          "source_rank": 32
+        },
+        {
+          "rank": 33,
+          "title": "檀健次卢昱晓雪中共舞",
+          "metric": "12.4万",
+          "tag": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%AA%80%E5%81%A5%E6%AC%A1%E5%8D%A2%E6%98%B1%E6%99%93%E9%9B%AA%E4%B8%AD%E5%85%B1%E8%88%9E%23",
+          "source_rank": 33
+        },
+        {
+          "rank": 34,
+          "title": "负债300万武汉单亲妈妈摆摊卖卤味",
+          "metric": "12.3万",
+          "tag": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%B4%9F%E5%80%BA300%E4%B8%87%E6%AD%A6%E6%B1%89%E5%8D%95%E4%BA%B2%E5%A6%88%E5%A6%88%E6%91%86%E6%91%8A%E5%8D%96%E5%8D%A4%E5%91%B3%23",
+          "source_rank": 34
+        },
+        {
+          "rank": 35,
+          "title": "王菲几乎零宣发拿下年度卓越歌手",
+          "metric": "12.1万",
+          "tag": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E8%8F%B2%E5%87%A0%E4%B9%8E%E9%9B%B6%E5%AE%A3%E5%8F%91%E6%8B%BF%E4%B8%8B%E5%B9%B4%E5%BA%A6%E5%8D%93%E8%B6%8A%E6%AD%8C%E6%89%8B%23",
+          "source_rank": 35
+        },
+        {
+          "rank": 36,
+          "title": "金价震荡下跌",
+          "metric": "12.1万",
+          "tag": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E4%BB%B7%E9%9C%87%E8%8D%A1%E4%B8%8B%E8%B7%8C%23",
+          "source_rank": 36
+        },
+        {
+          "rank": 37,
+          "title": "迪丽热巴剧组解救陷沙游客",
+          "metric": "12.0万",
+          "tag": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%BF%AA%E4%B8%BD%E7%83%AD%E5%B7%B4%E5%89%A7%E7%BB%84%E8%A7%A3%E6%95%91%E9%99%B7%E6%B2%99%E6%B8%B8%E5%AE%A2%23",
+          "source_rank": 37
+        },
+        {
+          "rank": 38,
+          "title": "PEL选手领域直播念ID被指低俗",
+          "metric": "11.9万",
+          "tag": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%23PEL%E9%80%89%E6%89%8B%E9%A2%86%E5%9F%9F%E7%9B%B4%E6%92%AD%E5%BF%B5ID%E8%A2%AB%E6%8C%87%E4%BD%8E%E4%BF%97%23",
+          "source_rank": 38
+        },
+        {
+          "rank": 39,
+          "title": "青稚选择吒宝",
+          "metric": "11.9万",
+          "tag": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E9%80%89%E6%8B%A9%E5%90%92%E5%AE%9D%23",
+          "source_rank": 39
+        },
+        {
+          "rank": 40,
+          "title": "领域",
+          "metric": "11.7万",
+          "tag": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%A2%86%E5%9F%9F%23",
+          "source_rank": 40
+        },
+        {
+          "rank": 41,
+          "title": "小孩读书真的不需要管吗",
+          "metric": "11.6万",
+          "tag": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%B0%8F%E5%AD%A9%E8%AF%BB%E4%B9%A6%E7%9C%9F%E7%9A%84%E4%B8%8D%E9%9C%80%E8%A6%81%E7%AE%A1%E5%90%97%23",
+          "source_rank": 41
+        },
+        {
+          "rank": 42,
+          "title": "王鹤棣28岁生日下沉市场口碑",
+          "metric": "11.1万",
+          "tag": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E9%B9%A4%E6%A3%A328%E5%B2%81%E7%94%9F%E6%97%A5%E4%B8%8B%E6%B2%89%E5%B8%82%E5%9C%BA%E5%8F%A3%E7%A2%91%23",
+          "source_rank": 42
+        },
+        {
+          "rank": 43,
+          "title": "男朋友说一上来就索取很反感",
+          "metric": "10.8万",
+          "tag": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%94%B7%E6%9C%8B%E5%8F%8B%E8%AF%B4%E4%B8%80%E4%B8%8A%E6%9D%A5%E5%B0%B1%E7%B4%A2%E5%8F%96%E5%BE%88%E5%8F%8D%E6%84%9F%23",
+          "source_rank": 43
+        },
+        {
+          "rank": 44,
+          "title": "鹭卓赵小童的关系",
+          "metric": "10.6万",
+          "tag": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%B9%AD%E5%8D%93%E8%B5%B5%E5%B0%8F%E7%AB%A5%E7%9A%84%E5%85%B3%E7%B3%BB%23",
+          "source_rank": 44
+        },
+        {
+          "rank": 45,
+          "title": "张杰海外口碑",
+          "metric": "10.5万",
+          "tag": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E6%9D%B0%E6%B5%B7%E5%A4%96%E5%8F%A3%E7%A2%91%23",
+          "source_rank": 45
+        },
+        {
+          "rank": 46,
+          "title": "还记得1999年12月20日吗",
+          "metric": "10.2万",
+          "tag": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%BF%98%E8%AE%B0%E5%BE%971999%E5%B9%B412%E6%9C%8820%E6%97%A5%E5%90%97%23",
+          "source_rank": 46
+        },
+        {
+          "rank": 47,
+          "title": "白鹿陈哲远朝玉阶横店下雪玄学",
+          "metric": "10.2万",
+          "tag": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E9%B9%BF%E9%99%88%E5%93%B2%E8%BF%9C%E6%9C%9D%E7%8E%89%E9%98%B6%E6%A8%AA%E5%BA%97%E4%B8%8B%E9%9B%AA%E7%8E%84%E5%AD%A6%23",
+          "source_rank": 47
+        },
+        {
+          "rank": 48,
+          "title": "明星海口星光大赏到达",
+          "metric": "10.2万",
+          "tag": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%98%8E%E6%98%9F%E6%B5%B7%E5%8F%A3%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F%E5%88%B0%E8%BE%BE%23",
+          "source_rank": 48
+        },
+        {
+          "rank": 49,
+          "title": "樊振东反手Z03",
+          "metric": "10.2万",
+          "tag": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%A8%8A%E6%8C%AF%E4%B8%9C%E5%8F%8D%E6%89%8BZ03%23",
+          "source_rank": 49
+        },
+        {
+          "rank": 50,
+          "title": "ChatGPT看嘴型猜歌词我服了",
+          "metric": "10.2万",
+          "tag": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%23ChatGPT%E7%9C%8B%E5%98%B4%E5%9E%8B%E7%8C%9C%E6%AD%8C%E8%AF%8D%E6%88%91%E6%9C%8D%E4%BA%86%23",
+          "source_rank": 50
+        }
+      ]
+    },
+    {
+      "platform": "B站",
+      "status": "partial",
+      "snapshot_time": "2026-12-20 08:40（UTC+8）（L2 whatshot.top 提取器，源页 100 条取前 50，UTC+8）",
+      "source_url": "https://whatshot.top/news/bilibili?view=detail",
+      "items": [
+        {
+          "rank": 1,
+          "title": "《我家闹人了》",
+          "metric": "489.5万",
+          "tag": "B站热搜",
+          "url": "https://b23.tv/BV1XAmRz1EQy",
+          "source_rank": 1
+        },
+        {
+          "rank": 2,
+          "title": "苏轼×辛弃疾｜两大豪放派词人，以词会友，言出即法随",
+          "metric": "342.9万",
+          "tag": "B站热搜",
+          "url": "https://b23.tv/BV1oxmZz4EPL",
+          "source_rank": 2
+        },
+        {
+          "rank": 3,
+          "title": "“雨爱，但是冻雨”",
+          "metric": "486.6万",
+          "tag": "B站热搜",
+          "url": "https://b23.tv/BV1kcUvzuEuW",
+          "source_rank": 3
+        },
+        {
+          "rank": 4,
+          "title": "蜈 ！蚣 ！船 ！！！",
+          "metric": "275.4万",
+          "tag": "B站热搜",
+          "url": "https://b23.tv/BV1DAmDzFEtQ",
+          "source_rank": 4
+        },
+        {
+          "rank": 5,
+          "title": "胡桃单曲《嗷》最终版【原神旅途正长 × bilibilionly】",
+          "metric": "77.6万",
+          "tag": "B站热搜",
+          "url": "https://b23.tv/BV19iC2zjEKZ",
+          "source_rank": 5
+        },
+        {
+          "rank": 6,
+          "title": "承太郎 vs DIO 这将是你见过最爽的开罗决战！【年度动画巡礼】",
+          "metric": "184.6万",
+          "tag": "B站热搜",
+          "url": "https://b23.tv/BV1cfUezrEzt",
+          "source_rank": 6
+        },
+        {
+          "rank": 7,
+          "title": "接下来便是众神的反攻时间!",
+          "metric": "152.3万",
+          "tag": "B站热搜",
+          "url": "https://b23.tv/BV1QVUhzyEVs",
+          "source_rank": 7
+        },
+        {
+          "rank": 8,
+          "title": "命运让他们彼此对立，也让他们彼此靠近【2】",
+          "metric": "224.4万",
+          "tag": "B站热搜",
+          "url": "https://b23.tv/BV1K6Utz8ECj",
+          "source_rank": 8
+        },
+        {
+          "rank": 9,
+          "title": "谁给黑粉说我死了的",
+          "metric": "154.6万",
+          "tag": "B站热搜",
+          "url": "https://b23.tv/BV1fcmfzYEoR",
+          "source_rank": 9
+        },
+        {
+          "rank": 10,
+          "title": "《绝区零》耀嘉音EP | 十万次心跳",
+          "metric": "77.8万",
+          "tag": "B站热搜",
+          "url": "https://b23.tv/BV1mSUez2Epe",
+          "source_rank": 10
+        },
+        {
+          "rank": 11,
+          "title": "大牙 || 27考研政治——分析题抄材料教程！",
+          "metric": "366.1万",
+          "tag": "B站热搜",
+          "url": "https://b23.tv/BV1R9mSzKET1",
+          "source_rank": 11
+        },
+        {
+          "rank": 12,
+          "title": "沈 腾·我 是 钢 铁 侠 我 摊 牌 啦！",
+          "metric": "357.1万",
+          "tag": "B站热搜",
+          "url": "https://b23.tv/BV1WEmXzoEGc",
+          "source_rank": 12
+        },
+        {
+          "rank": 13,
+          "title": "毁灭博士喝大了！非得跟他们打",
+          "metric": "369.8万",
+          "tag": "B站热搜",
+          "url": "https://b23.tv/BV16EmUz3EH1",
+          "source_rank": 13
+        },
+        {
+          "rank": 14,
+          "title": "我的角色【原神旅途正长 × bilibilionly】",
+          "metric": "49.4万",
+          "tag": "B站热搜",
+          "url": "https://b23.tv/BV1aDCXzcE9K",
+          "source_rank": 14
+        },
+        {
+          "rank": 15,
+          "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
+          "metric": "30.9万",
+          "tag": "B站热搜",
+          "url": "https://b23.tv/BV1TUUezEE2P",
+          "source_rank": 15
+        },
+        {
+          "rank": 16,
+          "title": "《长官我不想干了》",
+          "metric": "256.2万",
+          "tag": "B站热搜",
+          "url": "https://b23.tv/BV1ogmQzVERc",
+          "source_rank": 16
+        },
+        {
+          "rank": 17,
+          "title": "⚡《新念诗之王》｜ 赵本山巡演美国场⚡【AI MV大赛】",
+          "metric": "161.7万",
+          "tag": "B站热搜",
+          "url": "https://b23.tv/BV1FLU8zsEkD",
+          "source_rank": 17
+        },
+        {
+          "rank": 18,
+          "title": "酒鬼女神OP｜但是纯手绘亿帧版                                             【bilibilionly同人扶持计划】",
+          "metric": "147.2万",
+          "tag": "B站热搜",
+          "url": "https://b23.tv/BV1kZUez3EQW",
+          "source_rank": 18
+        },
+        {
+          "rank": 19,
+          "title": "“起初人们以为只是一场普通的雪...”",
+          "metric": "544.3万",
+          "tag": "B站热搜",
+          "url": "https://b23.tv/BV1GwUPzuE2a",
+          "source_rank": 19
+        },
+        {
+          "rank": 20,
+          "title": "一口气跳完2026年热门舞蹈！",
+          "metric": "564.1万",
+          "tag": "B站热搜",
+          "url": "https://b23.tv/BV1sFUtzoErg",
+          "source_rank": 20
+        },
+        {
+          "rank": 21,
+          "title": "。",
+          "metric": "170.4万",
+          "tag": "B站热搜",
+          "url": "https://b23.tv/BV1sumUz7Eko",
+          "source_rank": 21
+        },
+        {
+          "rank": 22,
+          "title": "以色列新总理何许人也",
+          "metric": "164.2万",
+          "tag": "B站热搜",
+          "url": "https://b23.tv/BV1bjUhzkEJ9",
+          "source_rank": 22
+        },
+        {
+          "rank": 23,
+          "title": "我 要 打 响 指 了！",
+          "metric": "169.8万",
+          "tag": "B站热搜",
+          "url": "https://b23.tv/BV1uymUzWE3f",
+          "source_rank": 23
+        },
+        {
+          "rank": 24,
+          "title": "代驾迎来最憋屈的一集",
+          "metric": "280.4万",
+          "tag": "B站热搜",
+          "url": "https://b23.tv/BV1fzmozfEYt",
+          "source_rank": 24
+        },
+        {
+          "rank": 25,
+          "title": "这才是我想看到的链锯人电次和蕾塞的结局",
+          "metric": "154.5万",
+          "tag": "B站热搜",
+          "url": "https://b23.tv/BV1m8mQz8EXo",
+          "source_rank": 25
+        },
+        {
+          "rank": 26,
+          "title": "《复联5》剧透点评！漫威的绝望！哈哈！",
+          "metric": "234.2万",
+          "tag": "B站热搜",
+          "url": "https://b23.tv/BV1SEUhz3ERy",
+          "source_rank": 26
+        },
+        {
+          "rank": 27,
+          "title": "我是不是要嫁给你啦！",
+          "metric": "198.0万",
+          "tag": "B站热搜",
+          "url": "https://b23.tv/BV1hGmoz7Ewa",
+          "source_rank": 27
+        },
+        {
+          "rank": 28,
+          "title": "那些初中辍学的农村女生的路该往哪里走？【农村青年录】",
+          "metric": "173.9万",
+          "tag": "B站热搜",
+          "url": "https://b23.tv/BV14KmUzJE8v",
+          "source_rank": 28
+        },
+        {
+          "rank": 29,
+          "title": "点击看我的回应。",
+          "metric": "433.5万",
+          "tag": "B站热搜",
+          "url": "https://b23.tv/BV1zYCXzkEX9",
+          "source_rank": 29
+        },
+        {
+          "rank": 30,
+          "title": "⚡对 对 子 战 神 2026⚡",
+          "metric": "190.6万",
+          "tag": "B站热搜",
+          "url": "https://b23.tv/BV1K8mSzXEfy",
+          "source_rank": 30
+        },
+        {
+          "rank": 31,
+          "title": "“这回忆的漩涡 快要吞没我.”|《海屿你（凑企鹅版）》1.02x",
+          "metric": "91.5万",
+          "tag": "B站热搜",
+          "url": "https://b23.tv/BV1sVmDzpEmz",
+          "source_rank": 31
+        },
+        {
+          "rank": 32,
+          "title": "50岁，资助50个孩子",
+          "metric": "56.9万",
+          "tag": "B站热搜",
+          "url": "https://b23.tv/BV1VXUYzdExx",
+          "source_rank": 32
+        },
+        {
+          "rank": 33,
+          "title": "当我又冷又饿在四川内江吃什么？",
+          "metric": "284.5万",
+          "tag": "B站热搜",
+          "url": "https://b23.tv/BV12xmmz2E2y",
+          "source_rank": 33
+        },
+        {
+          "rank": 34,
+          "title": "《人间异想计划》序章：缝补的爱与未达之愿 | 首测招募开启",
+          "metric": "377.5万",
+          "tag": "B站热搜",
+          "url": "https://b23.tv/BV1eUCRzgESX",
+          "source_rank": 34
+        },
+        {
+          "rank": 35,
+          "title": "高三第一次数学满分！！！",
+          "metric": "93.3万",
+          "tag": "B站热搜",
+          "url": "https://b23.tv/BV1tpmfzEEvK",
+          "source_rank": 35
+        },
+        {
+          "rank": 36,
+          "title": "【 新 宿 决 战 】前传 秤金次 VS 鹿紫云一【年度动画巡礼】",
+          "metric": "155.6万",
+          "tag": "B站热搜",
+          "url": "https://b23.tv/BV1QRmozUEpF",
+          "source_rank": 36
+        },
+        {
+          "rank": 37,
+          "title": "[MV] ABM - 鬼帰・羌羌水越来 (feat. 音街鳗, 重音Teto, GUMI)",
+          "metric": "43.8万",
+          "tag": "B站热搜",
+          "url": "https://b23.tv/BV19skoz6EAK",
+          "source_rank": 37
+        },
+        {
+          "rank": 38,
+          "title": "【绯红回响1-29集】时长近2小时！一次性看过瘾！女特工持枪修仙！ 【up动画】",
+          "metric": "106.7万",
+          "tag": "B站热搜",
+          "url": "https://b23.tv/BV1RHmdzHEoy",
+          "source_rank": 38
+        },
+        {
+          "rank": 39,
+          "title": "下雪天宅家的快乐，是巧克力草莓蛋糕给的，懒人快乐“解药”",
+          "metric": "224.2万",
+          "tag": "B站热搜",
+          "url": "https://b23.tv/BV1oEmdzWEJS",
+          "source_rank": 39
+        },
+        {
+          "rank": 40,
+          "title": "穷人写爽文 VS 穷人写落魄",
+          "metric": "342.7万",
+          "tag": "B站热搜",
+          "url": "https://b23.tv/BV1MkmUzREtw",
+          "source_rank": 40
+        },
+        {
+          "rank": 41,
+          "title": "抽完女皇还剩这么多原石，本来这些都是抽法尔伽的",
+          "metric": "150.5万",
+          "tag": "B站热搜",
+          "url": "https://b23.tv/BV1wvmmzrEKR",
+          "source_rank": 41
+        },
+        {
+          "rank": 42,
+          "title": "全剧透锐评烂片：复仇者联盟",
+          "metric": "202.2万",
+          "tag": "B站热搜",
+          "url": "https://b23.tv/BV1QgmozUE4N",
+          "source_rank": 42
+        },
+        {
+          "rank": 43,
+          "title": "女儿更新后变聪明了，聪明全用在偷看电视上【AI整活放映厅】",
+          "metric": "144.5万",
+          "tag": "B站热搜",
+          "url": "https://b23.tv/BV1tPmUzDEVi",
+          "source_rank": 43
+        },
+        {
+          "rank": 44,
+          "title": "2026年的3D打印，进化成什么样了？",
+          "metric": "339.4万",
+          "tag": "B站热搜",
+          "url": "https://b23.tv/BV1Y5UYzQErF",
+          "source_rank": 44
+        },
+        {
+          "rank": 45,
+          "title": "Roblox 可怕故事，霍布",
+          "metric": "123.8万",
+          "tag": "B站热搜",
+          "url": "https://b23.tv/BV1vmmmzaEtm",
+          "source_rank": 45
+        },
+        {
+          "rank": 46,
+          "title": "国民舅舅想和我一起评车，这能行吗？",
+          "metric": "112.5万",
+          "tag": "B站热搜",
+          "url": "https://b23.tv/BV1ZjU8zXEXi",
+          "source_rank": 46
+        },
+        {
+          "rank": 47,
+          "title": "伪人能不能上电梯得看我心情",
+          "metric": "765.0万",
+          "tag": "B站热搜",
+          "url": "https://b23.tv/BV1dEm9z1EPZ",
+          "source_rank": 47
+        },
+        {
+          "rank": 48,
+          "title": "挑战在老君山和最强女挑山工抗30箱泡面",
+          "metric": "75.0万",
+          "tag": "B站热搜",
+          "url": "https://b23.tv/BV1BAUYzFEUp",
+          "source_rank": 48
+        },
+        {
+          "rank": 49,
+          "title": "看 到 正 版 刃 牙 了",
+          "metric": "149.9万",
+          "tag": "B站热搜",
+          "url": "https://b23.tv/BV17gmQz5E9y",
+          "source_rank": 49
+        },
+        {
+          "rank": 50,
+          "title": "博主举报货车闯红灯、遮号牌，被交警质问“你以为你这样很正义吗”，当地回应：已对货车处罚并记分，将依纪依规对当事民警进行问责（编辑：卓光）",
+          "metric": "230.5万",
+          "tag": "B站热搜",
+          "url": "https://b23.tv/BV1SvU8z6E9g",
+          "source_rank": 50
+        }
+      ]
+    },
+    {
+      "platform": "百度",
+      "status": "partial",
+      "snapshot_time": "2026-12-20 08:40（UTC+8）（L2 whatshot.top 提取器实时快照，UTC+8）",
+      "source_url": "https://whatshot.top/news/baidu?view=detail",
+      "items": [
+        {
+          "rank": 1,
+          "title": "日本防卫省盯上了硫磺岛",
+          "metric": "780.8万",
+          "tag": "百度热搜",
+          "url": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E9%98%B2%E5%8D%AB%E7%9C%81%E7%9B%AF%E4%B8%8A%E4%BA%86%E7%A1%AB%E7%A3%BA%E5%B2%9B",
+          "source_rank": 1
+        },
+        {
+          "rank": 2,
+          "title": "又一位《中国好声音》歌手去世年仅40岁",
+          "metric": "771.2万",
+          "tag": "百度热搜",
+          "url": "https://www.baidu.com/s?wd=%E5%8F%88%E4%B8%80%E4%BD%8D%E3%80%8A%E4%B8%AD%E5%9B%BD%E5%A5%BD%E5%A3%B0%E9%9F%B3%E3%80%8B%E6%AD%8C%E6%89%8B%E5%8E%BB%E4%B8%96%E5%B9%B4%E4%BB%8540%E5%B2%81",
+          "source_rank": 2
+        },
+        {
+          "rank": 3,
+          "title": "为世界经济开辟更广阔的发展空间",
+          "metric": "761.7万",
+          "tag": "百度热搜",
+          "url": "https://www.baidu.com/s?wd=%E4%B8%BA%E4%B8%96%E7%95%8C%E7%BB%8F%E6%B5%8E%E5%BC%80%E8%BE%9F%E6%9B%B4%E5%B9%BF%E9%98%94%E7%9A%84%E5%8F%91%E5%B1%95%E7%A9%BA%E9%97%B4",
+          "source_rank": 3
+        },
+        {
+          "rank": 4,
+          "title": "取这种微信名称将被封号",
+          "metric": "752.0万",
+          "tag": "百度热搜",
+          "url": "https://www.baidu.com/s?wd=%E5%8F%96%E8%BF%99%E7%A7%8D%E5%BE%AE%E4%BF%A1%E5%90%8D%E7%A7%B0%E5%B0%86%E8%A2%AB%E5%B0%81%E5%8F%B7",
+          "source_rank": 4
+        },
+        {
+          "rank": 5,
+          "title": "导演魏东去世 享年58岁",
+          "metric": "742.8万",
+          "tag": "百度热搜",
+          "url": "https://www.baidu.com/s?wd=%E5%AF%BC%E6%BC%94%E9%AD%8F%E4%B8%9C%E5%8E%BB%E4%B8%96%20%E4%BA%AB%E5%B9%B458%E5%B2%81",
+          "source_rank": 5
+        },
+        {
+          "rank": 6,
+          "title": "注意！手机出现这行字马上拔卡",
+          "metric": "733.3万",
+          "tag": "百度热搜",
+          "url": "https://www.baidu.com/s?wd=%E6%B3%A8%E6%84%8F%EF%BC%81%E6%89%8B%E6%9C%BA%E5%87%BA%E7%8E%B0%E8%BF%99%E8%A1%8C%E5%AD%97%E9%A9%AC%E4%B8%8A%E6%8B%94%E5%8D%A1",
+          "source_rank": 6
+        },
+        {
+          "rank": 7,
+          "title": "澳门回归27周年",
+          "metric": "723.5万",
+          "tag": "百度热搜",
+          "url": "https://www.baidu.com/s?wd=%E6%BE%B3%E9%97%A8%E5%9B%9E%E5%BD%9227%E5%91%A8%E5%B9%B4",
+          "source_rank": 7
+        },
+        {
+          "rank": 8,
+          "title": "中央巡查组反馈情况 山西省省长表态",
+          "metric": "714.4万",
+          "tag": "百度热搜",
+          "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E5%B7%A1%E6%9F%A5%E7%BB%84%E5%8F%8D%E9%A6%88%E6%83%85%E5%86%B5%20%E5%B1%B1%E8%A5%BF%E7%9C%81%E7%9C%81%E9%95%BF%E8%A1%A8%E6%80%81",
+          "source_rank": 8
+        },
+        {
+          "rank": 9,
+          "title": "吴宜泽晋级苏格兰赛决赛",
+          "metric": "704.1万",
+          "tag": "百度热搜",
+          "url": "https://www.baidu.com/s?wd=%E5%90%B4%E5%AE%9C%E6%B3%BD%E6%99%8B%E7%BA%A7%E8%8B%8F%E6%A0%BC%E5%85%B0%E8%B5%9B%E5%86%B3%E8%B5%9B",
+          "source_rank": 9
+        },
+        {
+          "rank": 10,
+          "title": "朋友圈只敢晒“二级快乐”",
+          "metric": "694.8万",
+          "tag": "百度热搜",
+          "url": "https://www.baidu.com/s?wd=%E6%9C%8B%E5%8F%8B%E5%9C%88%E5%8F%AA%E6%95%A2%E6%99%92%E2%80%9C%E4%BA%8C%E7%BA%A7%E5%BF%AB%E4%B9%90%E2%80%9D",
+          "source_rank": 10
+        },
+        {
+          "rank": 11,
+          "title": "茶卡盐湖边捡的盐能炒菜？不实",
+          "metric": "685.2万",
+          "tag": "百度热搜",
+          "url": "https://www.baidu.com/s?wd=%E8%8C%B6%E5%8D%A1%E7%9B%90%E6%B9%96%E8%BE%B9%E6%8D%A1%E7%9A%84%E7%9B%90%E8%83%BD%E7%82%92%E8%8F%9C%EF%BC%9F%E4%B8%8D%E5%AE%9E",
+          "source_rank": 11
+        },
+        {
+          "rank": 12,
+          "title": "“泽连斯基最忌惮的那个人杀回来了”",
+          "metric": "675.5万",
+          "tag": "百度热搜",
+          "url": "https://www.baidu.com/s?wd=%E2%80%9C%E6%B3%BD%E8%BF%9E%E6%96%AF%E5%9F%BA%E6%9C%80%E5%BF%8C%E6%83%AE%E7%9A%84%E9%82%A3%E4%B8%AA%E4%BA%BA%E6%9D%80%E5%9B%9E%E6%9D%A5%E4%BA%86%E2%80%9D",
+          "source_rank": 12
+        },
+        {
+          "rank": 13,
+          "title": "武汉暴雪外卖骑手摔跟头也舍不得歇",
+          "metric": "666.2万",
+          "tag": "百度热搜",
+          "url": "https://www.baidu.com/s?wd=%E6%AD%A6%E6%B1%89%E6%9A%B4%E9%9B%AA%E5%A4%96%E5%8D%96%E9%AA%91%E6%89%8B%E6%91%94%E8%B7%9F%E5%A4%B4%E4%B9%9F%E8%88%8D%E4%B8%8D%E5%BE%97%E6%AD%87",
+          "source_rank": 13
+        },
+        {
+          "rank": 14,
+          "title": "日本发生8级或以上大地震概率提高",
+          "metric": "656.6万",
+          "tag": "百度热搜",
+          "url": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E5%8F%91%E7%94%9F8%E7%BA%A7%E6%88%96%E4%BB%A5%E4%B8%8A%E5%A4%A7%E5%9C%B0%E9%9C%87%E6%A6%82%E7%8E%87%E6%8F%90%E9%AB%98",
+          "source_rank": 14
+        },
+        {
+          "rank": 15,
+          "title": "男子醉酒落水 仰面漂在河上打起呼噜",
+          "metric": "646.7万",
+          "tag": "百度热搜",
+          "url": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E9%86%89%E9%85%92%E8%90%BD%E6%B0%B4%20%E4%BB%B0%E9%9D%A2%E6%BC%82%E5%9C%A8%E6%B2%B3%E4%B8%8A%E6%89%93%E8%B5%B7%E5%91%BC%E5%99%9C",
+          "source_rank": 15
+        },
+        {
+          "rank": 16,
+          "title": "不咳嗽也可能查出肺癌",
+          "metric": "638.0万",
+          "tag": "百度热搜",
+          "url": "https://www.baidu.com/s?wd=%E4%B8%8D%E5%92%B3%E5%97%BD%E4%B9%9F%E5%8F%AF%E8%83%BD%E6%9F%A5%E5%87%BA%E8%82%BA%E7%99%8C",
+          "source_rank": 16
+        },
+        {
+          "rank": 17,
+          "title": "这几种慢性炎症要格外警惕",
+          "metric": "627.8万",
+          "tag": "百度热搜",
+          "url": "https://www.baidu.com/s?wd=%E8%BF%99%E5%87%A0%E7%A7%8D%E6%85%A2%E6%80%A7%E7%82%8E%E7%97%87%E8%A6%81%E6%A0%BC%E5%A4%96%E8%AD%A6%E6%83%95",
+          "source_rank": 17
+        },
+        {
+          "rank": 18,
+          "title": "免费的HPV疫苗靠谱吗 专家回应",
+          "metric": "618.1万",
+          "tag": "百度热搜",
+          "url": "https://www.baidu.com/s?wd=%E5%85%8D%E8%B4%B9%E7%9A%84HPV%E7%96%AB%E8%8B%97%E9%9D%A0%E8%B0%B1%E5%90%97%20%E4%B8%93%E5%AE%B6%E5%9B%9E%E5%BA%94",
+          "source_rank": 18
+        },
+        {
+          "rank": 19,
+          "title": "男子花10余万闪婚 两晚后新娘跑了",
+          "metric": "608.8万",
+          "tag": "百度热搜",
+          "url": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E8%8A%B110%E4%BD%99%E4%B8%87%E9%97%AA%E5%A9%9A%20%E4%B8%A4%E6%99%9A%E5%90%8E%E6%96%B0%E5%A8%98%E8%B7%91%E4%BA%86",
+          "source_rank": 19
+        },
+        {
+          "rank": 20,
+          "title": "特朗普一天两次盛赞中美关系",
+          "metric": "598.5万",
+          "tag": "百度热搜",
+          "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E4%B8%80%E5%A4%A9%E4%B8%A4%E6%AC%A1%E7%9B%9B%E8%B5%9E%E4%B8%AD%E7%BE%8E%E5%85%B3%E7%B3%BB",
+          "source_rank": 20
+        },
+        {
+          "rank": 21,
+          "title": "东北姑娘在杭州被冷哭",
+          "metric": "588.9万",
+          "tag": "百度热搜",
+          "url": "https://www.baidu.com/s?wd=%E4%B8%9C%E5%8C%97%E5%A7%91%E5%A8%98%E5%9C%A8%E6%9D%AD%E5%B7%9E%E8%A2%AB%E5%86%B7%E5%93%AD",
+          "source_rank": 21
+        },
+        {
+          "rank": 22,
+          "title": "巡查组检查被告知领导不在 当地通报",
+          "metric": "579.5万",
+          "tag": "百度热搜",
+          "url": "https://www.baidu.com/s?wd=%E5%B7%A1%E6%9F%A5%E7%BB%84%E6%A3%80%E6%9F%A5%E8%A2%AB%E5%91%8A%E7%9F%A5%E9%A2%86%E5%AF%BC%E4%B8%8D%E5%9C%A8%20%E5%BD%93%E5%9C%B0%E9%80%9A%E6%8A%A5",
+          "source_rank": 22
+        },
+        {
+          "rank": 23,
+          "title": "天气转折要出现了",
+          "metric": "570.4万",
+          "tag": "百度热搜",
+          "url": "https://www.baidu.com/s?wd=%E5%A4%A9%E6%B0%94%E8%BD%AC%E6%8A%98%E8%A6%81%E5%87%BA%E7%8E%B0%E4%BA%86",
+          "source_rank": 23
+        },
+        {
+          "rank": 24,
+          "title": "大风、低温双预警齐发",
+          "metric": "559.8万",
+          "tag": "百度热搜",
+          "url": "https://www.baidu.com/s?wd=%E5%A4%A7%E9%A3%8E%E3%80%81%E4%BD%8E%E6%B8%A9%E5%8F%8C%E9%A2%84%E8%AD%A6%E9%BD%90%E5%8F%91",
+          "source_rank": 24
+        },
+        {
+          "rank": 25,
+          "title": "林业局回应买家将鹦鹉冲进马桶",
+          "metric": "552.5万",
+          "tag": "百度热搜",
+          "url": "https://www.baidu.com/s?wd=%E6%9E%97%E4%B8%9A%E5%B1%80%E5%9B%9E%E5%BA%94%E4%B9%B0%E5%AE%B6%E5%B0%86%E9%B9%A6%E9%B9%89%E5%86%B2%E8%BF%9B%E9%A9%AC%E6%A1%B6",
+          "source_rank": 25
+        },
+        {
+          "rank": 26,
+          "title": "正常咖啡杯到姚明手里秒变mini杯",
+          "metric": "542.4万",
+          "tag": "百度热搜",
+          "url": "https://www.baidu.com/s?wd=%E6%AD%A3%E5%B8%B8%E5%92%96%E5%95%A1%E6%9D%AF%E5%88%B0%E5%A7%9A%E6%98%8E%E6%89%8B%E9%87%8C%E7%A7%92%E5%8F%98mini%E6%9D%AF",
+          "source_rank": 26
+        },
+        {
+          "rank": 27,
+          "title": "史泰龙称成名后母亲希望他立即死去",
+          "metric": "533.2万",
+          "tag": "百度热搜",
+          "url": "https://www.baidu.com/s?wd=%E5%8F%B2%E6%B3%B0%E9%BE%99%E7%A7%B0%E6%88%90%E5%90%8D%E5%90%8E%E6%AF%8D%E4%BA%B2%E5%B8%8C%E6%9C%9B%E4%BB%96%E7%AB%8B%E5%8D%B3%E6%AD%BB%E5%8E%BB",
+          "source_rank": 27
+        },
+        {
+          "rank": 28,
+          "title": "章莹颖男友讲述遗体搜寻受阻原因",
+          "metric": "523.8万",
+          "tag": "百度热搜",
+          "url": "https://www.baidu.com/s?wd=%E7%AB%A0%E8%8E%B9%E9%A2%96%E7%94%B7%E5%8F%8B%E8%AE%B2%E8%BF%B0%E9%81%97%E4%BD%93%E6%90%9C%E5%AF%BB%E5%8F%97%E9%98%BB%E5%8E%9F%E5%9B%A0",
+          "source_rank": 28
+        },
+        {
+          "rank": 29,
+          "title": "法国总统安全组车辆涉嫌撞死行人",
+          "metric": "512.1万",
+          "tag": "百度热搜",
+          "url": "https://www.baidu.com/s?wd=%E6%B3%95%E5%9B%BD%E6%80%BB%E7%BB%9F%E5%AE%89%E5%85%A8%E7%BB%84%E8%BD%A6%E8%BE%86%E6%B6%89%E5%AB%8C%E6%92%9E%E6%AD%BB%E8%A1%8C%E4%BA%BA",
+          "source_rank": 29
+        },
+        {
+          "rank": 30,
+          "title": "刘思慕第一次参加漫威晚宴没人理",
+          "metric": "503.7万",
+          "tag": "百度热搜",
+          "url": "https://www.baidu.com/s?wd=%E5%88%98%E6%80%9D%E6%85%95%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%8F%82%E5%8A%A0%E6%BC%AB%E5%A8%81%E6%99%9A%E5%AE%B4%E6%B2%A1%E4%BA%BA%E7%90%86",
+          "source_rank": 30
+        },
+        {
+          "rank": 31,
+          "title": "“国羽一哥”石宇奇2比1击败机器人",
+          "metric": "495.7万",
+          "tag": "百度热搜",
+          "url": "https://www.baidu.com/s?wd=%E2%80%9C%E5%9B%BD%E7%BE%BD%E4%B8%80%E5%93%A5%E2%80%9D%E7%9F%B3%E5%AE%87%E5%A5%872%E6%AF%941%E5%87%BB%E8%B4%A5%E6%9C%BA%E5%99%A8%E4%BA%BA",
+          "source_rank": 31
+        },
+        {
+          "rank": 32,
+          "title": "一张身份证竟有“两张脸”",
+          "metric": "483.2万",
+          "tag": "百度热搜",
+          "url": "https://www.baidu.com/s?wd=%E4%B8%80%E5%BC%A0%E8%BA%AB%E4%BB%BD%E8%AF%81%E7%AB%9F%E6%9C%89%E2%80%9C%E4%B8%A4%E5%BC%A0%E8%84%B8%E2%80%9D",
+          "source_rank": 32
+        },
+        {
+          "rank": 33,
+          "title": "小伙撞脸少年张雪直播卖机车销量大涨",
+          "metric": "476.0万",
+          "tag": "百度热搜",
+          "url": "https://www.baidu.com/s?wd=%E5%B0%8F%E4%BC%99%E6%92%9E%E8%84%B8%E5%B0%91%E5%B9%B4%E5%BC%A0%E9%9B%AA%E7%9B%B4%E6%92%AD%E5%8D%96%E6%9C%BA%E8%BD%A6%E9%94%80%E9%87%8F%E5%A4%A7%E6%B6%A8",
+          "source_rank": 33
+        },
+        {
+          "rank": 34,
+          "title": "长白山雾凇漂流走红",
+          "metric": "464.8万",
+          "tag": "百度热搜",
+          "url": "https://www.baidu.com/s?wd=%E9%95%BF%E7%99%BD%E5%B1%B1%E9%9B%BE%E5%87%87%E6%BC%82%E6%B5%81%E8%B5%B0%E7%BA%A2",
+          "source_rank": 34
+        },
+        {
+          "rank": 35,
+          "title": "CBA：同曦董事长停赛10场罚款10万",
+          "metric": "456.1万",
+          "tag": "百度热搜",
+          "url": "https://www.baidu.com/s?wd=CBA%EF%BC%9A%E5%90%8C%E6%9B%A6%E8%91%A3%E4%BA%8B%E9%95%BF%E5%81%9C%E8%B5%9B10%E5%9C%BA%E7%BD%9A%E6%AC%BE10%E4%B8%87",
+          "source_rank": 35
+        },
+        {
+          "rank": 36,
+          "title": "章莹颖遇害10年男友至今未成家",
+          "metric": "446.1万",
+          "tag": "百度热搜",
+          "url": "https://www.baidu.com/s?wd=%E7%AB%A0%E8%8E%B9%E9%A2%96%E9%81%87%E5%AE%B310%E5%B9%B4%E7%94%B7%E5%8F%8B%E8%87%B3%E4%BB%8A%E6%9C%AA%E6%88%90%E5%AE%B6",
+          "source_rank": 36
+        },
+        {
+          "rank": 37,
+          "title": "李乃文回应五十岁正是闯的年纪",
+          "metric": "435.9万",
+          "tag": "百度热搜",
+          "url": "https://www.baidu.com/s?wd=%E6%9D%8E%E4%B9%83%E6%96%87%E5%9B%9E%E5%BA%94%E4%BA%94%E5%8D%81%E5%B2%81%E6%AD%A3%E6%98%AF%E9%97%AF%E7%9A%84%E5%B9%B4%E7%BA%AA",
+          "source_rank": 37
+        },
+        {
+          "rank": 38,
+          "title": "冬季孩子咳不停 先别急着喂头孢",
+          "metric": "427.3万",
+          "tag": "百度热搜",
+          "url": "https://www.baidu.com/s?wd=%E5%86%AC%E5%AD%A3%E5%AD%A9%E5%AD%90%E5%92%B3%E4%B8%8D%E5%81%9C%20%E5%85%88%E5%88%AB%E6%80%A5%E7%9D%80%E5%96%82%E5%A4%B4%E5%AD%A2",
+          "source_rank": 38
+        },
+        {
+          "rank": 39,
+          "title": "梁文锋投的项目为何让投资人看不懂",
+          "metric": "417.3万",
+          "tag": "百度热搜",
+          "url": "https://www.baidu.com/s?wd=%E6%A2%81%E6%96%87%E9%94%8B%E6%8A%95%E7%9A%84%E9%A1%B9%E7%9B%AE%E4%B8%BA%E4%BD%95%E8%AE%A9%E6%8A%95%E8%B5%84%E4%BA%BA%E7%9C%8B%E4%B8%8D%E6%87%82",
+          "source_rank": 39
+        },
+        {
+          "rank": 40,
+          "title": "高价上门除甲醛真的有用吗",
+          "metric": "406.6万",
+          "tag": "百度热搜",
+          "url": "https://www.baidu.com/s?wd=%E9%AB%98%E4%BB%B7%E4%B8%8A%E9%97%A8%E9%99%A4%E7%94%B2%E9%86%9B%E7%9C%9F%E7%9A%84%E6%9C%89%E7%94%A8%E5%90%97",
+          "source_rank": 40
+        },
+        {
+          "rank": 41,
+          "title": "“花坛白骨案”二审将开庭",
+          "metric": "398.4万",
+          "tag": "百度热搜",
+          "url": "https://www.baidu.com/s?wd=%E2%80%9C%E8%8A%B1%E5%9D%9B%E7%99%BD%E9%AA%A8%E6%A1%88%E2%80%9D%E4%BA%8C%E5%AE%A1%E5%B0%86%E5%BC%80%E5%BA%AD",
+          "source_rank": 41
+        },
+        {
+          "rank": 42,
+          "title": "杭州断桥上站满了追雪的人",
+          "metric": "386.9万",
+          "tag": "百度热搜",
+          "url": "https://www.baidu.com/s?wd=%E6%9D%AD%E5%B7%9E%E6%96%AD%E6%A1%A5%E4%B8%8A%E7%AB%99%E6%BB%A1%E4%BA%86%E8%BF%BD%E9%9B%AA%E7%9A%84%E4%BA%BA",
+          "source_rank": 42
+        },
+        {
+          "rank": 43,
+          "title": "向鹏独得两分 浙江队晋级男团决赛",
+          "metric": "377.3万",
+          "tag": "百度热搜",
+          "url": "https://www.baidu.com/s?wd=%E5%90%91%E9%B9%8F%E7%8B%AC%E5%BE%97%E4%B8%A4%E5%88%86%20%E6%B5%99%E6%B1%9F%E9%98%9F%E6%99%8B%E7%BA%A7%E7%94%B7%E5%9B%A2%E5%86%B3%E8%B5%9B",
+          "source_rank": 43
+        },
+        {
+          "rank": 44,
+          "title": "在国产大飞机上也能实时冲浪",
+          "metric": "369.6万",
+          "tag": "百度热搜",
+          "url": "https://www.baidu.com/s?wd=%E5%9C%A8%E5%9B%BD%E4%BA%A7%E5%A4%A7%E9%A3%9E%E6%9C%BA%E4%B8%8A%E4%B9%9F%E8%83%BD%E5%AE%9E%E6%97%B6%E5%86%B2%E6%B5%AA",
+          "source_rank": 44
+        },
+        {
+          "rank": 45,
+          "title": "苟师现场清唱直接梦回《主角》",
+          "metric": "362.0万",
+          "tag": "百度热搜",
+          "url": "https://www.baidu.com/s?wd=%E8%8B%9F%E5%B8%88%E7%8E%B0%E5%9C%BA%E6%B8%85%E5%94%B1%E7%9B%B4%E6%8E%A5%E6%A2%A6%E5%9B%9E%E3%80%8A%E4%B8%BB%E8%A7%92%E3%80%8B",
+          "source_rank": 45
+        },
+        {
+          "rank": 46,
+          "title": "快递小哥用海姆立克法救下卡喉少年",
+          "metric": "348.6万",
+          "tag": "百度热搜",
+          "url": "https://www.baidu.com/s?wd=%E5%BF%AB%E9%80%92%E5%B0%8F%E5%93%A5%E7%94%A8%E6%B5%B7%E5%A7%86%E7%AB%8B%E5%85%8B%E6%B3%95%E6%95%91%E4%B8%8B%E5%8D%A1%E5%96%89%E5%B0%91%E5%B9%B4",
+          "source_rank": 46
+        },
+        {
+          "rank": 47,
+          "title": "《沙丘3》发行商道歉",
+          "metric": "343.5万",
+          "tag": "百度热搜",
+          "url": "https://www.baidu.com/s?wd=%E3%80%8A%E6%B2%99%E4%B8%983%E3%80%8B%E5%8F%91%E8%A1%8C%E5%95%86%E9%81%93%E6%AD%89",
+          "source_rank": 47
+        },
+        {
+          "rank": 48,
+          "title": "章莹颖父亲称明年将赴美讨公道",
+          "metric": "330.5万",
+          "tag": "百度热搜",
+          "url": "https://www.baidu.com/s?wd=%E7%AB%A0%E8%8E%B9%E9%A2%96%E7%88%B6%E4%BA%B2%E7%A7%B0%E6%98%8E%E5%B9%B4%E5%B0%86%E8%B5%B4%E7%BE%8E%E8%AE%A8%E5%85%AC%E9%81%93",
+          "source_rank": 48
+        },
+        {
+          "rank": 49,
+          "title": "直播电商广告监管指南征求意见",
+          "metric": "324.3万",
+          "tag": "百度热搜",
+          "url": "https://www.baidu.com/s?wd=%E7%9B%B4%E6%92%AD%E7%94%B5%E5%95%86%E5%B9%BF%E5%91%8A%E7%9B%91%E7%AE%A1%E6%8C%87%E5%8D%97%E5%BE%81%E6%B1%82%E6%84%8F%E8%A7%81",
+          "source_rank": 49
+        },
+        {
+          "rank": 50,
+          "title": "南京同曦总经理回应冲突",
+          "metric": "314.0万",
+          "tag": "百度热搜",
+          "url": "https://www.baidu.com/s?wd=%E5%8D%97%E4%BA%AC%E5%90%8C%E6%9B%A6%E6%80%BB%E7%BB%8F%E7%90%86%E5%9B%9E%E5%BA%94%E5%86%B2%E7%AA%81",
+          "source_rank": 50
+        }
+      ]
+    },
+    {
+      "platform": "快手",
+      "status": "partial",
+      "snapshot_time": "2026-12-20 08:40（UTC+8）（L2 whatshot.top 提取器实时快照，源站满额 50 条，UTC+8）",
+      "source_url": "https://whatshot.top/news/kuaishou?view=detail",
+      "items": [
+        {
+          "rank": 1,
+          "title": "习近平主席同多国领导人广泛接触",
+          "metric": "未显示",
+          "tag": "快手热榜",
+          "url": "https://www.kuaishou.com/short-video/3xtm9bgb98ha4wg",
+          "source_rank": 1
+        },
+        {
+          "rank": 2,
+          "title": "澳门回归27周年",
+          "metric": "1166.2万",
+          "tag": "快手热榜",
+          "url": "https://www.kuaishou.com/short-video/3xebc8k4s97ev6w",
+          "source_rank": 2
+        },
+        {
+          "rank": 3,
+          "title": "歌手伍佳丽病逝年仅40岁",
+          "metric": "1165.7万",
+          "tag": "快手热榜",
+          "url": "https://www.kuaishou.com/short-video/3x2g7z7qm6xs2q4",
+          "source_rank": 3
+        },
+        {
+          "rank": 4,
+          "title": "我国能源家底更加殷实",
+          "metric": "1165.5万",
+          "tag": "快手热榜",
+          "url": "https://www.kuaishou.com/short-video/3x6gmpvkceva9bu",
+          "source_rank": 4
+        },
+        {
+          "rank": 5,
+          "title": "河南新郎婚礼被灯罩精准套圈",
+          "metric": "1165.2万",
+          "tag": "快手热榜",
+          "url": "https://www.kuaishou.com/short-video/3xcuqzpaagx4cky",
+          "source_rank": 5
+        },
+        {
+          "rank": 6,
+          "title": "日本乌鸦密布网友直呼末日",
+          "metric": "1144.9万",
+          "tag": "快手热榜",
+          "url": "https://www.kuaishou.com/short-video/3xwv8qirk8546vg",
+          "source_rank": 6
+        },
+        {
+          "rank": 7,
+          "title": "老头乐出半挂 下步出飞机",
+          "metric": "1101.7万",
+          "tag": "快手热榜",
+          "url": "https://www.kuaishou.com/short-video/3xwm9j4iixvxwki",
+          "source_rank": 7
+        },
+        {
+          "rank": 8,
+          "title": "山东女孩求职反问面试官",
+          "metric": "1081.6万",
+          "tag": "快手热榜",
+          "url": "https://www.kuaishou.com/short-video/3xptscqwtabwm4e",
+          "source_rank": 8
+        },
+        {
+          "rank": 9,
+          "title": "土耳其发生5.5级地震",
+          "metric": "1060.9万",
+          "tag": "快手热榜",
+          "url": "https://www.kuaishou.com/short-video/3xvraetmj9g2bxi",
+          "source_rank": 9
+        },
+        {
+          "rank": 10,
+          "title": "AI视频让82岁老人倒着活完一生",
+          "metric": "1040.6万",
+          "tag": "快手热榜",
+          "url": "https://www.kuaishou.com/short-video/3xpv48yevxnwfx2",
+          "source_rank": 10
+        },
+        {
+          "rank": 11,
+          "title": "我使馆提醒在美公民进行海外登记",
+          "metric": "1019.5万",
+          "tag": "快手热榜",
+          "url": "https://www.kuaishou.com/short-video/3x4z4j6gjguusaq",
+          "source_rank": 11
+        },
+        {
+          "rank": 12,
+          "title": "加沙15岁女孩遭以军空袭遇难",
+          "metric": "1016.5万",
+          "tag": "快手热榜",
+          "url": "https://www.kuaishou.com/short-video/3x8jmhdrdsfjjee",
+          "source_rank": 12
+        },
+        {
+          "rank": 13,
+          "title": "法总统安全组车辆涉嫌撞死行人",
+          "metric": "1014.4万",
+          "tag": "快手热榜",
+          "url": "https://www.kuaishou.com/short-video/3xtwqyyf5bcdr7w",
+          "source_rank": 13
+        },
+        {
+          "rank": 14,
+          "title": "导演魏东去世享年58岁",
+          "metric": "1011.5万",
+          "tag": "快手热榜",
+          "url": "https://www.kuaishou.com/short-video/3xgu6ndhhbrxtgu",
+          "source_rank": 14
+        },
+        {
+          "rank": 15,
+          "title": "新聊斋纸人换魂真假难辨",
+          "metric": "1009.0万",
+          "tag": "快手热榜",
+          "url": "https://www.kuaishou.com/short-video/3x36ze5meq9iaem",
+          "source_rank": 15
+        },
+        {
+          "rank": 16,
+          "title": "女生点外卖备注写成烧鸡不要了",
+          "metric": "1006.6万",
+          "tag": "快手热榜",
+          "url": "https://www.kuaishou.com/short-video/3xi4qfh6ebs9d2w",
+          "source_rank": 16
+        },
+        {
+          "rank": 17,
+          "title": "史上最冷广马开跑选手喊不冷",
+          "metric": "1004.2万",
+          "tag": "快手热榜",
+          "url": "https://www.kuaishou.com/short-video/3xb9r3423ymrnba",
+          "source_rank": 17
+        },
+        {
+          "rank": 18,
+          "title": "吴宜泽6比5希金斯进决赛",
+          "metric": "1001.6万",
+          "tag": "快手热榜",
+          "url": "https://www.kuaishou.com/short-video/3xuf3h6ni26tddy",
+          "source_rank": 18
+        },
+        {
+          "rank": 19,
+          "title": "她们的罪名杀人魔靠精神病脱罪",
+          "metric": "998.0万",
+          "tag": "快手热榜",
+          "url": "https://www.kuaishou.com/short-video/3xvqi5knhz54dki",
+          "source_rank": 19
+        },
+        {
+          "rank": 20,
+          "title": "特朗普再点台湾民进党颤抖着招架",
+          "metric": "994.4万",
+          "tag": "快手热榜",
+          "url": "https://www.kuaishou.com/short-video/3x2km9ea4zmtrre",
+          "source_rank": 20
+        },
+        {
+          "rank": 21,
+          "title": "国防科大宣讲团走进边防哨所",
+          "metric": "992.3万",
+          "tag": "快手热榜",
+          "url": "https://www.kuaishou.com/short-video/3x7udduj5tud3nm",
+          "source_rank": 21
+        },
+        {
+          "rank": 22,
+          "title": "考研英语一难度",
+          "metric": "990.1万",
+          "tag": "快手热榜",
+          "url": "https://www.kuaishou.com/short-video/3x5efe7tz4uc7x4",
+          "source_rank": 22
+        },
+        {
+          "rank": 23,
+          "title": "沈阳保洁大叔深眼窝遗传母亲",
+          "metric": "987.5万",
+          "tag": "快手热榜",
+          "url": "https://www.kuaishou.com/short-video/3xvg2y9auk4cccy",
+          "source_rank": 23
+        },
+        {
+          "rank": 24,
+          "title": "沈腾等众星赴海口星光大赏",
+          "metric": "983.6万",
+          "tag": "快手热榜",
+          "url": "https://www.kuaishou.com/short-video/3xu3nj9sm6m9b3u",
+          "source_rank": 24
+        },
+        {
+          "rank": 25,
+          "title": "刘德华公开朱丽倩结婚油画",
+          "metric": "981.6万",
+          "tag": "快手热榜",
+          "url": "https://www.kuaishou.com/short-video/3x9tuymbj9h9pw4",
+          "source_rank": 25
+        },
+        {
+          "rank": 26,
+          "title": "章莹颖遗体为何至今未找到",
+          "metric": "979.7万",
+          "tag": "快手热榜",
+          "url": "https://www.kuaishou.com/short-video/3xyrfy3a6pjsudm",
+          "source_rank": 26
+        },
+        {
+          "rank": 27,
+          "title": "10岁娃偷拿1.2万买手机退费遭拒",
+          "metric": "977.3万",
+          "tag": "快手热榜",
+          "url": "https://www.kuaishou.com/short-video/3xyy6qizr2y52mw",
+          "source_rank": 27
+        },
+        {
+          "rank": 28,
+          "title": "广州塔亮灯为马拉松赛打call",
+          "metric": "974.8万",
+          "tag": "快手热榜",
+          "url": "https://www.kuaishou.com/short-video/3x7ezxzqp7wgvbw",
+          "source_rank": 28
+        },
+        {
+          "rank": 29,
+          "title": "2026神图有了",
+          "metric": "972.2万",
+          "tag": "快手热榜",
+          "url": "https://www.kuaishou.com/short-video/3xsvzesuqz9figc",
+          "source_rank": 29
+        },
+        {
+          "rank": 30,
+          "title": "狗捉迷藏偷看还装没看见",
+          "metric": "966.9万",
+          "tag": "快手热榜",
+          "url": "https://www.kuaishou.com/short-video/3x8fzkctszj5iim",
+          "source_rank": 30
+        },
+        {
+          "rank": 31,
+          "title": "长春大冬会有人加练到很晚",
+          "metric": "961.8万",
+          "tag": "快手热榜",
+          "url": "https://www.kuaishou.com/short-video/3xwca7enb9q5ij6",
+          "source_rank": 31
+        },
+        {
+          "rank": 32,
+          "title": "女子卫生巾藏K粉被查获",
+          "metric": "958.9万",
+          "tag": "快手热榜",
+          "url": "https://www.kuaishou.com/short-video/3xakc97jfqz2fsa",
+          "source_rank": 32
+        },
+        {
+          "rank": 33,
+          "title": "日本各界反对66万亿军费",
+          "metric": "956.1万",
+          "tag": "快手热榜",
+          "url": "https://www.kuaishou.com/short-video/3xdu9vm8qdsv9z4",
+          "source_rank": 33
+        },
+        {
+          "rank": 34,
+          "title": "3000公里飞回东北过年",
+          "metric": "954.0万",
+          "tag": "快手热榜",
+          "url": "https://www.kuaishou.com/short-video/3xufpac6ukgmn8w",
+          "source_rank": 34
+        },
+        {
+          "rank": 35,
+          "title": "太子集团资产或收归柬埔寨国有",
+          "metric": "951.4万",
+          "tag": "快手热榜",
+          "url": "https://www.kuaishou.com/short-video/3xt8g3aeb3isaaa",
+          "source_rank": 35
+        },
+        {
+          "rank": 36,
+          "title": "合肥一考生跑错考场交警紧急护送",
+          "metric": "948.5万",
+          "tag": "快手热榜",
+          "url": "https://www.kuaishou.com/short-video/3xfax7ey9seh5zi",
+          "source_rank": 36
+        },
+        {
+          "rank": 37,
+          "title": "退役球员变壮惊呆C罗",
+          "metric": "945.7万",
+          "tag": "快手热榜",
+          "url": "https://www.kuaishou.com/short-video/3xp7rbnupnf8zkw",
+          "source_rank": 37
+        },
+        {
+          "rank": 38,
+          "title": "地铁逃生传世仓库",
+          "metric": "942.9万",
+          "tag": "快手热榜",
+          "url": "https://www.kuaishou.com/short-video/3xw32kiqp9cawe2",
+          "source_rank": 38
+        },
+        {
+          "rank": 39,
+          "title": "火箭大胜灰熊",
+          "metric": "940.2万",
+          "tag": "快手热榜",
+          "url": "https://www.kuaishou.com/short-video/3x4netjfxftf7uq",
+          "source_rank": 39
+        },
+        {
+          "rank": 40,
+          "title": "白英任辽宁省委宣传部部长",
+          "metric": "937.8万",
+          "tag": "快手热榜",
+          "url": "https://www.kuaishou.com/short-video/3xeazmcw6mjg8gi",
+          "source_rank": 40
+        },
+        {
+          "rank": 41,
+          "title": "周杰伦给别人写歌两百多首",
+          "metric": "935.2万",
+          "tag": "快手热榜",
+          "url": "https://www.kuaishou.com/short-video/3xipfc6byijk7x9",
+          "source_rank": 41
+        },
+        {
+          "rank": 42,
+          "title": "女儿笑起来太像亡妻",
+          "metric": "932.6万",
+          "tag": "快手热榜",
+          "url": "https://www.kuaishou.com/short-video/3xfvhza8tx4477q",
+          "source_rank": 42
+        },
+        {
+          "rank": 43,
+          "title": "长城严禁刻字标语下布满人名",
+          "metric": "930.1万",
+          "tag": "快手热榜",
+          "url": "https://www.kuaishou.com/short-video/3xrpxy8ccsmgmgi",
+          "source_rank": 43
+        },
+        {
+          "rank": 44,
+          "title": "安徽一屋顶积雪如瀑布滑落",
+          "metric": "927.7万",
+          "tag": "快手热榜",
+          "url": "https://www.kuaishou.com/short-video/3xvsmxp79e9s2ai",
+          "source_rank": 44
+        },
+        {
+          "rank": 45,
+          "title": "澳大利亚一鳄鱼追逐浮潜游客",
+          "metric": "925.1万",
+          "tag": "快手热榜",
+          "url": "https://www.kuaishou.com/short-video/3xiqqgca35mfray",
+          "source_rank": 45
+        },
+        {
+          "rank": 46,
+          "title": "印尼13岁男孩踢球遭雷击",
+          "metric": "922.4万",
+          "tag": "快手热榜",
+          "url": "https://www.kuaishou.com/short-video/3x88tyknk9wkwr9",
+          "source_rank": 46
+        },
+        {
+          "rank": 47,
+          "title": "特朗普：中美关系处于最佳水平",
+          "metric": "919.8万",
+          "tag": "快手热榜",
+          "url": "https://www.kuaishou.com/short-video/3xpvy8jd9jp62qg",
+          "source_rank": 47
+        },
+        {
+          "rank": 48,
+          "title": "小熊翻唱",
+          "metric": "918.1万",
+          "tag": "快手热榜",
+          "url": "https://www.kuaishou.com/short-video/3xa8f8wtqb6a9fc",
+          "source_rank": 48
+        },
+        {
+          "rank": 49,
+          "title": "泰缅河流污染中方支持追责",
+          "metric": "916.3万",
+          "tag": "快手热榜",
+          "url": "https://www.kuaishou.com/short-video/3xfq5vp5rj69yw2",
+          "source_rank": 49
+        },
+        {
+          "rank": 50,
+          "title": "剑桥校长被控存在不正当师生关系",
+          "metric": "915.5万",
+          "tag": "快手热榜",
+          "url": "https://www.kuaishou.com/short-video/3xcmcs4pjsz2iak",
+          "source_rank": 50
+        }
+      ]
+    },
+    {
+      "platform": "腾讯新闻",
+      "status": "partial",
+      "snapshot_time": "2026-12-20 08:40（UTC+8）（L2 whatshot.top 提取器实时快照，源站满额 50 条，UTC+8）",
+      "source_url": "https://whatshot.top/news/qq-news?view=detail",
+      "items": [
+        {
+          "rank": 1,
+          "title": "习近平主席出席二十国集团领导人迈阿密峰会纪实",
+          "metric": "145.0万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261219A01X1Q00",
+          "source_rank": 1
+        },
+        {
+          "rank": 2,
+          "title": "视频丨我国刷新超导温度纪录 逼近水的冰点",
+          "metric": "188.4万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261219A0CVFV00",
+          "source_rank": 2
+        },
+        {
+          "rank": 3,
+          "title": "视频丨7400多万亩高标准农田建设任务加快推进",
+          "metric": "168.1万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261219A0EVQO00",
+          "source_rank": 3
+        },
+        {
+          "rank": 4,
+          "title": "2027年“三农”工作怎么干 中央农村工作会议划出重点",
+          "metric": "157.7万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261219A01G2Y00",
+          "source_rank": 4
+        },
+        {
+          "rank": 5,
+          "title": "视频丨勇踏前人未至之境 他把“雪豹”开进南极",
+          "metric": "151.7万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261220A02I4Q00",
+          "source_rank": 5
+        },
+        {
+          "rank": 6,
+          "title": "年终报道|中国“国宝”世界“顶流”：大熊猫海外年度“工作照”",
+          "metric": "148.4万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261219A0CKWA00",
+          "source_rank": 6
+        },
+        {
+          "rank": 7,
+          "title": "新闻周刊丨学生奶首选本地、企业外迁要担责……统一大市场卡在哪？",
+          "metric": "146.7万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261220A00KJK00",
+          "source_rank": 7
+        },
+        {
+          "rank": 8,
+          "title": "注意！手机出现这行字，马上拔卡！",
+          "metric": "145.5万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261219A0GAC600",
+          "source_rank": 8
+        },
+        {
+          "rank": 9,
+          "title": "视频丨雨雪冰冻天气来袭 各地多举措护航考研路",
+          "metric": "144.3万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261220A021UF00",
+          "source_rank": 9
+        },
+        {
+          "rank": 10,
+          "title": "健康小知识丨不咳嗽，也可能查出肺癌",
+          "metric": "143.5万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261219A0FKIC00",
+          "source_rank": 10
+        },
+        {
+          "rank": 11,
+          "title": "这些都是假的，5个辐射谣言，别信！",
+          "metric": "142.5万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261219A0EM4300",
+          "source_rank": 11
+        },
+        {
+          "rank": 12,
+          "title": "羽毛球人机大战上演！石宇奇首局仅得4分，2-1逆转险胜机器人",
+          "metric": "141.5万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261219V0EIXS00",
+          "source_rank": 12
+        },
+        {
+          "rank": 13,
+          "title": "多国央行宣布加息，释放关键信号",
+          "metric": "136.4万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261219A0BG6X00",
+          "source_rank": 13
+        },
+        {
+          "rank": 14,
+          "title": "日本巨头关停全部在华工厂，一个时代结束了",
+          "metric": "133.8万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261218A0GY9000",
+          "source_rank": 14
+        },
+        {
+          "rank": 15,
+          "title": "美国政府被曝批准向以色列出售60亿美元武器",
+          "metric": "132.4万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261219A0EO8N00",
+          "source_rank": 15
+        },
+        {
+          "rank": 16,
+          "title": "杭州西湖下雪，断桥人山人海，游客们赶到断桥欣赏“断桥残雪”",
+          "metric": "129.1万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261219V0D3FE00",
+          "source_rank": 16
+        },
+        {
+          "rank": 17,
+          "title": "停运！大雪、暴雪来了！大降温",
+          "metric": "126.6万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261219A0ASBR00",
+          "source_rank": 17
+        },
+        {
+          "rank": 18,
+          "title": "看得人头皮发麻！霍尔木兹海峡的水雷，“几乎跟鱼一样多”，伊朗首次展示",
+          "metric": "121.8万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261218V0AM8H00",
+          "source_rank": 18
+        },
+        {
+          "rank": 19,
+          "title": "苏林：永远铭记中国对越南抗法战争的宝贵支持",
+          "metric": "119.8万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261219A0CYRP00",
+          "source_rank": 19
+        },
+        {
+          "rank": 20,
+          "title": "同一天，朝鲜、俄罗斯、韩国谴责日本",
+          "metric": "116.9万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261219A0AAUO00",
+          "source_rank": 20
+        },
+        {
+          "rank": 21,
+          "title": "郑智离任原因曝光！媒体人：不接受降薪，和成都蓉城也没谈拢数字",
+          "metric": "114.8万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261219A060GA00",
+          "source_rank": 21
+        },
+        {
+          "rank": 22,
+          "title": "美媒：乌克兰已成欧洲电诈之都，高官受贿包庇，诈骗者多为未成年人",
+          "metric": "112.7万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261219A0BNF000",
+          "source_rank": 22
+        },
+        {
+          "rank": 23,
+          "title": "中央安全生产考核巡查组进驻被挡在门外，企业通知“临时放假”，巡查结束当天复工",
+          "metric": "111.7万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261219A0B22800",
+          "source_rank": 23
+        },
+        {
+          "rank": 24,
+          "title": "中国公民尽快撤离或转移！我使馆重要提醒",
+          "metric": "109.9万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261219A0CAQF00",
+          "source_rank": 24
+        },
+        {
+          "rank": 25,
+          "title": "年度十大科学突破中国占两席，国际同行点赞",
+          "metric": "108.8万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261219A0DWIL00",
+          "source_rank": 25
+        },
+        {
+          "rank": 26,
+          "title": "俄方称北约可一个月内在俄边境屯兵30万",
+          "metric": "106.9万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261219A0FO0I00",
+          "source_rank": 26
+        },
+        {
+          "rank": 27,
+          "title": "委内瑞拉公布大规模特赦法令",
+          "metric": "105.9万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261219A09IUP00",
+          "source_rank": 27
+        },
+        {
+          "rank": 28,
+          "title": "武装冲突重创全球航运，超500艘船只受袭，明年会如何",
+          "metric": "105.1万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261219A0G46M00",
+          "source_rank": 28
+        },
+        {
+          "rank": 29,
+          "title": "斐济因干旱延长国家灾害状态",
+          "metric": "104.0万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261219A0EQNX00",
+          "source_rank": 29
+        },
+        {
+          "rank": 30,
+          "title": "视频丨“数”说丰收！一组“三农”成绩单请查收",
+          "metric": "102.9万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261217A05NV400",
+          "source_rank": 30
+        },
+        {
+          "rank": 31,
+          "title": "国家能源局：11月全社会用电量同比增长4.3%，创下半年来最高增速",
+          "metric": "101.6万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261219A0FY6C00",
+          "source_rank": 31
+        },
+        {
+          "rank": 32,
+          "title": "日媒：高市内阁公关预算预计涨至去年9倍，引发日本舆论抨击",
+          "metric": "100.7万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261219A07C2I00",
+          "source_rank": 32
+        },
+        {
+          "rank": 33,
+          "title": "美军“布什”号航母部署时间再延长",
+          "metric": "99.9万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261219A0C8KZ00",
+          "source_rank": 33
+        },
+        {
+          "rank": 34,
+          "title": "消费电子的漫长冬天",
+          "metric": "98.5万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261219A0F0IY00",
+          "source_rank": 34
+        },
+        {
+          "rank": 35,
+          "title": "2026年人民军队年终盘点 海陆空高光时刻全回顾",
+          "metric": "98.0万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261219A0CWJM00",
+          "source_rank": 35
+        },
+        {
+          "rank": 36,
+          "title": "这一“首个”里，有中国式现代化的密码",
+          "metric": "96.9万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261219A0ETAU00",
+          "source_rank": 36
+        },
+        {
+          "rank": 37,
+          "title": "验过的真钞10秒不到变假币，资阳多家商户被调包，两人已被刑拘，作案手法曝光",
+          "metric": "95.8万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261219V0B23100",
+          "source_rank": 37
+        },
+        {
+          "rank": 38,
+          "title": "AI投资进入下半场，2027半导体产业何去何从？",
+          "metric": "95.0万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261219A0BZNX00",
+          "source_rank": 38
+        },
+        {
+          "rank": 39,
+          "title": "国家能源局：今年国内油气产量再创历史新高",
+          "metric": "94.0万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261219A073QE00",
+          "source_rank": 39
+        },
+        {
+          "rank": 40,
+          "title": "超强厄尔尼诺来袭，万亿美元损失谁“买单”",
+          "metric": "92.8万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261219A0DDT900",
+          "source_rank": 40
+        },
+        {
+          "rank": 41,
+          "title": "“比黄金增值”，杭州大学生4900多元买的笔记本，用了两年还能原价出",
+          "metric": "92.0万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261219A00DFZ00",
+          "source_rank": 41
+        },
+        {
+          "rank": 42,
+          "title": "从择机发射到随机发射 火箭军发射方式转变意味什么？",
+          "metric": "91.3万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261219V0ARJN00",
+          "source_rank": 42
+        },
+        {
+          "rank": 43,
+          "title": "四川达州一建材厂发生机械伤害致1死事故调查报告公布：拒绝同事口头制止并继续作业",
+          "metric": "90.3万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261219A07L3900",
+          "source_rank": 43
+        },
+        {
+          "rank": 44,
+          "title": "英国首相突放大招：4年内终结近700年历史的英国上议院，改为100%民选官员任职",
+          "metric": "89.2万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261219A0DPEE00",
+          "source_rank": 44
+        },
+        {
+          "rank": 45,
+          "title": "全世界的聪明钱，突然追捧“茅台们”",
+          "metric": "88.1万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261219A00LLQ00",
+          "source_rank": 45
+        },
+        {
+          "rank": 46,
+          "title": "二手存储产品价格普遍回落，服务器内存最高跌五成",
+          "metric": "87.4万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261219A0E3Z900",
+          "source_rank": 46
+        },
+        {
+          "rank": 47,
+          "title": "视频丨住房消费政策“组合拳”持续发力",
+          "metric": "86.5万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261219A0EXV500",
+          "source_rank": 47
+        },
+        {
+          "rank": 48,
+          "title": "塔克伤退！广厦大胜送四川13连败 孙铭徽15+3+4胡金秋13分",
+          "metric": "85.8万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261219A0G33900",
+          "source_rank": 48
+        },
+        {
+          "rank": 49,
+          "title": "一组数据感受中国经济稳健前行的底气",
+          "metric": "84.8万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261220A03QR500",
+          "source_rank": 49
+        },
+        {
+          "rank": 50,
+          "title": "“三农”发展新图景｜产业向“新”富农家",
+          "metric": "84.3万",
+          "tag": "腾讯新闻",
+          "url": "https://new.qq.com/rain/a/20261219A0CM7S00",
+          "source_rank": 50
+        }
+      ]
+    },
+    {
+      "platform": "X",
+      "status": "partial",
+      "snapshot_time": "2026-12-20 08:40（UTC+8）（L2 Twittrend 全球榜 woeid=1 快照，JST 09時01分 时段每小时更新，UTC+8）",
+      "source_url": "https://twittrend.jp/world/",
+      "items": [
+        {
+          "rank": 1,
+          "title": "Iowa",
+          "metric": "90,000件のツイート",
+          "tag": "X全球趋势",
+          "url": "https://twitter.com/search?q=Iowa&src=tren",
+          "source_rank": 1,
+          "lang": "en",
+          "_bucket": 0,
+          "_idx": 0
+        },
+        {
+          "rank": 2,
+          "title": "Tennessee",
+          "metric": "81,000件のツイート",
+          "tag": "X全球趋势",
+          "url": "https://twitter.com/search?q=Tennessee&src=tren",
+          "source_rank": 2,
+          "lang": "en",
+          "_bucket": 0,
+          "_idx": 1
+        },
+        {
+          "rank": 3,
+          "title": "#deprem",
+          "metric": "未显示",
+          "tag": "X全球趋势",
+          "url": "https://twitter.com/search?q=%23deprem&src=tren",
+          "source_rank": 3,
+          "lang": "en",
+          "_bucket": 0,
+          "_idx": 2
+        },
+        {
+          "rank": 4,
+          "title": "#StarAcademy",
+          "metric": "28,000件のツイート",
+          "tag": "X全球趋势",
+          "url": "https://twitter.com/search?q=%23StarAcademy&src=tren",
+          "source_rank": 4,
+          "lang": "en",
+          "_bucket": 0,
+          "_idx": 3
+        },
+        {
+          "rank": 5,
+          "title": "Boise State",
+          "metric": "11,000件のツイート",
+          "tag": "X全球趋势",
+          "url": "https://twitter.com/search?q=Boise+State&src=tren",
+          "source_rank": 5,
+          "lang": "en",
+          "_bucket": 0,
+          "_idx": 4
+        },
+        {
+          "rank": 6,
+          "title": "#BallandoConLeStelle",
+          "metric": "未显示",
+          "tag": "X全球趋势",
+          "url": "https://twitter.com/search?q=%23BallandoConLeStelle&src=tren",
+          "source_rank": 6,
+          "lang": "en",
+          "_bucket": 0,
+          "_idx": 5
+        },
+        {
+          "rank": 7,
+          "title": "Driussi",
+          "metric": "未显示",
+          "tag": "X全球趋势",
+          "url": "https://twitter.com/search?q=Driussi&src=tren",
+          "source_rank": 7,
+          "lang": "en",
+          "_bucket": 0,
+          "_idx": 6
+        },
+        {
+          "rank": 8,
+          "title": "Joe Milton",
+          "metric": "未显示",
+          "tag": "X全球趋势",
+          "url": "https://twitter.com/search?q=Joe+Milton&src=tren",
+          "source_rank": 8,
+          "lang": "en",
+          "_bucket": 0,
+          "_idx": 7
+        },
+        {
+          "rank": 9,
+          "title": "Raphinha",
+          "metric": "85,000件のツイート",
+          "tag": "X全球趋势",
+          "url": "https://twitter.com/search?q=Raphinha&src=tren",
+          "source_rank": 9,
+          "lang": "en",
+          "_bucket": 0,
+          "_idx": 8
+        },
+        {
+          "rank": 10,
+          "title": "Cancelo",
+          "metric": "27,000件のツイート",
+          "tag": "X全球趋势",
+          "url": "https://twitter.com/search?q=Cancelo&src=tren",
+          "source_rank": 10,
+          "lang": "en",
+          "_bucket": 0,
+          "_idx": 9
+        },
+        {
+          "rank": 13,
+          "title": "メシアガレイド",
+          "metric": "14,000件のツイート",
+          "tag": "X全球趋势",
+          "url": "https://twitter.com/search?q=%E3%83%A1%E3%82%B7%E3%82%A2%E3%82%AC%E3%83%AC%E3%82%A4%E3%83%89&src=tren",
+          "source_rank": 18,
+          "lang": "ja",
+          "_bucket": 1,
+          "_idx": 17
+        },
+        {
+          "rank": 14,
+          "title": "Madryn",
+          "metric": "未显示",
+          "tag": "X全球趋势",
+          "url": "https://twitter.com/search?q=Madryn&src=tren",
+          "source_rank": 11,
+          "lang": "en",
+          "_bucket": 1,
+          "_idx": 10
+        },
+        {
+          "rank": 15,
+          "title": "Seahawks",
+          "metric": "17,000件のツイート",
+          "tag": "X全球趋势",
+          "url": "https://twitter.com/search?q=Seahawks&src=tren",
+          "source_rank": 12,
+          "lang": "en",
+          "_bucket": 1,
+          "_idx": 11
+        },
+        {
+          "rank": 16,
+          "title": "#BamBamxBANGSAEN21",
+          "metric": "49,000件のツイート",
+          "tag": "X全球趋势",
+          "url": "https://twitter.com/search?q=%23BamBamxBANGSAEN21&src=tren",
+          "source_rank": 13,
+          "lang": "en",
+          "_bucket": 1,
+          "_idx": 12
+        },
+        {
+          "rank": 17,
+          "title": "Texas",
+          "metric": "126,000件のツイート",
+          "tag": "X全球趋势",
+          "url": "https://twitter.com/search?q=Texas&src=tren",
+          "source_rank": 14,
+          "lang": "en",
+          "_bucket": 1,
+          "_idx": 13
+        },
+        {
+          "rank": 18,
+          "title": "Staley",
+          "metric": "11,000件のツイート",
+          "tag": "X全球趋势",
+          "url": "https://twitter.com/search?q=Staley&src=tren",
+          "source_rank": 15,
+          "lang": "en",
+          "_bucket": 1,
+          "_idx": 14
+        },
+        {
+          "rank": 19,
+          "title": "Adeyemi",
+          "metric": "19,000件のツイート",
+          "tag": "X全球趋势",
+          "url": "https://twitter.com/search?q=Adeyemi&src=tren",
+          "source_rank": 16,
+          "lang": "en",
+          "_bucket": 1,
+          "_idx": 15
+        },
+        {
+          "rank": 20,
+          "title": "#CacaceBall",
+          "metric": "未显示",
+          "tag": "X全球趋势",
+          "url": "https://twitter.com/search?q=%23CacaceBall&src=tren",
+          "source_rank": 17,
+          "lang": "en",
+          "_bucket": 1,
+          "_idx": 16
+        },
+        {
+          "rank": 21,
+          "title": "Arch Manning",
+          "metric": "未显示",
+          "tag": "X全球趋势",
+          "url": "https://twitter.com/search?q=Arch+Manning&src=tren",
+          "source_rank": 19,
+          "lang": "en",
+          "_bucket": 1,
+          "_idx": 18
+        },
+        {
+          "rank": 22,
+          "title": "Heupel",
+          "metric": "未显示",
+          "tag": "X全球趋势",
+          "url": "https://twitter.com/search?q=Heupel&src=tren",
+          "source_rank": 20,
+          "lang": "en",
+          "_bucket": 1,
+          "_idx": 19
+        },
+        {
+          "rank": 23,
+          "title": "Colón",
+          "metric": "14,000件のツイート",
+          "tag": "X全球趋势",
+          "url": "https://twitter.com/search?q=Col%C3%B3n&src=tren",
+          "source_rank": 21,
+          "lang": "en",
+          "_bucket": 1,
+          "_idx": 20
+        },
+        {
+          "rank": 24,
+          "title": "Van'da 5.7",
+          "metric": "未显示",
+          "tag": "X全球趋势",
+          "url": "https://twitter.com/search?q=Van%26%2339%3Bda+5.7&src=tren",
+          "source_rank": 23,
+          "lang": "en",
+          "_bucket": 1,
+          "_idx": 22
+        },
+        {
+          "rank": 25,
+          "title": "Real Sociedad",
+          "metric": "32,000件のツイート",
+          "tag": "X全球趋势",
+          "url": "https://twitter.com/search?q=Real+Sociedad&src=tren",
+          "source_rank": 24,
+          "lang": "en",
+          "_bucket": 1,
+          "_idx": 23
+        },
+        {
+          "rank": 26,
+          "title": "Peinipil",
+          "metric": "未显示",
+          "tag": "X全球趋势",
+          "url": "https://twitter.com/search?q=Peinipil&src=tren",
+          "source_rank": 25,
+          "lang": "en",
+          "_bucket": 1,
+          "_idx": 24
+        },
+        {
+          "rank": 27,
+          "title": "Van'ın Muradiye",
+          "metric": "未显示",
+          "tag": "X全球趋势",
+          "url": "https://twitter.com/search?q=Van%26%2339%3B%C4%B1n+Muradiye&src=tren",
+          "source_rank": 26,
+          "lang": "en",
+          "_bucket": 1,
+          "_idx": 25
+        },
+        {
+          "rank": 28,
+          "title": "Solanke",
+          "metric": "17,000件のツイート",
+          "tag": "X全球趋势",
+          "url": "https://twitter.com/search?q=Solanke&src=tren",
+          "source_rank": 27,
+          "lang": "en",
+          "_bucket": 1,
+          "_idx": 26
+        },
+        {
+          "rank": 29,
+          "title": "Hawkeyes",
+          "metric": "20,000件のツイート",
+          "tag": "X全球趋势",
+          "url": "https://twitter.com/search?q=Hawkeyes&src=tren",
+          "source_rank": 28,
+          "lang": "en",
+          "_bucket": 1,
+          "_idx": 27
+        },
+        {
+          "rank": 30,
+          "title": "Gerard Martin",
+          "metric": "13,000件のツイート",
+          "tag": "X全球趋势",
+          "url": "https://twitter.com/search?q=Gerard+Martin&src=tren",
+          "source_rank": 29,
+          "lang": "en",
+          "_bucket": 1,
+          "_idx": 28
+        },
+        {
+          "rank": 31,
+          "title": "Melania",
+          "metric": "75,000件のツイート",
+          "tag": "X全球趋势",
+          "url": "https://twitter.com/search?q=Melania&src=tren",
+          "source_rank": 30,
+          "lang": "en",
+          "_bucket": 1,
+          "_idx": 29
+        },
+        {
+          "rank": 32,
+          "title": "رافينيا",
+          "metric": "未显示",
+          "tag": "X全球趋势",
+          "url": "https://twitter.com/search?q=%D8%B1%D8%A7%D9%81%D9%8A%D9%86%D9%8A%D8%A7&src=tren",
+          "source_rank": 22,
+          "lang": "other",
+          "_bucket": 1,
+          "_idx": 21
+        },
+        {
+          "rank": 35,
+          "title": "ガチ診断",
+          "metric": "未显示",
+          "tag": "X全球趋势",
+          "url": "https://twitter.com/search?q=%E3%82%AC%E3%83%81%E8%A8%BA%E6%96%AD&src=tren",
+          "source_rank": 40,
+          "lang": "ja",
+          "_bucket": 2,
+          "_idx": 39
+        },
+        {
+          "rank": 38,
+          "title": "ブリの日",
+          "metric": "未显示",
+          "tag": "X全球趋势",
+          "url": "https://twitter.com/search?q=%E3%83%96%E3%83%AA%E3%81%AE%E6%97%A5&src=tren",
+          "source_rank": 43,
+          "lang": "ja",
+          "_bucket": 2,
+          "_idx": 42
+        },
+        {
+          "rank": 39,
+          "title": "Belgrano",
+          "metric": "21,000件のツイート",
+          "tag": "X全球趋势",
+          "url": "https://twitter.com/search?q=Belgrano&src=tren",
+          "source_rank": 31,
+          "lang": "en",
+          "_bucket": 2,
+          "_idx": 30
+        },
+        {
+          "rank": 40,
+          "title": "Rocky Drop",
+          "metric": "未显示",
+          "tag": "X全球趋势",
+          "url": "https://twitter.com/search?q=Rocky+Drop&src=tren",
+          "source_rank": 32,
+          "lang": "en",
+          "_bucket": 2,
+          "_idx": 31
+        },
+        {
+          "rank": 41,
+          "title": "Neyland",
+          "metric": "13,000件のツイート",
+          "tag": "X全球趋势",
+          "url": "https://twitter.com/search?q=Neyland&src=tren",
+          "source_rank": 33,
+          "lang": "en",
+          "_bucket": 2,
+          "_idx": 32
+        },
+        {
+          "rank": 42,
+          "title": "Kirk Ferentz",
+          "metric": "未显示",
+          "tag": "X全球趋势",
+          "url": "https://twitter.com/search?q=Kirk+Ferentz&src=tren",
+          "source_rank": 35,
+          "lang": "en",
+          "_bucket": 2,
+          "_idx": 34
+        },
+        {
+          "rank": 43,
+          "title": "Big Ten",
+          "metric": "21,000件のツイート",
+          "tag": "X全球趋势",
+          "url": "https://twitter.com/search?q=Big+Ten&src=tren",
+          "source_rank": 37,
+          "lang": "en",
+          "_bucket": 2,
+          "_idx": 36
+        },
+        {
+          "rank": 44,
+          "title": "Massie",
+          "metric": "91,000件のツイート",
+          "tag": "X全球趋势",
+          "url": "https://twitter.com/search?q=Massie&src=tren",
+          "source_rank": 38,
+          "lang": "en",
+          "_bucket": 2,
+          "_idx": 37
+        },
+        {
+          "rank": 45,
+          "title": "Nick Ball",
+          "metric": "未显示",
+          "tag": "X全球趋势",
+          "url": "https://twitter.com/search?q=Nick+Ball&src=tren",
+          "source_rank": 39,
+          "lang": "en",
+          "_bucket": 2,
+          "_idx": 38
+        },
+        {
+          "rank": 46,
+          "title": "Never Vance",
+          "metric": "未显示",
+          "tag": "X全球趋势",
+          "url": "https://twitter.com/search?q=Never+Vance&src=tren",
+          "source_rank": 41,
+          "lang": "en",
+          "_bucket": 2,
+          "_idx": 40
+        },
+        {
+          "rank": 47,
+          "title": "Cuba",
+          "metric": "204,000件のツイート",
+          "tag": "X全球趋势",
+          "url": "https://twitter.com/search?q=Cuba&src=tren",
+          "source_rank": 42,
+          "lang": "en",
+          "_bucket": 2,
+          "_idx": 41
+        },
+        {
+          "rank": 48,
+          "title": "TPUSA",
+          "metric": "78,000件のツイート",
+          "tag": "X全球趋势",
+          "url": "https://twitter.com/search?q=TPUSA&src=tren",
+          "source_rank": 44,
+          "lang": "en",
+          "_bucket": 2,
+          "_idx": 43
+        },
+        {
+          "rank": 49,
+          "title": "Hank Brown",
+          "metric": "未显示",
+          "tag": "X全球趋势",
+          "url": "https://twitter.com/search?q=Hank+Brown&src=tren",
+          "source_rank": 45,
+          "lang": "en",
+          "_bucket": 2,
+          "_idx": 44
+        },
+        {
+          "rank": 50,
+          "title": "Félix",
+          "metric": "94,000件のツイート",
+          "tag": "X全球趋势",
+          "url": "https://twitter.com/search?q=F%C3%A9lix&src=tren",
+          "source_rank": 46,
+          "lang": "en",
+          "_bucket": 2,
+          "_idx": 45
+        },
+        {
+          "rank": 51,
+          "title": "Joan Garcia",
+          "metric": "未显示",
+          "tag": "X全球趋势",
+          "url": "https://twitter.com/search?q=Joan+Garcia&src=tren",
+          "source_rank": 47,
+          "lang": "en",
+          "_bucket": 2,
+          "_idx": 46
+        },
+        {
+          "rank": 52,
+          "title": "Gakpo",
+          "metric": "27,000件のツイート",
+          "tag": "X全球趋势",
+          "url": "https://twitter.com/search?q=Gakpo&src=tren",
+          "source_rank": 48,
+          "lang": "en",
+          "_bucket": 2,
+          "_idx": 47
+        },
+        {
+          "rank": 53,
+          "title": "Isak",
+          "metric": "13,000件のツイート",
+          "tag": "X全球趋势",
+          "url": "https://twitter.com/search?q=Isak&src=tren",
+          "source_rank": 49,
+          "lang": "en",
+          "_bucket": 2,
+          "_idx": 48
+        },
+        {
+          "rank": 54,
+          "title": "Isabella",
+          "metric": "27,000件のツイート",
+          "tag": "X全球趋势",
+          "url": "https://twitter.com/search?q=Isabella&src=tren",
+          "source_rank": 50,
+          "lang": "en",
+          "_bucket": 2,
+          "_idx": 49
+        },
+        {
+          "rank": 55,
+          "title": "روما",
+          "metric": "未显示",
+          "tag": "X全球趋势",
+          "url": "https://twitter.com/search?q=%D8%B1%D9%88%D9%85%D8%A7&src=tren",
+          "source_rank": 34,
+          "lang": "other",
+          "_bucket": 2,
+          "_idx": 33
+        },
+        {
+          "rank": 56,
+          "title": "الاهلي",
+          "metric": "188,000件のツイート",
+          "tag": "X全球趋势",
+          "url": "https://twitter.com/search?q=%D8%A7%D9%84%D8%A7%D9%87%D9%84%D9%8A&src=tren",
+          "source_rank": 36,
+          "lang": "other",
+          "_bucket": 2,
+          "_idx": 35
+        }
+      ]
+    }
+  ],
+  "methodology_notes": [
+    "采集轮次：R1 08:30（实际执行 2026-12-20 08:40 UTC+8），同日第 1 轮，归档/SLA 幂等覆盖。",
+    "L1 官方源 3 平台：抖音（iesdouyin 官方 API，active_time=2026-12-20 08:37:26 快照 50 条）、知乎（api.zhihu.com 官方热榜 30 条全量）、今日头条（hot-event/hot-board 官方 50 条满额），status=ok。",
+    "L2 聚合源 6 平台：微博/B站/百度/快手/腾讯新闻走 whatshot.top 实时榜提取器（whatshot_extract.py），X 固定 Twittrend 全球榜（twittrend_world_extract.py，woeid=1，JST 09時01分 时段，UTC+8 早间抓取），status=partial。",
+    "降级路径：微博官方接口登录墙→whatshot（s.weibo.com 快照）；知乎 401 时→tophub；X 无官方公开榜→Twittrend 全球（不得改用日区等单一国家分区源）；快手/腾讯新闻无 L1 公开榜→whatshot L2。本轮 9 平台全部在场，无 L3 兜底。",
+    "快手与腾讯新闻各取满源站 50 条，逐条保留原始热度字面值（如 1165.7万/99.4万）与原文 URL；榜首等未显示热度条目如实写「未显示」，不做推测；名次与热度非单调不修正；禁止跨平台热度相加。",
+    "X 口径：全球榜原始名次记为 source_rank，lang 由构建层字符集判定；源页 50 条，无 51+ 占位档；热度保留「N,NNN件のツイート」原字面值。",
+    "B站 whatshot 源页 100 条，按契约取前 50。",
+    "月度人物：check_recheck(2026-12-20)=False（周日、非跨月首日、当月 2026-12 已重检），raw monthly_people.json 写 []，由构建层从 monthly_people_fetch.json 缓存（meta.target_date=2026-12）回填，本轮未重检、未改写缓存。",
+    "时间口径：全部快照时间以 Asia/Shanghai（UTC+8）标注；X 快照附加 JST 说明。",
+    "管道化说明（方案 B）：构建层从 data/raw/2026-12-20/ 标准输入组装，脚本不含任何词条字面量；异动雷达/平台 SLA/月度累计由历史快照计算。"
+  ],
+  "intelligence": {
+    "delta": {
+      "comparison_date": "2026-12-19",
+      "available": true,
+      "new_events": [
+        {
+          "title": "特朗普涉芯片与台言论，盛赞中美关系",
+          "category": "时政军事",
+          "platforms": [
+            "知乎",
+            "微博",
+            "快手",
+            "百度",
+            "今日头条"
+          ],
+          "rank": 1
+        },
+        {
+          "title": "日本新「安保三文件」与远程导弹六连射引爆防务争议",
+          "category": "时政军事",
+          "platforms": [
+            "今日头条",
+            "快手",
+            "腾讯新闻",
+            "百度"
+          ],
+          "rank": 2
+        },
+        {
+          "title": "斯诺克苏格兰赛吴宜泽 6:5 逆转希金斯晋级决赛，登顶抖音热榜",
+          "category": "体育",
+          "platforms": [
+            "抖音",
+            "今日头条",
+            "百度",
+            "快手"
+          ],
+          "rank": 3
+        },
+        {
+          "title": "章莹颖遇害 10 年，遗体未寻、男友未成家再引热议",
+          "category": "社会民生",
+          "platforms": [
+            "今日头条",
+            "微博",
+            "百度",
+            "快手"
+          ],
+          "rank": 4
+        },
+        {
+          "title": "「中国好声音」歌手伍佳丽病逝，年仅 40 岁",
+          "category": "文娱",
+          "platforms": [
+            "快手",
+            "今日头条",
+            "微博",
+            "抖音"
+          ],
+          "rank": 5
+        },
+        {
+          "title": "《复仇者联盟 5》口碑塌，上映首日遭退票、预测总票房砍半",
+          "category": "文娱",
+          "platforms": [
+            "知乎",
+            "B站",
+            "抖音"
+          ],
+          "rank": 7
+        },
+        {
+          "title": "羽毛球人机大战，石宇奇 2:1 逆转险胜机器人",
+          "category": "体育",
+          "platforms": [
+            "百度",
+            "腾讯新闻"
+          ],
+          "rank": 8
+        },
+        {
+          "title": "李斌穿妻子旗下服饰出席活动引争议",
+          "category": "财经",
+          "platforms": [
+            "今日头条"
+          ],
+          "rank": 9
+        },
+        {
+          "title": "郑智离任成都蓉城，降薪与数字谈不拢",
+          "category": "体育",
+          "platforms": [
+            "腾讯新闻"
+          ],
+          "rank": 10
+        },
+        {
+          "title": "多地鼓励「一周休 2.5 天」，4.5 天工作制扩散",
+          "category": "社会民生",
+          "platforms": [
+            "今日头条"
+          ],
+          "rank": 11
+        }
+      ],
+      "gone_events": [
+        {
+          "title": "2027 年考研今日开考，多平台热议",
+          "category": "社会民生",
+          "platforms": [
+            "抖音",
+            "快手",
+            "今日头条",
+            "知乎",
+            "百度"
+          ]
+        },
+        {
+          "title": "中央农村工作会议在京召开",
+          "category": "时政军事",
+          "platforms": [
+            "微博",
+            "腾讯新闻",
+            "今日头条"
+          ]
+        },
+        {
+          "title": "日本通过新版「安保三文件」，多平台聚焦其扩军动向",
+          "category": "时政军事",
+          "platforms": [
+            "腾讯新闻",
+            "今日头条",
+            "百度",
+            "快手",
+            "抖音"
+          ]
+        },
+        {
+          "title": "本轮雨雪冰冻天气收尾，多地天气转折",
+          "category": "社会民生",
+          "platforms": [
+            "百度",
+            "今日头条",
+            "快手",
+            "B站",
+            "抖音"
+          ]
+        },
+        {
+          "title": "特朗普涉芯片与台表态引热议",
+          "category": "时政军事",
+          "platforms": [
+            "抖音",
+            "今日头条",
+            "微博",
+            "快手"
+          ]
+        },
+        {
+          "title": "同曦董事长质疑 CBA 判罚，总经理回应冲突",
+          "category": "体育",
+          "platforms": [
+            "抖音",
+            "今日头条",
+            "百度"
+          ]
+        },
+        {
+          "title": "10 岁女孩偷拿 1.27 万元买手机，家长退费遭拒",
+          "category": "社会民生",
+          "platforms": [
+            "百度",
+            "微博",
+            "快手"
+          ]
+        },
+        {
+          "title": "《复仇者联盟 5》口碑滑坡，上映首日大量退票",
+          "category": "文娱",
+          "platforms": [
+            "知乎",
+            "B站",
+            "抖音"
+          ]
+        },
+        {
+          "title": "「好声音」学员伍佳丽离世，年仅 40 岁",
+          "category": "文娱",
+          "platforms": [
+            "百度",
+            "微博"
+          ]
+        },
+        {
+          "title": "章莹颖案：遗体搜寻与男友回应再引关注",
+          "category": "社会民生",
+          "platforms": [
+            "快手",
+            "微博"
+          ]
+        },
+        {
+          "title": "多地鼓励「一周休 2.5 天 / 4.5 天工作制」",
+          "category": "社会民生",
+          "platforms": [
+            "今日头条",
+            "快手",
+            "腾讯新闻"
+          ]
+        }
+      ],
+      "rank_moves": [
+        {
+          "title": "导演魏东去世，享年 58 岁",
+          "from": 10,
+          "to": 6,
+          "diff": 4
+        }
+      ],
+      "platform_new_entries": {
+        "微博": [
+          "10多只老虎组团上冰玩把冰踩塌了",
+          "22岁的张杰vs44岁的张杰",
+          "AG领域直播",
+          "ChatGPT看嘴型猜歌词我服了",
+          "PEL选手领域直播念ID被指低俗",
+          "中国以自身发展为世界提供新机遇",
+          "倒车10分钟被奔驰男求加微信",
+          "台舆论称特朗普提中国台湾并非口误",
+          "大奉打更人",
+          "小孩读书真的不需要管吗"
+        ],
+        "抖音": [
+          "10后最强小孩哥硬碰许涛",
+          "2026南宁马拉松开跑",
+          "吴宜泽6:5希金斯晋级决赛",
+          "周跃龙连赢四局逆转威尔逊",
+          "广州马拉松我来了",
+          "心诉观后感",
+          "抖音非遗年终大赏来了",
+          "杭州初雪西湖开启抗雪防冻模式",
+          "歌手伍佳丽病逝年仅40岁",
+          "水手服配高跟鞋穿搭"
+        ],
+        "知乎": [
+          "2026 年有哪些糟糕的游戏活动运营案例？它失败在哪？",
+          "Science 把 2026 年度科学突破授予「AI 改变数学」，对于这个结果你会意外吗？",
+          "中国移动设计院因围标串标被暂停全军采购资格，什么是围标串标？哪些信息值得关注？",
+          "和最好的朋友慢慢走散之后，你有没有想过主动联系他一次？",
+          "大家都是怎么度过自己的至暗时刻（灵魂暗夜）的？",
+          "如何看待比亚迪在英国硬刚捷豹路虎，正式起诉依法维护自身设计权益？",
+          "如何看待特朗普称「芯片是在中国生产的，准确说是中国台湾，我们讨论不把芯片卖给生产芯片的地方相当荒唐」？",
+          "如何看待足协主席宋凯说「做足球，稳定很重要」，并点名成都蓉城「董事长三年换了仨，总经理换了俩」？",
+          "如何评价《现在就出发4》最后一期金晨回归？",
+          "尊界V800刹车支架断裂，给汽车研发中「沿用件」的使用和验证带来什么启示？"
+        ],
+        "B站": [
+          "2026年的3D打印，进化成什么样了？",
+          "50岁，资助50个孩子",
+          "“这回忆的漩涡 快要吞没我.”|《海屿你（凑企鹅版）》1.02x",
+          "【绯红回响1-29集】时长近2小时！一次性看过瘾！女特工持枪修仙！ 【up动画】",
+          "伪人能不能上电梯得看我心情",
+          "博主举报货车闯红灯、遮号牌，被交警质问“你以为你这样很正义吗”，当地回应：已对货车处罚并记分，将依纪依规对当事民警进行问责（编辑：卓光）",
+          "国民舅舅想和我一起评车，这能行吗？",
+          "挑战在老君山和最强女挑山工抗30箱泡面"
+        ],
+        "百度": [
+          "CBA：同曦董事长停赛10场罚款10万",
+          "“国羽一哥”石宇奇2比1击败机器人",
+          "“泽连斯基最忌惮的那个人杀回来了”",
+          "《沙丘3》发行商道歉",
+          "中央巡查组反馈情况 山西省省长表态",
+          "冬季孩子咳不停 先别急着喂头孢",
+          "刘思慕第一次参加漫威晚宴没人理",
+          "史泰龙称成名后母亲希望他立即死去",
+          "吴宜泽晋级苏格兰赛决赛",
+          "在国产大飞机上也能实时冲浪"
+        ],
+        "今日头条": [
+          "10岁女孩偷拿12700元买苹果手机",
+          "《沙丘3》中国发行商道歉",
+          "中国好声音女歌手伍佳丽病逝 年仅40岁",
+          "为什么刘德华始终在香港娱乐圈中心",
+          "主力资金集中抢筹“易中天”",
+          "二手车市场彻底崩盘了吗",
+          "人民日报：心疼骑手不点外卖有错吗",
+          "俄方回应英首相拒邀普京参加明年G20",
+          "十人巴萨3-0完胜皇家社会",
+          "吴宜泽晋级苏格兰赛决赛"
+        ],
+        "快手": [
+          "3000公里飞回东北过年",
+          "AI视频让82岁老人倒着活完一生",
+          "剑桥校长被控存在不正当师生关系",
+          "加沙15岁女孩遭以军空袭遇难",
+          "印尼13岁男孩踢球遭雷击",
+          "史上最冷广马开跑选手喊不冷",
+          "合肥一考生跑错考场交警紧急护送",
+          "吴宜泽6比5希金斯进决赛",
+          "周杰伦给别人写歌两百多首",
+          "国防科大宣讲团走进边防哨所"
+        ],
+        "腾讯新闻": [
+          "2026年人民军队年终盘点 海陆空高光时刻全回顾",
+          "2027年“三农”工作怎么干 中央农村工作会议划出重点",
+          "AI投资进入下半场，2027半导体产业何去何从？",
+          "“三农”发展新图景｜产业向“新”富农家",
+          "“比黄金增值”，杭州大学生4900多元买的笔记本，用了两年还能原价出",
+          "一组数据感受中国经济稳健前行的底气",
+          "中国公民尽快撤离或转移！我使馆重要提醒",
+          "中央安全生产考核巡查组进驻被挡在门外，企业通知“临时放假”，巡查结束当天复工",
+          "习近平主席出席二十国集团领导人迈阿密峰会纪实",
+          "二手存储产品价格普遍回落，服务器内存最高跌五成"
+        ],
+        "X": [
+          "#BallandoConLeStelle",
+          "#BamBamxBANGSAEN21",
+          "#CacaceBall",
+          "#StarAcademy",
+          "#deprem",
+          "Adeyemi",
+          "Arch Manning",
+          "Belgrano",
+          "Big Ten",
+          "Boise State"
+        ]
+      },
+      "summary": "较昨日新增 10 条事件、11 条退出、1 条位次变动；平台新增词条合计 88 条。"
+    },
+    "sla": {
+      "window_start": "2026-11-21",
+      "window_end": "2026-12-20",
+      "platforms": [
+        {
+          "platform": "微博",
+          "days_observed": 21,
+          "counts": {
+            "ok": 0,
+            "partial": 21,
+            "unavailable": 0
+          },
+          "availability_rate": 0.0,
+          "tier": "L2"
+        },
+        {
+          "platform": "抖音",
+          "days_observed": 21,
+          "counts": {
+            "ok": 19,
+            "partial": 1,
+            "unavailable": 1
+          },
+          "availability_rate": 0.905,
+          "tier": "L1"
+        },
+        {
+          "platform": "知乎",
+          "days_observed": 21,
+          "counts": {
+            "ok": 16,
+            "partial": 5,
+            "unavailable": 0
+          },
+          "availability_rate": 0.762,
+          "tier": "L1"
+        },
+        {
+          "platform": "B站",
+          "days_observed": 21,
+          "counts": {
+            "ok": 2,
+            "partial": 18,
+            "unavailable": 1
+          },
+          "availability_rate": 0.095,
+          "tier": "L2"
+        },
+        {
+          "platform": "百度",
+          "days_observed": 21,
+          "counts": {
+            "ok": 1,
+            "partial": 16,
+            "unavailable": 4
+          },
+          "availability_rate": 0.048,
+          "tier": "L2"
+        },
+        {
+          "platform": "今日头条",
+          "days_observed": 21,
+          "counts": {
+            "ok": 17,
+            "partial": 3,
+            "unavailable": 1
+          },
+          "availability_rate": 0.81,
+          "tier": "L1"
+        },
+        {
+          "platform": "快手",
+          "days_observed": 21,
+          "counts": {
+            "ok": 0,
+            "partial": 21,
+            "unavailable": 0
+          },
+          "availability_rate": 0.0,
+          "tier": "L2"
+        },
+        {
+          "platform": "腾讯新闻",
+          "days_observed": 21,
+          "counts": {
+            "ok": 0,
+            "partial": 21,
+            "unavailable": 0
+          },
+          "availability_rate": 0.0,
+          "tier": "L2"
+        },
+        {
+          "platform": "X",
+          "days_observed": 21,
+          "counts": {
+            "ok": 0,
+            "partial": 21,
+            "unavailable": 0
+          },
+          "availability_rate": 0.0,
+          "tier": "L2"
+        }
+      ]
+    },
+    "monthly_cumulative": {
+      "month": "2026-12",
+      "scope": "all_history",
+      "snapshot_days": 21,
+      "method": "按全部历史每日快照中 daily_people_top10 的真实在榜天数统计（跨月持久累计，天数降序、最佳位次升序）；与检索式月度榜并列，不覆盖、不换算热度",
+      "items": [
+        {
+          "rank": 1,
+          "name": "特朗普",
+          "days_on_board": 13,
+          "best_rank": 1,
+          "platforms": [
+            "今日头条",
+            "微博",
+            "快手",
+            "抖音",
+            "百度",
+            "知乎",
+            "腾讯新闻"
+          ],
+          "dates": [
+            "2026-11-30",
+            "2026-12-04",
+            "2026-12-06",
+            "2026-12-08",
+            "2026-12-11",
+            "2026-12-12",
+            "2026-12-13",
+            "2026-12-14",
+            "2026-12-15",
+            "2026-12-16",
+            "2026-12-17",
+            "2026-12-18",
+            "2026-12-20"
+          ]
+        },
+        {
+          "rank": 2,
+          "name": "王楚钦",
+          "days_on_board": 7,
+          "best_rank": 1,
+          "platforms": [
+            "今日头条",
+            "微博",
+            "快手",
+            "抖音",
+            "百度",
+            "腾讯新闻"
+          ],
+          "dates": [
+            "2026-12-01",
+            "2026-12-06",
+            "2026-12-07",
+            "2026-12-09",
+            "2026-12-11",
+            "2026-12-12",
+            "2026-12-13"
+          ]
+        },
+        {
+          "rank": 3,
+          "name": "高市早苗",
+          "days_on_board": 6,
+          "best_rank": 2,
+          "platforms": [
+            "今日头条",
+            "快手",
+            "百度",
+            "知乎"
+          ],
+          "dates": [
+            "2026-12-01",
+            "2026-12-10",
+            "2026-12-14",
+            "2026-12-15",
+            "2026-12-16",
+            "2026-12-17"
+          ]
+        },
+        {
+          "rank": 4,
+          "name": "吴宜泽",
+          "days_on_board": 5,
+          "best_rank": 1,
+          "platforms": [
+            "今日头条",
+            "快手",
+            "抖音",
+            "百度",
+            "腾讯新闻"
+          ],
+          "dates": [
+            "2026-12-05",
+            "2026-12-06",
+            "2026-12-07",
+            "2026-12-18",
+            "2026-12-20"
+          ]
+        },
+        {
+          "rank": 5,
+          "name": "孙颖莎",
+          "days_on_board": 5,
+          "best_rank": 1,
+          "platforms": [
+            "今日头条",
+            "微博",
+            "快手",
+            "抖音",
+            "百度",
+            "知乎",
+            "腾讯新闻"
+          ],
+          "dates": [
+            "2026-12-09",
+            "2026-12-12",
+            "2026-12-13",
+            "2026-12-14",
+            "2026-12-16"
+          ]
+        },
+        {
+          "rank": 6,
+          "name": "习近平",
+          "days_on_board": 4,
+          "best_rank": 1,
+          "platforms": [
+            "微博",
+            "快手",
+            "抖音",
+            "百度",
+            "腾讯新闻"
+          ],
+          "dates": [
+            "2026-12-03",
+            "2026-12-11",
+            "2026-12-15",
+            "2026-12-16"
+          ]
+        },
+        {
+          "rank": 7,
+          "name": "马斯克",
+          "days_on_board": 4,
+          "best_rank": 4,
+          "platforms": [
+            "今日头条",
+            "微博",
+            "百度",
+            "腾讯新闻"
+          ],
+          "dates": [
+            "2026-12-04",
+            "2026-12-12",
+            "2026-12-15",
+            "2026-12-16"
+          ]
+        },
+        {
+          "rank": 8,
+          "name": "金正恩",
+          "days_on_board": 3,
+          "best_rank": 1,
+          "platforms": [
+            "今日头条",
+            "微博",
+            "快手",
+            "抖音",
+            "百度",
+            "知乎",
+            "腾讯新闻"
+          ],
+          "dates": [
+            "2026-11-30",
+            "2026-12-01",
+            "2026-12-03"
+          ]
+        },
+        {
+          "rank": 9,
+          "name": "梁杰财",
+          "days_on_board": 3,
+          "best_rank": 1,
+          "platforms": [
+            "今日头条",
+            "微博",
+            "快手",
+            "抖音",
+            "百度",
+            "知乎"
+          ],
+          "dates": [
+            "2026-12-08",
+            "2026-12-09",
+            "2026-12-10"
+          ]
+        },
+        {
+          "rank": 10,
+          "name": "刘德华",
+          "days_on_board": 3,
+          "best_rank": 2,
+          "platforms": [
+            "今日头条",
+            "快手",
+            "抖音"
+          ],
+          "dates": [
+            "2026-12-03",
+            "2026-12-19",
+            "2026-12-20"
+          ]
+        }
+      ]
+    },
+    "history_index": {
+      "2026-11-30": {
+        "headline": "神23返回3航天员着陆；金正恩访华登抖音榜首；男篮加时负黎巴嫩官方致歉，多平台刷屏",
+        "cross_platform_highlights": [
+          {
+            "title_or_person": "神舟二十三号返回，3 名航天员着陆",
+            "category": "科技AI",
+            "rank": 1
+          },
+          {
+            "title_or_person": "金正恩将访华",
+            "category": "时政军事",
+            "rank": 2
+          },
+          {
+            "title_or_person": "中国男篮加时 100:101 不敌黎巴嫩，官方向球迷致歉",
+            "category": "体育",
+            "rank": 3
+          },
+          {
+            "title_or_person": "勇士主场战胜快船，快船 7 连败",
+            "category": "体育",
+            "rank": 4
+          },
+          {
+            "title_or_person": "巴基斯坦航天员顺利出舱",
+            "category": "科技AI",
+            "rank": 5
+          },
+          {
+            "title_or_person": "今晚国内油价下调 / 新一轮调整或上涨",
+            "category": "财经",
+            "rank": 6
+          },
+          {
+            "title_or_person": "34 米人行横道绿灯仅 12 秒致残疾人过街身亡",
+            "category": "社会民生",
+            "rank": 7
+          },
+          {
+            "title_or_person": "阿斯麦 CEO 提议对华出售老一代设备",
+            "category": "科技AI",
+            "rank": 8
+          },
+          {
+            "title_or_person": "张朝阳：庆幸搜狐没做大模型",
+            "category": "科技AI",
+            "rank": 9
+          },
+          {
+            "title_or_person": "特朗普回应泽连斯基重大妥协",
+            "category": "时政军事",
+            "rank": 10
+          },
+          {
+            "title_or_person": "马斯克、黄仁勋等被曝利用漏洞避税",
+            "category": "财经",
+            "rank": 11
+          },
+          {
+            "title_or_person": "向鹏、黄友政确认加盟德甲联赛",
+            "category": "体育",
+            "rank": 12
+          },
+          {
+            "title_or_person": "阿森纳 2:2 曼城",
+            "category": "体育",
+            "rank": 13
+          },
+          {
+            "title_or_person": "X（推特）全球时点趋势：Browns / Raiders / Chivas",
+            "category": "体育",
+            "rank": 14
+          },
+          {
+            "title_or_person": "A股继续爆发大涨 / 央行 26 年来首次大修存贷款利率",
+            "category": "财经",
+            "rank": 15
+          }
+        ],
+        "platform_status": {
+          "微博": "partial",
+          "抖音": "partial",
+          "知乎": "partial",
+          "B站": "partial",
+          "百度": "ok",
+          "今日头条": "ok",
+          "快手": "partial",
+          "腾讯新闻": "partial",
+          "X": "partial"
+        }
+      },
+      "2026-12-01": {
+        "headline": "金正恩启程访华登头条/百度/快手榜首；火箭110:105胜湖人；小米YU7GT官宣涨价多平台刷屏",
+        "cross_platform_highlights": [
+          {
+            "title_or_person": "金正恩启程访问中国",
+            "category": "时政军事",
+            "rank": 1
+          },
+          {
+            "title_or_person": "火箭110:105战胜湖人",
+            "category": "体育",
+            "rank": 2
+          },
+          {
+            "title_or_person": "小米YU7GT官宣将涨价",
+            "category": "财经",
+            "rank": 3
+          },
+          {
+            "title_or_person": "神舟二十三号返回·航天70周年",
+            "category": "科技AI",
+            "rank": 4
+          },
+          {
+            "title_or_person": "中国留学生将日本女子推下站台撞死",
+            "category": "社会民生",
+            "rank": 5
+          },
+          {
+            "title_or_person": "官方通报12名师范生被口头解聘",
+            "category": "社会民生",
+            "rank": 6
+          },
+          {
+            "title_or_person": "丁俊晖6-5逆转卡特晋级16强",
+            "category": "体育",
+            "rank": 7
+          },
+          {
+            "title_or_person": "王耀庆已离婚",
+            "category": "文娱",
+            "rank": 8
+          },
+          {
+            "title_or_person": "汪海林谈影视市场·黄渤接不到戏",
+            "category": "文娱",
+            "rank": 9
+          },
+          {
+            "title_or_person": "A股午评：创业板指半日跌超2%",
+            "category": "财经",
+            "rank": 10
+          },
+          {
+            "title_or_person": "王楚钦3:0战胜关文皓",
+            "category": "体育",
+            "rank": 11
+          },
+          {
+            "title_or_person": "孩子出生没生殖器医院判赔11万",
+            "category": "社会民生",
+            "rank": 12
+          },
+          {
+            "title_or_person": "60岁以上老年人艾滋感染率攀升",
+            "category": "社会民生",
+            "rank": 13
+          },
+          {
+            "title_or_person": "高市早苗花天价搞妆造挨批",
+            "category": "时政军事",
+            "rank": 14
+          },
+          {
+            "title_or_person": "12月起新规将影响你我生活",
+            "category": "财经",
+            "rank": 15
+          }
+        ],
+        "platform_status": {
+          "微博": "partial",
+          "抖音": "ok",
+          "知乎": "partial",
+          "B站": "partial",
+          "百度": "partial",
+          "今日头条": "ok",
+          "快手": "partial",
+          "腾讯新闻": "partial",
+          "X": "partial"
+        }
+      },
+      "2026-12-02": {
+        "headline": "U17国少2:4塞尔维亚登抖音榜首；巴菲特去世引关注；中餐申遗成功获热议",
+        "cross_platform_highlights": [
+          {
+            "title_or_person": "U17世界杯国少2:4塞尔维亚",
+            "category": "体育",
+            "rank": 1
+          },
+          {
+            "title_or_person": "让世界见识到中餐的厉害",
+            "category": "社会民生",
+            "rank": 2
+          },
+          {
+            "title_or_person": "股神巴菲特去世",
+            "category": "财经",
+            "rank": 3
+          }
+        ],
+        "platform_status": {
+          "抖音": "ok",
+          "B站": "ok",
+          "今日头条": "ok",
+          "百度": "unavailable",
+          "微博": "partial",
+          "知乎": "partial",
+          "快手": "partial",
+          "腾讯新闻": "partial",
+          "X": "partial"
+        }
+      },
+      "2026-12-03": {
+        "headline": "12月3日：外交高峰、产业变革与学术争议",
+        "cross_platform_highlights": [
+          {
+            "title_or_person": "习近平与金正恩茶叙",
+            "category": "时政军事",
+            "rank": 1
+          },
+          {
+            "title_or_person": "华为员工工资调整",
+            "category": "财经",
+            "rank": 2
+          },
+          {
+            "title_or_person": "特种化工集团成立",
+            "category": "财经",
+            "rank": 3
+          },
+          {
+            "title_or_person": "颜宁论文质疑",
+            "category": "科技AI",
+            "rank": 4
+          },
+          {
+            "title_or_person": "U17世界杯国少失利",
+            "category": "体育",
+            "rank": 5
+          }
+        ],
+        "platform_status": {
+          "快手": "partial",
+          "腾讯新闻": "partial",
+          "微博": "partial",
+          "知乎": "partial",
+          "X": "partial",
+          "抖音": "unavailable",
+          "B站": "unavailable",
+          "百度": "unavailable",
+          "今日头条": "unavailable"
+        }
+      },
+      "2026-12-04": {
+        "headline": "12月4日：黄仁勋听证会风波、蔡天凤案宣判与A股「黑色星期五」主导当日热点",
+        "cross_platform_highlights": [
+          {
+            "title_or_person": "黄仁勋听证会",
+            "category": "科技AI",
+            "rank": 1
+          },
+          {
+            "title_or_person": "蔡天凤案宣判",
+            "category": "社会民生",
+            "rank": 2
+          },
+          {
+            "title_or_person": "俄罗斯核中心事故",
+            "category": "时政军事",
+            "rank": 3
+          },
+          {
+            "title_or_person": "A股黑色星期五",
+            "category": "财经",
+            "rank": 4
+          },
+          {
+            "title_or_person": "歼-35A真机亮相",
+            "category": "时政军事",
+            "rank": 5
+          },
+          {
+            "title_or_person": "DeepSeek周调用量破纪录",
+            "category": "科技AI",
+            "rank": 6
+          },
+          {
+            "title_or_person": "老板7000块挖李佳琦",
+            "category": "文娱",
+            "rank": 7
+          },
+          {
+            "title_or_person": "马斯克要烧毁1000颗星链卫星",
+            "category": "科技AI",
+            "rank": 8
+          },
+          {
+            "title_or_person": "美国拟永久禁止中国汽车入境",
+            "category": "财经",
+            "rank": 9
+          },
+          {
+            "title_or_person": "张展硕破400米混合泳世界纪录",
+            "category": "体育",
+            "rank": 10
+          }
+        ],
+        "platform_status": {
+          "快手": "partial",
+          "腾讯新闻": "partial",
+          "微博": "partial",
+          "知乎": "partial",
+          "X": "partial",
+          "抖音": "ok",
+          "B站": "ok",
+          "今日头条": "partial",
+          "百度": "unavailable"
+        }
+      },
+      "2026-12-05": {
+        "headline": "12月5日：福建沈海高速隧道火灾26死司机被控制、老鹰逆转76人老詹空砍28分、055大驱183舰亮相航展",
+        "cross_platform_highlights": [
+          {
+            "title_or_person": "福建沈海高速隧道火灾致26死",
+            "category": "社会民生",
+            "rank": 1
+          },
+          {
+            "title_or_person": "NBA杯：老鹰107:98逆转76人，老詹空砍28分",
+            "category": "体育",
+            "rank": 2
+          },
+          {
+            "title_or_person": "斯诺克英锦赛：吴宜泽6:2墨菲晋级四强",
+            "category": "体育",
+            "rank": 3
+          },
+          {
+            "title_or_person": "055万吨大驱183舰亮相珠海航展",
+            "category": "时政军事",
+            "rank": 4
+          },
+          {
+            "title_or_person": "俄罗斯核中心严重意外致5人死亡",
+            "category": "时政军事",
+            "rank": 5
+          },
+          {
+            "title_or_person": "小林制药保健品致死数百人",
+            "category": "社会民生",
+            "rank": 6
+          },
+          {
+            "title_or_person": "腾讯致歉员工，取消外部模型额度限制",
+            "category": "科技AI",
+            "rank": 7
+          },
+          {
+            "title_or_person": "特斯拉FSD辅助驾驶开放中国大陆",
+            "category": "科技AI",
+            "rank": 8
+          },
+          {
+            "title_or_person": "黄仁勋美参议院听证会争议言论",
+            "category": "科技AI",
+            "rank": 9
+          },
+          {
+            "title_or_person": "C罗988球，距1000球仅12球",
+            "category": "体育",
+            "rank": 10
+          }
+        ],
+        "platform_status": {
+          "微博": "partial",
+          "抖音": "ok",
+          "知乎": "ok",
+          "B站": "partial",
+          "百度": "unavailable",
+          "今日头条": "partial",
+          "快手": "partial",
+          "腾讯新闻": "partial",
+          "X": "partial"
+        }
+      },
+      "2026-12-06": {
+        "headline": "12月6日22:30睡前终版：国乒混团世界杯四连冠8:1力克日本、北京今冬最强降雪、MH370搜寻重启",
+        "cross_platform_highlights": [
+          {
+            "title_or_person": "国乒混团世界杯四连冠8-1力克日本",
+            "category": "体育",
+            "rank": 1
+          },
+          {
+            "title_or_person": "北京今冬最强降雪",
+            "category": "社会民生",
+            "rank": 2
+          },
+          {
+            "title_or_person": "马航MH370失联12年后重启搜寻",
+            "category": "社会民生",
+            "rank": 3
+          },
+          {
+            "title_or_person": "纽约华人厨师梁杰才遇害事件",
+            "category": "社会民生",
+            "rank": 4
+          },
+          {
+            "title_or_person": "珠海航展密集亮相",
+            "category": "时政军事",
+            "rank": 5
+          },
+          {
+            "title_or_person": "浪琴向赵丽颖道歉事件",
+            "category": "文娱",
+            "rank": 6
+          },
+          {
+            "title_or_person": "上海海港夺队史第2座足协杯冠军",
+            "category": "体育",
+            "rank": 7
+          },
+          {
+            "title_or_person": "美航逼华人女子降舱争议",
+            "category": "社会民生",
+            "rank": 8
+          }
+        ],
+        "platform_status": {
+          "微博": "partial",
+          "抖音": "ok",
+          "知乎": "ok",
+          "B站": "partial",
+          "百度": "partial",
+          "今日头条": "partial",
+          "快手": "partial",
+          "腾讯新闻": "partial",
+          "X": "partial"
+        }
+      },
+      "2026-12-07": {
+        "headline": "12月7日午后快报：纽约华人厨师遇袭身亡+北京今冬降雪+珠海航展开幕领衔，国乒四连冠与内塔尼亚胡下台刷屏",
+        "cross_platform_highlights": [
+          {
+            "title_or_person": "纽约华人厨师遭围殴身亡案发酵，数千人集会悼念",
+            "category": "社会民生",
+            "rank": 1
+          },
+          {
+            "title_or_person": "第十六届中国航展珠海开幕，多款国产新装备首秀",
+            "category": "时政军事",
+            "rank": 2
+          },
+          {
+            "title_or_person": "今日大雪：北京今冬大范围降雪，全国多地冰雪话题刷屏",
+            "category": "社会民生",
+            "rank": 3
+          },
+          {
+            "title_or_person": "江西萍乡一烟花爆竹厂发生爆炸，2 人受伤",
+            "category": "社会民生",
+            "rank": 4
+          },
+          {
+            "title_or_person": "国乒混团世界杯四连冠，王楚钦 2:1 张本智和",
+            "category": "体育",
+            "rank": 5
+          },
+          {
+            "title_or_person": "内塔尼亚胡即将下台，以色列新政府完成组阁",
+            "category": "时政军事",
+            "rank": 6
+          },
+          {
+            "title_or_person": "上海男篮裁掉前 NBA 榜眼拉塞尔",
+            "category": "体育",
+            "rank": 7
+          },
+          {
+            "title_or_person": "赵丽颖相关话题刷屏：试岗经纪人加问题、当年被问暖还是羊绒暖",
+            "category": "文娱",
+            "rank": 8
+          }
+        ],
+        "platform_status": {
+          "微博": "partial",
+          "抖音": "ok",
+          "知乎": "ok",
+          "B站": "partial",
+          "百度": "partial",
+          "今日头条": "ok",
+          "快手": "partial",
+          "腾讯新闻": "partial",
+          "X": "partial"
+        }
+      },
+      "2026-12-08": {
+        "headline": "12月8日22时终版：梁杰财案发酵、甲亢哥杭州行、第十六届航展刷屏、政治局定调2027经济与稳市机制",
+        "cross_platform_highlights": [
+          {
+            "title_or_person": "纽约华人厨师梁杰财遇袭身亡案持续发酵，特朗普回应「凶手是禽兽」",
+            "category": "社会民生",
+            "rank": 1
+          },
+          {
+            "title_or_person": "第十六届中国航展在珠海举行，歼-35A、美空军准将、无人机产能刷屏",
+            "category": "时政军事",
+            "rank": 2
+          },
+          {
+            "title_or_person": "甲亢哥（IShowSpeed）杭州行刷屏：对唱中文情歌、许昕互动、看中医",
+            "category": "文娱",
+            "rank": 3
+          },
+          {
+            "title_or_person": "政治局定调2027经济工作，「完善资本市场稳市机制」",
+            "category": "财经",
+            "rank": 4
+          },
+          {
+            "title_or_person": "机票跌成「地板价」，多航线加机建燃油都比高铁便宜",
+            "category": "财经",
+            "rank": 5
+          },
+          {
+            "title_or_person": "苹果糖成新晋热门甜品，抖音/头条/百度三榜",
+            "category": "社会民生",
+            "rank": 6
+          },
+          {
+            "title_or_person": "小罗伯特·唐尼《复联5》首映礼故意忽视华裔演员刘思慕",
+            "category": "文娱",
+            "rank": 7
+          },
+          {
+            "title_or_person": "多家车企智驾开启收费（华为买断3.6万/月租499）",
+            "category": "科技AI",
+            "rank": 8
+          }
+        ],
+        "platform_status": {
+          "微博": "partial",
+          "抖音": "ok",
+          "知乎": "ok",
+          "B站": "partial",
+          "百度": "partial",
+          "今日头条": "ok",
+          "快手": "partial",
+          "腾讯新闻": "partial",
+          "X": "partial"
+        }
+      },
+      "2026-12-09": {
+        "headline": "顺丰货到付款回应登百度榜首，华人遇害、中纪委打虎与WTT赛事多平台刷屏",
+        "cross_platform_highlights": [
+          {
+            "title_or_person": "顺丰回应“货到付款”事件",
+            "category": "财经",
+            "rank": 1
+          },
+          {
+            "title_or_person": "上海74岁富豪在家门口遇害",
+            "category": "社会民生",
+            "rank": 2
+          },
+          {
+            "title_or_person": "WTT香港总决赛今日开赛",
+            "category": "体育",
+            "rank": 3
+          },
+          {
+            "title_or_person": "腾讯音乐被曝流失6400万月活",
+            "category": "财经",
+            "rank": 4
+          },
+          {
+            "title_or_person": "纽约华人女工遇害案",
+            "category": "社会民生",
+            "rank": 5
+          },
+          {
+            "title_or_person": "中纪委连打三“虎”",
+            "category": "时政军事",
+            "rank": 6
+          },
+          {
+            "title_or_person": "22亿巨贪杨有林被执行死刑",
+            "category": "时政军事",
+            "rank": 7
+          },
+          {
+            "title_or_person": "《流浪地球3》「蚂蚁」片段定档春节",
+            "category": "文娱",
+            "rank": 8
+          },
+          {
+            "title_or_person": "第十六届中国航展相关话题",
+            "category": "时政军事",
+            "rank": 9
+          },
+          {
+            "title_or_person": "女子购2大1小自助餐被告知限0.6米以下儿童",
+            "category": "社会民生",
+            "rank": 10
+          }
+        ],
+        "platform_status": {
+          "微博": "partial",
+          "抖音": "ok",
+          "知乎": "ok",
+          "B站": "partial",
+          "百度": "partial",
+          "今日头条": "ok",
+          "快手": "partial",
+          "腾讯新闻": "partial",
+          "X": "partial"
+        }
+      },
+      "2026-12-10": {
+        "headline": "梁杰财遇害案多平台刷屏与珠海航展收官成15:00主线，顺丰道歉停职、许润三逝世、A股大爆发紧随其后",
+        "cross_platform_highlights": [
+          {
+            "title_or_person": "梁杰财遇害案（纽约华人女工身中77刀）",
+            "category": "社会民生",
+            "rank": 1
+          },
+          {
+            "title_or_person": "第十六届中国航展（珠海航展）",
+            "category": "时政军事",
+            "rank": 2
+          },
+          {
+            "title_or_person": "顺丰回应货到付款事件",
+            "category": "财经",
+            "rank": 3
+          },
+          {
+            "title_or_person": "国医大师许润三逝世，享年100岁",
+            "category": "社会民生",
+            "rank": 4
+          },
+          {
+            "title_or_person": "美联储加息后A股大爆发",
+            "category": "财经",
+            "rank": 5
+          }
+        ],
+        "platform_status": {
+          "微博": "partial",
+          "抖音": "ok",
+          "知乎": "ok",
+          "B站": "partial",
+          "百度": "partial",
+          "今日头条": "ok",
+          "快手": "partial",
+          "腾讯新闻": "partial",
+          "X": "partial"
+        }
+      },
+      "2026-12-11": {
+        "headline": "G20峰会/特朗普谈中方出席成头条主线，梁杰财案嫌犯传话出庭、王楚钦晋级八强、杨利伟谈登月刷屏",
+        "cross_platform_highlights": [
+          {
+            "title_or_person": "G20峰会 / 特朗普谈中方出席",
+            "category": "时政军事",
+            "rank": 1
+          },
+          {
+            "title_or_person": "梁杰财案13岁嫌犯",
+            "category": "社会民生",
+            "rank": 2
+          },
+          {
+            "title_or_person": "王楚钦 4比1 A勒布伦 晋级男单八强",
+            "category": "体育",
+            "rank": 3
+          },
+          {
+            "title_or_person": "高铁门夹住女子遭拖行",
+            "category": "社会民生",
+            "rank": 4
+          },
+          {
+            "title_or_person": "杨利伟：2030年前中国人上月球",
+            "category": "科技AI",
+            "rank": 5
+          }
+        ],
+        "platform_status": {
+          "微博": "partial",
+          "抖音": "ok",
+          "知乎": "ok",
+          "B站": "partial",
+          "百度": "partial",
+          "今日头条": "ok",
+          "快手": "partial",
+          "腾讯新闻": "partial",
+          "X": "partial"
+        }
+      },
+      "2026-12-12": {
+        "headline": "塞尔维亚军工厂爆炸超千人受伤，「莎头」组合首夺WTT总决赛混双冠军，霍启山娜然大婚",
+        "cross_platform_highlights": [
+          {
+            "title_or_person": "塞尔维亚军工厂爆炸：超千人受伤、14 名中国公民留院治疗",
+            "category": "时政军事",
+            "rank": 1
+          },
+          {
+            "title_or_person": "「莎头」组合首夺 WTT 总决赛混双冠军",
+            "category": "体育",
+            "rank": 2
+          },
+          {
+            "title_or_person": "霍启山娜然大婚：郭晶晶朱玲玲李家超现身",
+            "category": "文娱",
+            "rank": 3
+          },
+          {
+            "title_or_person": "四六级考试日：作文翻译词条屠榜抖音 B 站双热榜",
+            "category": "社会民生",
+            "rank": 4
+          },
+          {
+            "title_or_person": "王嘉尔突发身体不适取消成都演唱会",
+            "category": "文娱",
+            "rank": 5
+          },
+          {
+            "title_or_person": "中央经济工作会议民生定调，G20 议程牵动舆论",
+            "category": "时政军事",
+            "rank": 6
+          },
+          {
+            "title_or_person": "人血白蛋白「增强免疫力」系谣言，官方辟谣",
+            "category": "社会民生",
+            "rank": 7
+          },
+          {
+            "title_or_person": "河南「棉花大雪」刷屏，长三角铁路部分列车停运",
+            "category": "社会民生",
+            "rank": 8
+          },
+          {
+            "title_or_person": "南京大屠杀遇难同胞公祭：日军档案与幸存者议题升温",
+            "category": "社会民生",
+            "rank": 9
+          },
+          {
+            "title_or_person": "央视曝光「康养水」骗局：一年 1500 元竟是自来水",
+            "category": "社会民生",
+            "rank": 10
+          },
+          {
+            "title_or_person": "华为营收有望首破万亿，多家大模型厂商与昇腾合作",
+            "category": "科技AI",
+            "rank": 11
+          },
+          {
+            "title_or_person": "电影《狂徒末路》伪造公章违规调警，公安部传媒中心严正声明",
+            "category": "社会民生",
+            "rank": 12
+          },
+          {
+            "title_or_person": "蔚来史上最好季报反遭股价暴跌",
+            "category": "财经",
+            "rank": 13
+          },
+          {
+            "title_or_person": "《GTA6》疑在国内全面禁播",
+            "category": "科技AI",
+            "rank": 14
+          },
+          {
+            "title_or_person": "X 全球趋势：Serbia 爆炸与 WWE Wrestlepalooza 同榜",
+            "category": "文娱",
+            "rank": 15
+          }
+        ],
+        "platform_status": {
+          "微博": "partial",
+          "抖音": "ok",
+          "知乎": "ok",
+          "B站": "partial",
+          "百度": "partial",
+          "今日头条": "ok",
+          "快手": "partial",
+          "腾讯新闻": "partial",
+          "X": "partial"
+        }
+      },
+      "2026-12-13": {
+        "headline": "G20峰会习近平赴美、国家公祭日全城铭记、孙颖莎夺WTT女单冠军",
+        "cross_platform_highlights": [
+          {
+            "title_or_person": "G20 峰会：习近平赴美，「中国方案」多平台刷屏",
+            "category": "时政军事",
+            "rank": 1
+          },
+          {
+            "title_or_person": "国家公祭日：南京大屠杀 89 周年全城铭记",
+            "category": "社会民生",
+            "rank": 2
+          },
+          {
+            "title_or_person": "WTT 孙颖莎 4-3 王艺迪夺女单冠军加冕六冠王",
+            "category": "体育",
+            "rank": 3
+          },
+          {
+            "title_or_person": "中央经济工作会议五个深意，2027 年国补定调",
+            "category": "财经",
+            "rank": 4
+          },
+          {
+            "title_or_person": "8 省区暴雪，湖北多地可临时停课",
+            "category": "社会民生",
+            "rank": 5
+          },
+          {
+            "title_or_person": "山东济宁邹城 3.3 级地震上热搜",
+            "category": "社会民生",
+            "rank": 6
+          },
+          {
+            "title_or_person": "第十六届中国航展闭幕，签约约 2980 亿元",
+            "category": "时政军事",
+            "rank": 7
+          },
+          {
+            "title_or_person": "王楚钦 3-4 雨果无缘决赛，邓亚萍评虽败犹荣",
+            "category": "体育",
+            "rank": 8
+          },
+          {
+            "title_or_person": "蔚来致歉比亚迪「漠河充电测试」误判",
+            "category": "财经",
+            "rank": 9
+          },
+          {
+            "title_or_person": "OpenAI 连发 12 篇重大数学猜想研究手稿",
+            "category": "科技AI",
+            "rank": 10
+          },
+          {
+            "title_or_person": "女生从 170 斤减到 100 斤登头条榜首",
+            "category": "社会民生",
+            "rank": 11
+          },
+          {
+            "title_or_person": "豪车集体大降价引热议",
+            "category": "财经",
+            "rank": 12
+          },
+          {
+            "title_or_person": "马尔代夫遭遇 150 年来首个气旋风暴",
+            "category": "时政军事",
+            "rank": 13
+          },
+          {
+            "title_or_person": "90 后靠 AI 宠物视频月入超 10 万",
+            "category": "科技AI",
+            "rank": 14
+          },
+          {
+            "title_or_person": "新版医保目录 1 月起执行「不再为价高药多付费」",
+            "category": "社会民生",
+            "rank": 15
+          }
+        ],
+        "platform_status": {
+          "微博": "partial",
+          "抖音": "ok",
+          "知乎": "ok",
+          "B站": "partial",
+          "百度": "partial",
+          "今日头条": "ok",
+          "快手": "partial",
+          "腾讯新闻": "partial",
+          "X": "partial"
+        }
+      },
+      "2026-12-14": {
+        "headline": "G20 迈阿密峰会中美元首年内四次会晤、甘肃会宁 5.8 级地震 61 人遇难、武汉 82 趟列车停运居榜首",
+        "cross_platform_highlights": [
+          {
+            "title_or_person": "G20 迈阿密峰会：中美元首年内第四次会晤",
+            "category": "时政军事",
+            "rank": 1
+          },
+          {
+            "title_or_person": "甘肃会宁 5.8 级地震：已致 61 人遇难",
+            "category": "社会民生",
+            "rank": 2
+          },
+          {
+            "title_or_person": "武汉 82 趟列车临时停运",
+            "category": "社会民生",
+            "rank": 3
+          },
+          {
+            "title_or_person": "3 年期、5 年期银行定期存款利率下调",
+            "category": "财经",
+            "rank": 4
+          },
+          {
+            "title_or_person": "孙颖莎获 WTT 港站女单冠军",
+            "category": "体育",
+            "rank": 5
+          },
+          {
+            "title_or_person": "水晶宫 2:1 击败曼联",
+            "category": "体育",
+            "rank": 6
+          },
+          {
+            "title_or_person": "GPT-6.3 上线：复原圆明园、Astra 实测热议",
+            "category": "科技AI",
+            "rank": 7
+          },
+          {
+            "title_or_person": "比亚迪获丰田零部件订单",
+            "category": "财经",
+            "rank": 8
+          },
+          {
+            "title_or_person": "贾跃亭宣布不再造车，转攻具身机器人",
+            "category": "财经",
+            "rank": 9
+          },
+          {
+            "title_or_person": "高市早苗抵美，现场冷清没红毯",
+            "category": "时政军事",
+            "rank": 10
+          },
+          {
+            "title_or_person": "西安小学 9 岁转校生遭家长群接龙驱逐",
+            "category": "社会民生",
+            "rank": 11
+          },
+          {
+            "title_or_person": "长城汽车获 41 亿补贴，股价大涨",
+            "category": "财经",
+            "rank": 12
+          },
+          {
+            "title_or_person": "郭晶晶现身霍启山婚礼，带女儿小跑避开镜头",
+            "category": "文娱",
+            "rank": 13
+          },
+          {
+            "title_or_person": "双子座流星雨今晚迎来极大",
+            "category": "科技AI",
+            "rank": 14
+          },
+          {
+            "title_or_person": "伊朗股市重返 100 万点关口，创历史新高",
+            "category": "财经",
+            "rank": 15
+          }
+        ],
+        "platform_status": {
+          "微博": "partial",
+          "抖音": "ok",
+          "知乎": "ok",
+          "B站": "partial",
+          "百度": "partial",
+          "今日头条": "ok",
+          "快手": "partial",
+          "腾讯新闻": "partial",
+          "X": "partial"
+        }
+      },
+      "2026-12-15": {
+        "headline": "G20迈阿密峰会习出席居首、甘肃会宁地震救援持续、暴雪冻雨最强时段",
+        "cross_platform_highlights": [
+          {
+            "title_or_person": "G20 迈阿密峰会：习近平出席第二阶段会议、把脉全球经济治理",
+            "category": "时政军事",
+            "rank": 1
+          },
+          {
+            "title_or_person": "甘肃会宁5.8级地震：救援与安置持续进行",
+            "category": "社会民生",
+            "rank": 2
+          },
+          {
+            "title_or_person": "暴雪、大暴雪、冻雨进入最强时段，多地高速管制",
+            "category": "社会民生",
+            "rank": 3
+          },
+          {
+            "title_or_person": "宇树科技：拟用35亿闲置资金进行理财",
+            "category": "财经",
+            "rank": 4
+          },
+          {
+            "title_or_person": "高市早苗迈阿密行程受关注：求见特朗普被拒、晚宴凹造型",
+            "category": "时政军事",
+            "rank": 5
+          },
+          {
+            "title_or_person": "稳楼市方向明确：中央财办努力稳住房地产市场",
+            "category": "财经",
+            "rank": 6
+          },
+          {
+            "title_or_person": "第十三个南京大屠杀死难者国家公祭日",
+            "category": "时政军事",
+            "rank": 7
+          },
+          {
+            "title_or_person": "穿羽绒服两层比穿多层更暖，冬装挑选受关注",
+            "category": "社会民生",
+            "rank": 8
+          },
+          {
+            "title_or_person": "中国科学家实现无人干预“太空养鱼”",
+            "category": "科技AI",
+            "rank": 9
+          },
+          {
+            "title_or_person": "AI 或让癌症3年内迎来突破，OpenAI 发布 Skydive",
+            "category": "科技AI",
+            "rank": 10
+          },
+          {
+            "title_or_person": "《原神》新角色预告集中发布",
+            "category": "文娱",
+            "rank": 11
+          },
+          {
+            "title_or_person": "金饰克价集体下跌",
+            "category": "财经",
+            "rank": 12
+          },
+          {
+            "title_or_person": "A股再度上演“大奇迹日”",
+            "category": "财经",
+            "rank": 13
+          },
+          {
+            "title_or_person": "香港将迎历年规模最大跨年烟花汇演",
+            "category": "社会民生",
+            "rank": 14
+          }
+        ],
+        "platform_status": {
+          "微博": "partial",
+          "抖音": "ok",
+          "知乎": "ok",
+          "B站": "partial",
+          "百度": "partial",
+          "今日头条": "ok",
+          "快手": "partial",
+          "腾讯新闻": "partial",
+          "X": "partial"
+        }
+      },
+      "2026-12-16": {
+        "headline": "G20 迈阿密峰会中美元首会晤居多平台榜首，甘肃会宁地震救援、黄河以南雨雪冰冻、哈尔滨冰雪大世界开园同热点发酵",
+        "cross_platform_highlights": [
+          {
+            "title_or_person": "G20 迈阿密峰会：中美元首第四次面对面会晤",
+            "category": "时政军事",
+            "rank": 1
+          },
+          {
+            "title_or_person": "甘肃会宁 5.8 级地震救援与捐赠潮",
+            "category": "社会民生",
+            "rank": 2
+          },
+          {
+            "title_or_person": "黄河以南大范围雨雪冰冻，武汉暴雪 65 年同期最大",
+            "category": "社会民生",
+            "rank": 3
+          },
+          {
+            "title_or_person": "哈尔滨冰雪大世界正式开园",
+            "category": "文娱",
+            "rank": 4
+          },
+          {
+            "title_or_person": "11 月国民经济成绩单公布",
+            "category": "财经",
+            "rank": 5
+          },
+          {
+            "title_or_person": "美欧英日央行或同月加息，史上首次",
+            "category": "财经",
+            "rank": 6
+          },
+          {
+            "title_or_person": "宇树科技拟用 35 亿闲置资金理财",
+            "category": "科技AI",
+            "rank": 7
+          },
+          {
+            "title_or_person": "GPT-6.3 / DeepSeek V4.1 大模型竞赛",
+            "category": "科技AI",
+            "rank": 8
+          },
+          {
+            "title_or_person": "《复仇者联盟5》上映口碑发酵",
+            "category": "文娱",
+            "rank": 9
+          },
+          {
+            "title_or_person": "特朗普：乌克兰永远不会加入北约",
+            "category": "时政军事",
+            "rank": 10
+          }
+        ],
+        "platform_status": {
+          "微博": "partial",
+          "抖音": "ok",
+          "知乎": "ok",
+          "B站": "partial",
+          "百度": "partial",
+          "今日头条": "ok",
+          "快手": "partial",
+          "腾讯新闻": "partial",
+          "X": "partial"
+        }
+      },
+      "2026-12-17": {
+        "headline": "G20 闭幕卢拉拒签宣言登顶抖音，哈尔滨猪肉事件被国务院挂牌督办，立春除夕春节连年成多平台民俗热题",
+        "cross_platform_highlights": [
+          {
+            "title_or_person": "G20 峰会闭幕，卢拉回应拒绝签署宣言；中美元首外交成果受关注",
+            "category": "时政军事",
+            "rank": 1
+          },
+          {
+            "title_or_person": "2027 年立春、除夕、春节连一块了",
+            "category": "社会民生",
+            "rank": 2
+          },
+          {
+            "title_or_person": "国务院对哈尔滨濒死猪肉事件挂牌督办",
+            "category": "社会民生",
+            "rank": 3
+          },
+          {
+            "title_or_person": "霍启刚接棒霍震霆任香港奥委会会长",
+            "category": "体育",
+            "rank": 4
+          },
+          {
+            "title_or_person": "劲牌 2027 年起全员每周 4.5 天、年涨薪 6000 元",
+            "category": "财经",
+            "rank": 5
+          },
+          {
+            "title_or_person": "菲律宾副总统莎拉被弹劾",
+            "category": "时政军事",
+            "rank": 6
+          },
+          {
+            "title_or_person": "欧盟因「成瘾性」对 TikTok 开出 19.1 亿欧元罚单",
+            "category": "科技AI",
+            "rank": 7
+          },
+          {
+            "title_or_person": "自称捐款 100 万实际捐 0.1 元男子被拘",
+            "category": "社会民生",
+            "rank": 8
+          },
+          {
+            "title_or_person": "网传「甘肃定西 5.8 级地震」不实",
+            "category": "社会民生",
+            "rank": 9
+          },
+          {
+            "title_or_person": "A 股再现奇葩炒作",
+            "category": "财经",
+            "rank": 10
+          },
+          {
+            "title_or_person": "初代网红大美宣布与高迪正式离婚",
+            "category": "文娱",
+            "rank": 11
+          },
+          {
+            "title_or_person": "高市早苗赴美遭冷遇，日美 35 分钟会谈无联合声明",
+            "category": "时政军事",
+            "rank": 12
+          },
+          {
+            "title_or_person": "C 罗打破尘封近 90 年头球纪录",
+            "category": "体育",
+            "rank": 13
+          },
+          {
+            "title_or_person": "我国团队刷新超导转变温度纪录",
+            "category": "科技AI",
+            "rank": 14
+          },
+          {
+            "title_or_person": "复仇者联盟 5 上映口碑发酵",
+            "category": "文娱",
+            "rank": 15
+          }
+        ],
+        "platform_status": {
+          "抖音": "ok",
+          "知乎": "ok",
+          "今日头条": "ok",
+          "微博": "partial",
+          "B站": "partial",
+          "百度": "partial",
+          "快手": "partial",
+          "腾讯新闻": "partial",
+          "X": "partial"
+        }
+      },
+      "2026-12-18": {
+        "headline": "今冬首个暴雪橙警登头条榜首，交大泼咖啡事件领微博热搜，「本质哥」求见梁文锋居知乎热榜第一",
+        "cross_platform_highlights": [
+          {
+            "title_or_person": "西南交大通报女生向服务员泼咖啡事件",
+            "category": "社会民生",
+            "rank": 1
+          },
+          {
+            "title_or_person": "今冬首个暴雪橙色预警，全国进入冷冻期",
+            "category": "社会民生",
+            "rank": 2
+          },
+          {
+            "title_or_person": "吴宜泽 4:0 张安达锁定斯诺克排名",
+            "category": "体育",
+            "rank": 3
+          },
+          {
+            "title_or_person": "00后交大「本质哥」全网求见梁文锋",
+            "category": "科技AI",
+            "rank": 4
+          },
+          {
+            "title_or_person": "特朗普否决《爱泼斯坦档案透明法案II》被国会推翻",
+            "category": "时政军事",
+            "rank": 5
+          },
+          {
+            "title_or_person": "海南自贸港发布「成绩单」",
+            "category": "时政军事",
+            "rank": 6
+          },
+          {
+            "title_or_person": "欧盟对 TikTok 开出 19.1 亿欧元罚单",
+            "category": "科技AI",
+            "rank": 7
+          },
+          {
+            "title_or_person": "元旦假期首日火车票开售",
+            "category": "社会民生",
+            "rank": 8
+          },
+          {
+            "title_or_person": "「明天考研」，教育部提醒诚信考试",
+            "category": "社会民生",
+            "rank": 9
+          },
+          {
+            "title_or_person": "贝森特称未来或向中国出售更先进芯片，英伟达涨近 12%",
+            "category": "科技AI",
+            "rank": 10
+          },
+          {
+            "title_or_person": "「复联5」上映：超 100 万人退票、票房预测下修 10 亿",
+            "category": "文娱",
+            "rank": 11
+          },
+          {
+            "title_or_person": "编造涉地震谣言，多人被处罚",
+            "category": "社会民生",
+            "rank": 12
+          },
+          {
+            "title_or_person": "国务院食安办对哈尔滨屠宰销售濒死猪肉事件挂牌督办",
+            "category": "社会民生",
+            "rank": 13
+          },
+          {
+            "title_or_person": "羊年春晚主标识「绵绵吉祥纹」与吉祥物官宣",
+            "category": "文娱",
+            "rank": 14
+          },
+          {
+            "title_or_person": "王大陆发声回应争议",
+            "category": "文娱",
+            "rank": 15
+          }
+        ],
+        "platform_status": {
+          "微博": "partial",
+          "抖音": "ok",
+          "知乎": "ok",
+          "B站": "partial",
+          "百度": "partial",
+          "今日头条": "ok",
+          "快手": "partial",
+          "腾讯新闻": "partial",
+          "X": "partial"
+        }
+      },
+      "2026-12-19": {
+        "headline": "2027 考研开考成全网第一民生热点，中央农村工作会议定调三农，日本新「安保三文件」引爆防务争议",
+        "cross_platform_highlights": [
+          {
+            "title_or_person": "2027 年考研今日开考，多平台热议",
+            "category": "社会民生",
+            "rank": 1
+          },
+          {
+            "title_or_person": "中央农村工作会议在京召开",
+            "category": "时政军事",
+            "rank": 2
+          },
+          {
+            "title_or_person": "日本通过新版「安保三文件」，多平台聚焦其扩军动向",
+            "category": "时政军事",
+            "rank": 3
+          },
+          {
+            "title_or_person": "本轮雨雪冰冻天气收尾，多地天气转折",
+            "category": "社会民生",
+            "rank": 4
+          },
+          {
+            "title_or_person": "特朗普涉芯片与台表态引热议",
+            "category": "时政军事",
+            "rank": 5
+          },
+          {
+            "title_or_person": "同曦董事长质疑 CBA 判罚，总经理回应冲突",
+            "category": "体育",
+            "rank": 6
+          },
+          {
+            "title_or_person": "10 岁女孩偷拿 1.27 万元买手机，家长退费遭拒",
+            "category": "社会民生",
+            "rank": 7
+          },
+          {
+            "title_or_person": "《复仇者联盟 5》口碑滑坡，上映首日大量退票",
+            "category": "文娱",
+            "rank": 8
+          },
+          {
+            "title_or_person": "「好声音」学员伍佳丽离世，年仅 40 岁",
+            "category": "文娱",
+            "rank": 9
+          },
+          {
+            "title_or_person": "导演魏东去世，享年 58 岁",
+            "category": "文娱",
+            "rank": 10
+          },
+          {
+            "title_or_person": "章莹颖案：遗体搜寻与男友回应再引关注",
+            "category": "社会民生",
+            "rank": 11
+          },
+          {
+            "title_or_person": "多地鼓励「一周休 2.5 天 / 4.5 天工作制」",
+            "category": "社会民生",
+            "rank": 12
+          }
+        ],
+        "platform_status": {
+          "抖音": "ok",
+          "知乎": "ok",
+          "今日头条": "ok",
+          "微博": "partial",
+          "B站": "partial",
+          "百度": "partial",
+          "快手": "partial",
+          "腾讯新闻": "partial",
+          "X": "partial"
+        }
+      },
+      "2026-12-20": {
+        "headline": "特朗普涉芯片台言论与日本安保三文件引爆时政，吴宜泽斯诺克逆转希金斯登顶抖音，章莹颖遇害10年热度回潮",
+        "cross_platform_highlights": [
+          {
+            "title_or_person": "特朗普涉芯片与台言论，盛赞中美关系",
+            "category": "时政军事",
+            "rank": 1
+          },
+          {
+            "title_or_person": "日本新「安保三文件」与远程导弹六连射引爆防务争议",
+            "category": "时政军事",
+            "rank": 2
+          },
+          {
+            "title_or_person": "斯诺克苏格兰赛吴宜泽 6:5 逆转希金斯晋级决赛，登顶抖音热榜",
+            "category": "体育",
+            "rank": 3
+          },
+          {
+            "title_or_person": "章莹颖遇害 10 年，遗体未寻、男友未成家再引热议",
+            "category": "社会民生",
+            "rank": 4
+          },
+          {
+            "title_or_person": "「中国好声音」歌手伍佳丽病逝，年仅 40 岁",
+            "category": "文娱",
+            "rank": 5
+          },
+          {
+            "title_or_person": "导演魏东去世，享年 58 岁",
+            "category": "文娱",
+            "rank": 6
+          },
+          {
+            "title_or_person": "《复仇者联盟 5》口碑塌，上映首日遭退票、预测总票房砍半",
+            "category": "文娱",
+            "rank": 7
+          },
+          {
+            "title_or_person": "羽毛球人机大战，石宇奇 2:1 逆转险胜机器人",
+            "category": "体育",
+            "rank": 8
+          },
+          {
+            "title_or_person": "李斌穿妻子旗下服饰出席活动引争议",
+            "category": "财经",
+            "rank": 9
+          },
+          {
+            "title_or_person": "郑智离任成都蓉城，降薪与数字谈不拢",
+            "category": "体育",
+            "rank": 10
+          },
+          {
+            "title_or_person": "多地鼓励「一周休 2.5 天」，4.5 天工作制扩散",
+            "category": "社会民生",
+            "rank": 11
+          }
+        ],
+        "platform_status": {
+          "抖音": "ok",
+          "知乎": "ok",
+          "今日头条": "ok",
+          "微博": "partial",
+          "B站": "partial",
+          "百度": "partial",
+          "快手": "partial",
+          "腾讯新闻": "partial",
+          "X": "partial"
+        }
+      }
+    }
+  }
+}
