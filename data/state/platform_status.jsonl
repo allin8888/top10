@@ -268,7 +268,7 @@
 {"date": "2026-12-29", "platform": "知乎", "status": "ok", "tier": "L1"}
 {"date": "2026-12-29", "platform": "腾讯新闻", "status": "ok", "tier": "L1"}
 {"date": "2026-12-29", "platform": "谷歌热搜", "status": "ok", "tier": "L1"}
-{"date": "2026-12-30", "platform": "B站", "status": "partial", "tier": "L2"}
+{"date": "2026-12-30", "platform": "B站", "status": "ok", "tier": "L1"}
 {"date": "2026-12-30", "platform": "今日头条", "status": "ok", "tier": "L1"}
 {"date": "2026-12-30", "platform": "微博", "status": "ok", "tier": "L1"}
 {"date": "2026-12-30", "platform": "快手", "status": "ok", "tier": "L1"}
