@@ -1,0 +1,588 @@
+{
+  "meta": {
+    "type": "monthly_summary",
+    "month": "2026-11",
+    "generated_at": "2026-12-30T19:25:50+08:00",
+    "data_window_start": "2026-11-30",
+    "data_window_end": "2026-11-30",
+    "snapshot_days": 1,
+    "source_monthly_board": "hotboard-2026-11-monthly_people_top10.json",
+    "method": "检索式月度榜原样固化 + 当月每日快照 daily_people_top10 真实在榜天数统计；不换算热度、不跨平台相加",
+    "pipeline_version": "3.0-monthly-annual"
+  },
+  "monthly_people_top10": [
+    {
+      "rank": 1,
+      "title_or_person": "肖战",
+      "brief": "11 月全网话题度断层领先的男演员",
+      "reason": "11 月微博热搜数量断层领先第二名上千个；微信指数 7207 万；百度贴吧明星签到榜第 1",
+      "category": "文娱",
+      "platforms": [
+        "微博",
+        "抖音",
+        "百度"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "百度贴吧",
+          "metric": "签到 7331 人 / 会员 639731 人 / 第1位（2026-11-29 23:59）"
+        },
+        {
+          "platform": "微博",
+          "metric": "11月热搜数量断层第一；微信指数 7207万（2026-11-09）"
+        },
+        {
+          "platform": "抖音",
+          "metric": "综合月榜第4，月点赞 472.9万（统计周期2026-10，2026-11-02 更新）"
+        }
+      ],
+      "sources": [
+        "https://nani.baidu.com/sign/index?kw=%D1%EE%B3%AC%D4%BD&type=1&pn=",
+        "https://ent.sina.cn/2026-11-26/detail-inizyqvz4085373.d.html",
+        "https://www.mcndata.cn/rank/douyin"
+      ],
+      "verification": "多源交叉核验：新浪娱乐+百度贴吧+MCNDATA"
+    },
+    {
+      "rank": 2,
+      "title_or_person": "夜梦人",
+      "brief": "AI 短剧《丑狐》独立创作者，一人完成脚本/出图/配音/剪辑",
+      "reason": "《丑狐》11-12 上线，3 天播放破 1 亿；11-25 知乎热榜第 1（278 万热度）",
+      "category": "科技AI",
+      "platforms": [
+        "知乎",
+        "今日头条",
+        "抖音",
+        "微博"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "知乎",
+          "metric": "热榜第1，278 万热度（2026-11-25）"
+        },
+        {
+          "platform": "抖音",
+          "metric": "相关二创超 7 万条，话题累计阅读超 12 亿"
+        },
+        {
+          "platform": "微博",
+          "metric": "剧集相关话题登上热搜（2026-11 下旬）"
+        },
+        {
+          "platform": "今日头条",
+          "metric": "平台报道其播放破亿与知乎登顶（2026-11）"
+        }
+      ],
+      "sources": [
+        "https://www.toutiao.com/article/7712066242294678016",
+        "https://tunbang.com/"
+      ],
+      "verification": "多源交叉核验：今日头条报道+全网热榜聚合归档"
+    },
+    {
+      "rank": 3,
+      "title_or_person": "蔡磊",
+      "brief": "京东前副总裁，渐冻症患者与药物研发推动者",
+      "reason": "11-26「蔡磊已进渐冻症终末期」登上微博热搜第一，本人发文回应",
+      "category": "社会民生",
+      "platforms": [
+        "微博"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "微博",
+          "metric": "热搜第1（2026-11-26）；本人回应称去年已进终末期"
+        }
+      ],
+      "sources": [
+        "https://www.163.com/dy/article/LCM01C6Q053469LG.html"
+      ],
+      "verification": "多源交叉核验：极目新闻+网易转载，事件日期一致"
+    },
+    {
+      "rank": 4,
+      "title_or_person": "Michael大麦哥",
+      "brief": "情感类自媒体博主，36 分钟爱情长视频引爆全网",
+      "reason": "10-26 至 11-01 抖音涨粉榜第一；巨量星图情感赛道头部必选月榜第一",
+      "category": "文娱",
+      "platforms": [
+        "抖音",
+        "B站"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "抖音",
+          "metric": "一周涨粉超 448 万，涨粉榜第1（统计周期2026-10-26~11-01）"
+        },
+        {
+          "platform": "B站",
+          "metric": "登上 B站涨粉榜，粉丝 17.2 万（2026-11-04 报道）"
+        }
+      ],
+      "sources": [
+        "https://news.qq.com/rain/a/20261104A04XLQ00",
+        "https://newrank.cn/article/detail/34864"
+      ],
+      "verification": "多源交叉核验：界面新闻+蓝鲸新闻+新榜涨粉榜"
+    },
+    {
+      "rank": 5,
+      "title_or_person": "黄仁勋",
+      "brief": "英伟达 CEO，11 月知乎科技榜高频人物",
+      "reason": "11-24 至 11-25 知乎热榜多条围绕英伟达股价波动、黄仁勋复职与白宫介入",
+      "category": "科技AI",
+      "platforms": [
+        "知乎"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "知乎",
+          "metric": "11-25 零点档热榜中第3、4、11、16 名共 4 条相关话题（最高档位）"
+        }
+      ],
+      "sources": [
+        "https://neodrop.ai/post/ewcx3sWrCy4"
+      ],
+      "verification": "单源核验：知乎热榜零点档追踪（含具体榜位与时间戳）"
+    },
+    {
+      "rank": 6,
+      "title_or_person": "杨超越",
+      "brief": "演员，11 月贴吧与抖音双平台在榜",
+      "reason": "百度贴吧明星签到榜第 4；抖音月榜综合第 11",
+      "category": "文娱",
+      "platforms": [
+        "百度",
+        "抖音",
+        "微博"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "百度贴吧",
+          "metric": "签到 5923 人 / 会员 1823538 人 / 第4位（2026-11-29 23:59）"
+        },
+        {
+          "platform": "抖音",
+          "metric": "综合月榜第11，月点赞 103.6万（统计周期2026-10，2026-11-02 更新）"
+        }
+      ],
+      "sources": [
+        "https://nani.baidu.com/sign/index?kw=%D1%EE%B3%AC%D4%BD&type=1&pn=",
+        "https://www.mcndata.cn/rank/douyin"
+      ],
+      "verification": "多源交叉核验：百度贴吧+MCNDATA"
+    },
+    {
+      "rank": 7,
+      "title_or_person": "贾冰",
+      "brief": "演员，「贾冰开饭啦」美食账号 11 月抖音涨粉榜第一",
+      "reason": "11-16 至 11-22 抖音涨粉榜第一，一周涨粉超 223 万；冷面教程获赞超 764 万",
+      "category": "文娱",
+      "platforms": [
+        "抖音"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "抖音",
+          "metric": "一周涨粉超 223 万，涨粉榜第1（统计周期2026-11-16~11-22）"
+        }
+      ],
+      "sources": [
+        "https://newrank.cn/article/detail/34864"
+      ],
+      "verification": "单源核验：新榜涨粉周榜（含统计周期与原始涨粉数）"
+    },
+    {
+      "rank": 8,
+      "title_or_person": "刘亦菲",
+      "brief": "演员，11 月初抖音话题增量破 2 亿位列女星第一",
+      "reason": "新浪娱乐 11-26 报道其为同期高关注度艺人；百度贴吧明星榜第 12",
+      "category": "文娱",
+      "platforms": [
+        "抖音",
+        "百度"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "抖音",
+          "metric": "11月初话题增量破 2 亿，女星第一（新浪娱乐 11-26 引述）"
+        },
+        {
+          "platform": "百度贴吧",
+          "metric": "第12位，签到 2143 人 / 会员 1376569 人（2026-11-29 23:59）"
+        }
+      ],
+      "sources": [
+        "https://ent.sina.cn/2026-11-26/detail-inizyqvz4085373.d.html",
+        "https://nani.baidu.com/sign/index?kw=%D1%EE%B3%AC%D4%BD&type=1&pn="
+      ],
+      "verification": "多源交叉核验：新浪娱乐+百度贴吧"
+    },
+    {
+      "rank": 9,
+      "title_or_person": "方博",
+      "brief": "前国乒选手，代表哈萨克斯坦复出夺得 WTT 男单冠军",
+      "reason": "11-15 WTT 伊斯坦布尔常规挑战赛男单夺冠，相关话题冲上微博热搜第一",
+      "category": "体育",
+      "platforms": [
+        "微博"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "微博",
+          "metric": "热搜第1（2026-11-16 报道，赛事 11-15）"
+        }
+      ],
+      "sources": [
+        "https://finance.sina.com.cn/wm/2026-11-16/doc-iniywsti1317190.shtml"
+      ],
+      "verification": "多源交叉核验：观察者网+新浪财经转载"
+    },
+    {
+      "rank": 10,
+      "title_or_person": "Sam Darnold",
+      "brief": "NFL 四分卫，11-30 X 全球趋势反复上榜的人物词条",
+      "reason": "X 全球趋势 11-30 多个时点上榜：12 时第 3（15919 条）、10 时第 2（10574 条）",
+      "category": "体育",
+      "platforms": [
+        "X"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "X",
+          "metric": "全球趋势第3，15919 条推文（2026-11-30 12时，JST）"
+        },
+        {
+          "platform": "X",
+          "metric": "全球趋势第17「Darnold」，31170 条推文（2026-11-30 13:17，JST）"
+        }
+      ],
+      "sources": [
+        "https://twittrend.jp/place/1/"
+      ],
+      "verification": "单源核验：Twittrend 世界趋势历史页（含时点与推文数）"
+    }
+  ],
+  "cumulative_top10": [
+    {
+      "rank": 1,
+      "name": "金正恩",
+      "days_on_board": 1,
+      "best_rank": 1,
+      "platforms": [
+        "今日头条",
+        "微博",
+        "抖音"
+      ],
+      "categories": [
+        "时政军事"
+      ],
+      "dates": [
+        "2026-11-30"
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "杜兰特（勇士-快船战）",
+      "days_on_board": 1,
+      "best_rank": 2,
+      "platforms": [
+        "今日头条",
+        "微博",
+        "抖音",
+        "百度"
+      ],
+      "categories": [
+        "体育"
+      ],
+      "dates": [
+        "2026-11-30"
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "向鹏 / 黄友政",
+      "days_on_board": 1,
+      "best_rank": 3,
+      "platforms": [
+        "微博",
+        "抖音"
+      ],
+      "categories": [
+        "体育"
+      ],
+      "dates": [
+        "2026-11-30"
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "张朝阳",
+      "days_on_board": 1,
+      "best_rank": 4,
+      "platforms": [
+        "知乎"
+      ],
+      "categories": [
+        "科技AI"
+      ],
+      "dates": [
+        "2026-11-30"
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "周琦（男篮世预赛）",
+      "days_on_board": 1,
+      "best_rank": 5,
+      "platforms": [
+        "今日头条",
+        "抖音",
+        "知乎"
+      ],
+      "categories": [
+        "体育"
+      ],
+      "dates": [
+        "2026-11-30"
+      ]
+    },
+    {
+      "rank": 6,
+      "name": "伊能静",
+      "days_on_board": 1,
+      "best_rank": 6,
+      "platforms": [
+        "微博"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-11-30"
+      ]
+    },
+    {
+      "rank": 7,
+      "name": "特朗普",
+      "days_on_board": 1,
+      "best_rank": 7,
+      "platforms": [
+        "今日头条"
+      ],
+      "categories": [
+        "时政军事"
+      ],
+      "dates": [
+        "2026-11-30"
+      ]
+    },
+    {
+      "rank": 8,
+      "name": "马天宇",
+      "days_on_board": 1,
+      "best_rank": 8,
+      "platforms": [
+        "百度"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-11-30"
+      ]
+    },
+    {
+      "rank": 9,
+      "name": "蔡磊",
+      "days_on_board": 1,
+      "best_rank": 9,
+      "platforms": [
+        "百度"
+      ],
+      "categories": [
+        "社会民生"
+      ],
+      "dates": [
+        "2026-11-30"
+      ]
+    },
+    {
+      "rank": 10,
+      "name": "马斯克 / 黄仁勋",
+      "days_on_board": 1,
+      "best_rank": 10,
+      "platforms": [
+        "今日头条",
+        "百度"
+      ],
+      "categories": [
+        "科技AI"
+      ],
+      "dates": [
+        "2026-11-30"
+      ]
+    }
+  ],
+  "all_cumulative": [
+    {
+      "rank": 1,
+      "name": "金正恩",
+      "days_on_board": 1,
+      "best_rank": 1,
+      "platforms": [
+        "今日头条",
+        "微博",
+        "抖音"
+      ],
+      "categories": [
+        "时政军事"
+      ],
+      "dates": [
+        "2026-11-30"
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "杜兰特（勇士-快船战）",
+      "days_on_board": 1,
+      "best_rank": 2,
+      "platforms": [
+        "今日头条",
+        "微博",
+        "抖音",
+        "百度"
+      ],
+      "categories": [
+        "体育"
+      ],
+      "dates": [
+        "2026-11-30"
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "向鹏 / 黄友政",
+      "days_on_board": 1,
+      "best_rank": 3,
+      "platforms": [
+        "微博",
+        "抖音"
+      ],
+      "categories": [
+        "体育"
+      ],
+      "dates": [
+        "2026-11-30"
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "张朝阳",
+      "days_on_board": 1,
+      "best_rank": 4,
+      "platforms": [
+        "知乎"
+      ],
+      "categories": [
+        "科技AI"
+      ],
+      "dates": [
+        "2026-11-30"
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "周琦（男篮世预赛）",
+      "days_on_board": 1,
+      "best_rank": 5,
+      "platforms": [
+        "今日头条",
+        "抖音",
+        "知乎"
+      ],
+      "categories": [
+        "体育"
+      ],
+      "dates": [
+        "2026-11-30"
+      ]
+    },
+    {
+      "rank": 6,
+      "name": "伊能静",
+      "days_on_board": 1,
+      "best_rank": 6,
+      "platforms": [
+        "微博"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-11-30"
+      ]
+    },
+    {
+      "rank": 7,
+      "name": "特朗普",
+      "days_on_board": 1,
+      "best_rank": 7,
+      "platforms": [
+        "今日头条"
+      ],
+      "categories": [
+        "时政军事"
+      ],
+      "dates": [
+        "2026-11-30"
+      ]
+    },
+    {
+      "rank": 8,
+      "name": "马天宇",
+      "days_on_board": 1,
+      "best_rank": 8,
+      "platforms": [
+        "百度"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-11-30"
+      ]
+    },
+    {
+      "rank": 9,
+      "name": "蔡磊",
+      "days_on_board": 1,
+      "best_rank": 9,
+      "platforms": [
+        "百度"
+      ],
+      "categories": [
+        "社会民生"
+      ],
+      "dates": [
+        "2026-11-30"
+      ]
+    },
+    {
+      "rank": 10,
+      "name": "马斯克 / 黄仁勋",
+      "days_on_board": 1,
+      "best_rank": 10,
+      "platforms": [
+        "今日头条",
+        "百度"
+      ],
+      "categories": [
+        "科技AI"
+      ],
+      "dates": [
+        "2026-11-30"
+      ]
+    }
+  ]
+}

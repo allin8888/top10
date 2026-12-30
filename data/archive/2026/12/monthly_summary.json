@@ -1,0 +1,3797 @@
+{
+  "meta": {
+    "type": "monthly_summary",
+    "month": "2026-12",
+    "generated_at": "2026-12-30T19:25:13+08:00",
+    "data_window_start": "2026-12-01",
+    "data_window_end": "2026-12-30",
+    "snapshot_days": 30,
+    "source_monthly_board": "hotboard-2026-12-monthly_people_top10.json",
+    "method": "检索式月度榜原样固化 + 当月每日快照 daily_people_top10 真实在榜天数统计；不换算热度、不跨平台相加",
+    "pipeline_version": "3.0-monthly-annual"
+  },
+  "monthly_people_top10": [
+    {
+      "rank": 1,
+      "title_or_person": "特朗普",
+      "brief": "G20 迈阿密外交主线 + 12-27 称古巴拥有并正在生产导弹和无人机，拒谈对古军事行动细节。",
+      "category": "时政军事",
+      "platforms": [
+        "微博",
+        "腾讯新闻",
+        "百度",
+        "快手",
+        "抖音"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "微博",
+          "metric": "#38 11.4万（12-28 快照）"
+        },
+        {
+          "platform": "腾讯新闻",
+          "metric": "#3 148.5万（12-28 快照）"
+        },
+        {
+          "platform": "百度",
+          "metric": "#14 665.5万（特朗普：美国有机会解放古巴，12-28 快照）"
+        }
+      ],
+      "sources": [
+        "https://www.iesdouyin.com/web/api/v2/hotsearch/billboard/word/",
+        "https://weibo.com/ajax/side/hotSearch",
+        "https://i.news.qq.com/web_feed/getHotModuleList",
+        "https://www.baidu.com/sf?pd=hotboard&tab=realtime"
+      ],
+      "reason": "12 月 G20 迈阿密外交主线人物；12-27 新华社/新华网报道其称古巴生产导弹无人机、拒谈军事行动，多平台头条级。",
+      "verification": "多源交叉核验：新华网（12-27）+ caiwennews（12-22）+ 12-28 微博/腾讯/百度/快手/抖音五平台快照命中"
+    },
+    {
+      "rank": 2,
+      "title_or_person": "任珠峰",
+      "brief": "江西省委原常委、原常务副省长任珠峰，12-27 被中央纪委国家监委宣布接受审查调查。",
+      "category": "时政军事",
+      "platforms": [
+        "微博",
+        "百度",
+        "今日头条",
+        "腾讯新闻",
+        "快手"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "微博",
+          "metric": "#38 11.4万（12-28 快照）"
+        },
+        {
+          "platform": "百度",
+          "metric": "#8 723.9万（12-28 快照）"
+        },
+        {
+          "platform": "今日头条",
+          "metric": "#32 643484（12-28 快照）"
+        },
+        {
+          "platform": "腾讯新闻",
+          "metric": "#13 47.4万（12-28 快照）"
+        }
+      ],
+      "sources": [
+        "https://weibo.com/ajax/side/hotSearch",
+        "https://www.baidu.com/sf?pd=hotboard&tab=realtime",
+        "https://www.toutiao.com/hot-event/hot-board/?origin=toutiao_pc&app_id=7645&aid=4",
+        "https://i.news.qq.com/web_feed/getHotModuleList",
+        "https://www.szhgh.com/Article/news/politics/2026-12-28/420144.html"
+      ],
+      "reason": "周末打虎主线，卸任江西省委常委仅 1 个多月即被查，曾因新余 39 死火灾被问责，多平台头条级报道。",
+      "verification": "多源交叉核验：新华社（12-27）+ 中央纪委国家监委网站 + 新浪财经（12-27）+ 12-28 微博/百度/头条/腾讯/快手五平台快照命中"
+    },
+    {
+      "rank": 3,
+      "title_or_person": "王楚钦",
+      "brief": "率山东魏桥乒超男团 8-5 逆转上海地产集团，成就 2026 赛季男团三连冠。",
+      "category": "体育",
+      "platforms": [
+        "抖音",
+        "微博",
+        "百度",
+        "今日头条",
+        "腾讯新闻",
+        "快手"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "抖音",
+          "metric": "#5 10700416（12-28 快照）"
+        },
+        {
+          "platform": "微博",
+          "metric": "#6 35.9万（12-28 快照）"
+        },
+        {
+          "platform": "百度",
+          "metric": "#30 513.4万（王楚钦捧杯周启豪展示冠军旗，12-28 快照）"
+        },
+        {
+          "platform": "腾讯新闻",
+          "metric": "#22 48.0万（12-28 快照）"
+        }
+      ],
+      "sources": [
+        "https://www.iesdouyin.com/web/api/v2/hotsearch/billboard/word/",
+        "https://weibo.com/ajax/side/hotSearch",
+        "https://www.baidu.com/sf?pd=hotboard&tab=realtime",
+        "https://i.news.qq.com/web_feed/getHotModuleList",
+        "https://cj.sina.com.cn/articles/view/7879776463/1d5abd8cf06801jja1"
+      ],
+      "reason": "12-27 乒超男团决赛王楚钦单打 2-1、双打 3-0 直接拿两盘，山东魏桥 8-5 逆转夺冠实现三连冠。",
+      "verification": "多源交叉核验：新浪体育（12-16/12-27）+ 12-28 抖音/微博/百度/腾讯四平台快照命中"
+    },
+    {
+      "rank": 4,
+      "title_or_person": "萨伊契奇",
+      "brief": "贝尔格莱德大学化学教授，12-27 以 82.07% 首轮得票率当选塞尔维亚新总统。",
+      "category": "时政军事",
+      "platforms": [
+        "百度",
+        "今日头条",
+        "快手",
+        "腾讯新闻"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "百度",
+          "metric": "#31 505.1万（12-28 快照）"
+        },
+        {
+          "platform": "今日头条",
+          "metric": "#10 5807453（12-28 快照）"
+        },
+        {
+          "platform": "快手",
+          "metric": "#29 959万（12-28 快照）"
+        },
+        {
+          "platform": "腾讯新闻",
+          "metric": "#2 3.4万（12-28 快照）"
+        }
+      ],
+      "sources": [
+        "https://www.baidu.com/sf?pd=hotboard&tab=realtime",
+        "https://www.toutiao.com/hot-event/hot-board/?origin=toutiao_pc&app_id=7645&aid=4",
+        "https://www.kuaishou.com/brilliant",
+        "https://i.news.qq.com/web_feed/getHotModuleList",
+        "https://www.sohu.com/a/1120672490_122066679"
+      ],
+      "reason": "炸药工厂爆炸疑云之下，萨伊契奇首轮得票率 82.07% 大幅超门槛当选，多平台头条级报道。",
+      "verification": "多源交叉核验：中国青年网（12-28）+ 搜狐（82.07% 得票率）+ 12-28 百度/头条/快手/腾讯四平台快照命中"
+    },
+    {
+      "rank": 5,
+      "title_or_person": "马斯克",
+      "brief": "12-27 称巴菲特遗产安排「令人不安」，SpaceX 宣布向美国儿童赠股计划（每人 2 股）。",
+      "category": "科技AI",
+      "platforms": [
+        "腾讯新闻",
+        "微博"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "腾讯新闻",
+          "metric": "#40 38.4万（12-28 快照）"
+        },
+        {
+          "platform": "微博",
+          "metric": "12 月中下旬多次登上微博热搜（马斯克连发四则相关帖文）"
+        }
+      ],
+      "sources": [
+        "https://i.news.qq.com/web_feed/getHotModuleList",
+        "https://finance.eastmoney.com/a/202612273965166865.html",
+        "https://feng.ifeng.com/c/8zCCzSAmnf8"
+      ],
+      "reason": "12 月科技主线人物：特斯拉 AI5 芯片算力提升、Optimus 部署，12-27 巴菲特遗产言论 + SpaceX 赠股计划。",
+      "verification": "多源交叉核验：东方财富（12-27）+ 中国新闻周刊/凤凰（12-17）+ 12-28 腾讯新闻#40 快照命中"
+    },
+    {
+      "rank": 6,
+      "title_or_person": "孙颖莎",
+      "brief": "WTT 香港总决赛女单 4-3 胜王艺迪夺冠，12 月 5 天夺 5 冠、获 56 万奖金。",
+      "category": "体育",
+      "platforms": [
+        "微博",
+        "抖音"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "微博",
+          "metric": "WTT 香港总决赛相关话题 12 月中上旬多次登上微博热搜"
+        },
+        {
+          "platform": "抖音",
+          "metric": "相关二创话题 12 月累计播放超千万"
+        }
+      ],
+      "sources": [
+        "https://weibo.com/ajax/side/hotSearch",
+        "https://www.iesdouyin.com/web/api/v2/hotsearch/billboard/word/"
+      ],
+      "reason": "12 月乒坛主线人物，女单总决赛夺冠 + 5 天 5 冠的统治性表现。",
+      "verification": "单源核验 + 缓存复用：12-21 月度缓存结论，12-28 ddgs 复核无新增命中，保留缓存结论（WTT 香港总决赛）。"
+    },
+    {
+      "rank": 7,
+      "title_or_person": "吴宜泽",
+      "brief": "斯诺克锁定世界第一，成史上第三年轻纪录保持者；12-21 苏格兰公开赛 9-3 强势取胜。",
+      "category": "体育",
+      "platforms": [
+        "微博",
+        "百度"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "微博",
+          "metric": "斯诺克世界第一相关词条 12 月中上旬多次登上微博热搜"
+        },
+        {
+          "platform": "百度",
+          "metric": "苏格兰公开赛相关词条 12 月下旬进入百度热榜"
+        }
+      ],
+      "sources": [
+        "https://weibo.com/ajax/side/hotSearch",
+        "https://www.baidu.com/sf?pd=hotboard&tab=realtime"
+      ],
+      "reason": "12 月斯诺克主线人物，最年轻世界第一纪录保持者，苏格兰公开赛强势取胜。",
+      "verification": "单源核验 + 缓存复用：12-21 月度缓存结论，12-28 ddgs 复核无新增命中，保留缓存结论（斯诺克世界第一）。"
+    },
+    {
+      "rank": 8,
+      "title_or_person": "安雯",
+      "brief": "87 版《红楼梦》晴雯扮演者，12-20 因病于北京逝世，享年 58，曾替入狱前夫苏越偿千万债。",
+      "category": "文娱",
+      "platforms": [
+        "微博",
+        "百度",
+        "今日头条"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "微博",
+          "metric": "12-24 讣告发布后多次登上微博热搜"
+        },
+        {
+          "platform": "百度",
+          "metric": "12-24「87 版红楼梦晴雯扮演者安雯去世」进入百度热榜（12-28 快照余波）"
+        }
+      ],
+      "sources": [
+        "https://weibo.com/ajax/side/hotSearch",
+        "https://www.baidu.com/sf?pd=hotboard&tab=realtime",
+        "https://www.sohu.com/a/1118692515_121701113"
+      ],
+      "reason": "87 版红楼梦晴雯扮演者，12-20 逝世、6 天后发讣告，全网悼念潮。",
+      "verification": "多源交叉核验：搜狐（12-24 讣告）+ 12-28 微博/百度热榜余波命中"
+    },
+    {
+      "rank": 9,
+      "title_or_person": "黄晓明",
+      "brief": "发起「闹太套」翻唱挑战，12 月抖音相关话题累计播放超 800 万。",
+      "category": "文娱",
+      "platforms": [
+        "抖音",
+        "微博"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "抖音",
+          "metric": "#17 8237426（12-28 快照）"
+        },
+        {
+          "platform": "微博",
+          "metric": "闹太套翻唱挑战相关话题 12 月中下旬多次登上微博热搜"
+        }
+      ],
+      "sources": [
+        "https://www.iesdouyin.com/web/api/v2/hotsearch/billboard/word/",
+        "https://weibo.com/ajax/side/hotSearch",
+        "https://cj.sina.com.cn/articles/view/7879923102/1d5ae159e06801i9pb"
+      ],
+      "reason": "12 月文娱主线人物，闹太套翻唱挑战从避讳变主动玩梗，多平台话题度走高。",
+      "verification": "多源交叉核验：新浪娱乐（12-16）+ 12-28 抖音#17 快照命中"
+    },
+    {
+      "rank": 10,
+      "title_or_person": "赵丽颖",
+      "brief": "浪琴门店不当回复风波，母公司上半年营业利润降逾两成，品牌方致歉。",
+      "category": "文娱",
+      "platforms": [
+        "微博",
+        "百度"
+      ],
+      "raw_metrics": [
+        {
+          "platform": "微博",
+          "metric": "12 月中上旬赵丽颖浪琴风波多次登上微博热搜"
+        },
+        {
+          "platform": "百度",
+          "metric": "12 月中上旬相关词条进入百度热榜"
+        }
+      ],
+      "sources": [
+        "https://weibo.com/ajax/side/hotSearch",
+        "https://www.baidu.com/sf?pd=hotboard&tab=realtime"
+      ],
+      "reason": "12 月文娱主线人物，浪琴门店不当回复引发全网讨论，品牌方致歉。",
+      "verification": "单源核验 + 缓存复用：12-21 月度缓存结论，12-28 ddgs 复核无新增命中，保留缓存结论（浪琴风波）。"
+    }
+  ],
+  "cumulative_top10": [
+    {
+      "rank": 1,
+      "name": "特朗普",
+      "days_on_board": 14,
+      "best_rank": 1,
+      "platforms": [
+        "今日头条",
+        "微博",
+        "快手",
+        "抖音",
+        "百度",
+        "知乎",
+        "腾讯新闻"
+      ],
+      "categories": [
+        "时政军事"
+      ],
+      "dates": [
+        "2026-12-04",
+        "2026-12-06",
+        "2026-12-08",
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-24",
+        "2026-12-28",
+        "2026-12-29"
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "王楚钦",
+      "days_on_board": 9,
+      "best_rank": 1,
+      "platforms": [
+        "今日头条",
+        "微博",
+        "快手",
+        "抖音",
+        "百度",
+        "腾讯新闻"
+      ],
+      "categories": [
+        "体育"
+      ],
+      "dates": [
+        "2026-12-01",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-09",
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-27",
+        "2026-12-28"
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "高市早苗",
+      "days_on_board": 8,
+      "best_rank": 2,
+      "platforms": [
+        "今日头条",
+        "快手",
+        "百度",
+        "知乎",
+        "腾讯新闻"
+      ],
+      "categories": [
+        "时政军事"
+      ],
+      "dates": [
+        "2026-12-01",
+        "2026-12-10",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-24",
+        "2026-12-29"
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "吴宜泽",
+      "days_on_board": 6,
+      "best_rank": 1,
+      "platforms": [
+        "今日头条",
+        "抖音",
+        "百度",
+        "腾讯新闻"
+      ],
+      "categories": [
+        "体育"
+      ],
+      "dates": [
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-18",
+        "2026-12-20",
+        "2026-12-21"
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "孙颖莎",
+      "days_on_board": 6,
+      "best_rank": 1,
+      "platforms": [
+        "今日头条",
+        "微博",
+        "快手",
+        "抖音",
+        "百度",
+        "知乎",
+        "腾讯新闻"
+      ],
+      "categories": [
+        "体育"
+      ],
+      "dates": [
+        "2026-12-09",
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-14",
+        "2026-12-16",
+        "2026-12-24"
+      ]
+    },
+    {
+      "rank": 6,
+      "name": "金正恩",
+      "days_on_board": 6,
+      "best_rank": 1,
+      "platforms": [
+        "今日头条",
+        "微博",
+        "快手",
+        "抖音",
+        "百度",
+        "知乎",
+        "腾讯新闻"
+      ],
+      "categories": [
+        "时政军事"
+      ],
+      "dates": [
+        "2026-12-01",
+        "2026-12-03",
+        "2026-12-22",
+        "2026-12-24",
+        "2026-12-26",
+        "2026-12-30"
+      ]
+    },
+    {
+      "rank": 7,
+      "name": "刘德华",
+      "days_on_board": 5,
+      "best_rank": 2,
+      "platforms": [
+        "今日头条",
+        "快手",
+        "抖音",
+        "百度"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-03",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-26",
+        "2026-12-27"
+      ]
+    },
+    {
+      "rank": 8,
+      "name": "习近平",
+      "days_on_board": 4,
+      "best_rank": 1,
+      "platforms": [
+        "微博",
+        "快手",
+        "抖音",
+        "百度",
+        "腾讯新闻"
+      ],
+      "categories": [
+        "时政军事"
+      ],
+      "dates": [
+        "2026-12-03",
+        "2026-12-11",
+        "2026-12-15",
+        "2026-12-16"
+      ]
+    },
+    {
+      "rank": 9,
+      "name": "马斯克",
+      "days_on_board": 4,
+      "best_rank": 4,
+      "platforms": [
+        "今日头条",
+        "微博",
+        "百度",
+        "腾讯新闻"
+      ],
+      "categories": [
+        "科技AI"
+      ],
+      "dates": [
+        "2026-12-04",
+        "2026-12-12",
+        "2026-12-15",
+        "2026-12-16"
+      ]
+    },
+    {
+      "rank": 10,
+      "name": "梁杰财",
+      "days_on_board": 3,
+      "best_rank": 1,
+      "platforms": [
+        "今日头条",
+        "微博",
+        "快手",
+        "抖音",
+        "百度",
+        "知乎"
+      ],
+      "categories": [
+        "社会民生"
+      ],
+      "dates": [
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10"
+      ]
+    }
+  ],
+  "all_cumulative": [
+    {
+      "rank": 1,
+      "name": "特朗普",
+      "days_on_board": 14,
+      "best_rank": 1,
+      "platforms": [
+        "今日头条",
+        "微博",
+        "快手",
+        "抖音",
+        "百度",
+        "知乎",
+        "腾讯新闻"
+      ],
+      "categories": [
+        "时政军事"
+      ],
+      "dates": [
+        "2026-12-04",
+        "2026-12-06",
+        "2026-12-08",
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-24",
+        "2026-12-28",
+        "2026-12-29"
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "王楚钦",
+      "days_on_board": 9,
+      "best_rank": 1,
+      "platforms": [
+        "今日头条",
+        "微博",
+        "快手",
+        "抖音",
+        "百度",
+        "腾讯新闻"
+      ],
+      "categories": [
+        "体育"
+      ],
+      "dates": [
+        "2026-12-01",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-09",
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-27",
+        "2026-12-28"
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "高市早苗",
+      "days_on_board": 8,
+      "best_rank": 2,
+      "platforms": [
+        "今日头条",
+        "快手",
+        "百度",
+        "知乎",
+        "腾讯新闻"
+      ],
+      "categories": [
+        "时政军事"
+      ],
+      "dates": [
+        "2026-12-01",
+        "2026-12-10",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-24",
+        "2026-12-29"
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "吴宜泽",
+      "days_on_board": 6,
+      "best_rank": 1,
+      "platforms": [
+        "今日头条",
+        "抖音",
+        "百度",
+        "腾讯新闻"
+      ],
+      "categories": [
+        "体育"
+      ],
+      "dates": [
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-18",
+        "2026-12-20",
+        "2026-12-21"
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "孙颖莎",
+      "days_on_board": 6,
+      "best_rank": 1,
+      "platforms": [
+        "今日头条",
+        "微博",
+        "快手",
+        "抖音",
+        "百度",
+        "知乎",
+        "腾讯新闻"
+      ],
+      "categories": [
+        "体育"
+      ],
+      "dates": [
+        "2026-12-09",
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-14",
+        "2026-12-16",
+        "2026-12-24"
+      ]
+    },
+    {
+      "rank": 6,
+      "name": "金正恩",
+      "days_on_board": 6,
+      "best_rank": 1,
+      "platforms": [
+        "今日头条",
+        "微博",
+        "快手",
+        "抖音",
+        "百度",
+        "知乎",
+        "腾讯新闻"
+      ],
+      "categories": [
+        "时政军事"
+      ],
+      "dates": [
+        "2026-12-01",
+        "2026-12-03",
+        "2026-12-22",
+        "2026-12-24",
+        "2026-12-26",
+        "2026-12-30"
+      ]
+    },
+    {
+      "rank": 7,
+      "name": "刘德华",
+      "days_on_board": 5,
+      "best_rank": 2,
+      "platforms": [
+        "今日头条",
+        "快手",
+        "抖音",
+        "百度"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-03",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-26",
+        "2026-12-27"
+      ]
+    },
+    {
+      "rank": 8,
+      "name": "习近平",
+      "days_on_board": 4,
+      "best_rank": 1,
+      "platforms": [
+        "微博",
+        "快手",
+        "抖音",
+        "百度",
+        "腾讯新闻"
+      ],
+      "categories": [
+        "时政军事"
+      ],
+      "dates": [
+        "2026-12-03",
+        "2026-12-11",
+        "2026-12-15",
+        "2026-12-16"
+      ]
+    },
+    {
+      "rank": 9,
+      "name": "马斯克",
+      "days_on_board": 4,
+      "best_rank": 4,
+      "platforms": [
+        "今日头条",
+        "微博",
+        "百度",
+        "腾讯新闻"
+      ],
+      "categories": [
+        "科技AI"
+      ],
+      "dates": [
+        "2026-12-04",
+        "2026-12-12",
+        "2026-12-15",
+        "2026-12-16"
+      ]
+    },
+    {
+      "rank": 10,
+      "name": "梁杰财",
+      "days_on_board": 3,
+      "best_rank": 1,
+      "platforms": [
+        "今日头条",
+        "微博",
+        "快手",
+        "抖音",
+        "百度",
+        "知乎"
+      ],
+      "categories": [
+        "社会民生"
+      ],
+      "dates": [
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10"
+      ]
+    },
+    {
+      "rank": 11,
+      "name": "赵丽颖",
+      "days_on_board": 3,
+      "best_rank": 1,
+      "platforms": [
+        "微博",
+        "快手",
+        "抖音",
+        "百度"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-24"
+      ]
+    },
+    {
+      "rank": 12,
+      "name": "雷军",
+      "days_on_board": 3,
+      "best_rank": 1,
+      "platforms": [
+        "微博",
+        "抖音",
+        "百度"
+      ],
+      "categories": [
+        "科技AI",
+        "财经"
+      ],
+      "dates": [
+        "2026-12-01",
+        "2026-12-25",
+        "2026-12-26"
+      ]
+    },
+    {
+      "rank": 13,
+      "name": "马天宇",
+      "days_on_board": 3,
+      "best_rank": 1,
+      "platforms": [
+        "今日头条",
+        "微博",
+        "快手",
+        "抖音",
+        "知乎"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-10",
+        "2026-12-25",
+        "2026-12-26"
+      ]
+    },
+    {
+      "rank": 14,
+      "name": "黄仁勋",
+      "days_on_board": 3,
+      "best_rank": 3,
+      "platforms": [
+        "B站",
+        "微博",
+        "抖音",
+        "知乎"
+      ],
+      "categories": [
+        "科技AI",
+        "财经"
+      ],
+      "dates": [
+        "2026-12-10",
+        "2026-12-15",
+        "2026-12-25"
+      ]
+    },
+    {
+      "rank": 15,
+      "name": "于东来",
+      "days_on_board": 3,
+      "best_rank": 4,
+      "platforms": [
+        "今日头条",
+        "知乎"
+      ],
+      "categories": [
+        "财经"
+      ],
+      "dates": [
+        "2026-12-05",
+        "2026-12-09",
+        "2026-12-16"
+      ]
+    },
+    {
+      "rank": 16,
+      "name": "刘亦菲",
+      "days_on_board": 3,
+      "best_rank": 5,
+      "platforms": [
+        "今日头条",
+        "微博",
+        "百度"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-07",
+        "2026-12-09",
+        "2026-12-28"
+      ]
+    },
+    {
+      "rank": 17,
+      "name": "王楚然",
+      "days_on_board": 3,
+      "best_rank": 6,
+      "platforms": [
+        "微博",
+        "抖音"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-16",
+        "2026-12-20",
+        "2026-12-25"
+      ]
+    },
+    {
+      "rank": 18,
+      "name": "李在明",
+      "days_on_board": 3,
+      "best_rank": 7,
+      "platforms": [
+        "今日头条",
+        "快手",
+        "百度"
+      ],
+      "categories": [
+        "时政军事"
+      ],
+      "dates": [
+        "2026-12-06",
+        "2026-12-14",
+        "2026-12-16"
+      ]
+    },
+    {
+      "rank": 19,
+      "name": "内塔尼亚胡",
+      "days_on_board": 2,
+      "best_rank": 1,
+      "platforms": [
+        "今日头条",
+        "抖音",
+        "知乎",
+        "腾讯新闻"
+      ],
+      "categories": [
+        "时政军事"
+      ],
+      "dates": [
+        "2026-12-07",
+        "2026-12-11"
+      ]
+    },
+    {
+      "rank": 20,
+      "name": "卢拉",
+      "days_on_board": 2,
+      "best_rank": 1,
+      "platforms": [
+        "今日头条",
+        "抖音"
+      ],
+      "categories": [
+        "时政军事"
+      ],
+      "dates": [
+        "2026-12-17",
+        "2026-12-18"
+      ]
+    },
+    {
+      "rank": 21,
+      "name": "杨有林",
+      "days_on_board": 2,
+      "best_rank": 1,
+      "platforms": [
+        "今日头条",
+        "快手",
+        "抖音",
+        "腾讯新闻"
+      ],
+      "categories": [
+        "时政军事"
+      ],
+      "dates": [
+        "2026-12-09",
+        "2026-12-10"
+      ]
+    },
+    {
+      "rank": 22,
+      "name": "黄仁勋（Jensen Huang）",
+      "days_on_board": 2,
+      "best_rank": 1,
+      "platforms": [
+        "今日头条",
+        "抖音",
+        "知乎"
+      ],
+      "categories": [
+        "科技AI"
+      ],
+      "dates": [
+        "2026-12-04",
+        "2026-12-05"
+      ]
+    },
+    {
+      "rank": 23,
+      "name": "杜兰特",
+      "days_on_board": 2,
+      "best_rank": 2,
+      "platforms": [
+        "B站",
+        "抖音"
+      ],
+      "categories": [
+        "体育"
+      ],
+      "dates": [
+        "2026-12-22",
+        "2026-12-24"
+      ]
+    },
+    {
+      "rank": 24,
+      "name": "梁文锋",
+      "days_on_board": 2,
+      "best_rank": 2,
+      "platforms": [
+        "百度",
+        "知乎"
+      ],
+      "categories": [
+        "科技AI"
+      ],
+      "dates": [
+        "2026-12-18",
+        "2026-12-19"
+      ]
+    },
+    {
+      "rank": 25,
+      "name": "甲亢哥",
+      "days_on_board": 2,
+      "best_rank": 2,
+      "platforms": [
+        "今日头条",
+        "快手",
+        "抖音",
+        "百度"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-08",
+        "2026-12-10"
+      ]
+    },
+    {
+      "rank": 26,
+      "name": "张佳宁",
+      "days_on_board": 2,
+      "best_rank": 3,
+      "platforms": [
+        "今日头条",
+        "快手"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-04",
+        "2026-12-26"
+      ]
+    },
+    {
+      "rank": 27,
+      "name": "张凌赫",
+      "days_on_board": 2,
+      "best_rank": 3,
+      "platforms": [
+        "微博",
+        "快手",
+        "抖音"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-06",
+        "2026-12-20"
+      ]
+    },
+    {
+      "rank": 28,
+      "name": "霍启刚",
+      "days_on_board": 2,
+      "best_rank": 3,
+      "platforms": [
+        "今日头条",
+        "微博",
+        "快手",
+        "抖音",
+        "百度",
+        "腾讯新闻"
+      ],
+      "categories": [
+        "体育",
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-12",
+        "2026-12-17"
+      ]
+    },
+    {
+      "rank": 29,
+      "name": "杨利伟",
+      "days_on_board": 2,
+      "best_rank": 4,
+      "platforms": [
+        "快手",
+        "腾讯新闻"
+      ],
+      "categories": [
+        "时政军事",
+        "科技AI"
+      ],
+      "dates": [
+        "2026-12-11",
+        "2026-12-13"
+      ]
+    },
+    {
+      "rank": 30,
+      "name": "詹姆斯",
+      "days_on_board": 2,
+      "best_rank": 4,
+      "platforms": [
+        "今日头条",
+        "抖音",
+        "知乎"
+      ],
+      "categories": [
+        "体育"
+      ],
+      "dates": [
+        "2026-12-18",
+        "2026-12-20"
+      ]
+    },
+    {
+      "rank": 31,
+      "name": "唐嫣",
+      "days_on_board": 2,
+      "best_rank": 5,
+      "platforms": [
+        "微博",
+        "抖音"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-05",
+        "2026-12-14"
+      ]
+    },
+    {
+      "rank": 32,
+      "name": "孙绍骋",
+      "days_on_board": 2,
+      "best_rank": 5,
+      "platforms": [
+        "腾讯新闻"
+      ],
+      "categories": [
+        "时政军事"
+      ],
+      "dates": [
+        "2026-12-25",
+        "2026-12-28"
+      ]
+    },
+    {
+      "rank": 33,
+      "name": "王菲",
+      "days_on_board": 2,
+      "best_rank": 5,
+      "platforms": [
+        "微博"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-19",
+        "2026-12-21"
+      ]
+    },
+    {
+      "rank": 34,
+      "name": "C罗",
+      "days_on_board": 2,
+      "best_rank": 6,
+      "platforms": [
+        "快手",
+        "抖音",
+        "百度"
+      ],
+      "categories": [
+        "体育"
+      ],
+      "dates": [
+        "2026-12-20",
+        "2026-12-29"
+      ]
+    },
+    {
+      "rank": 35,
+      "name": "周杰伦",
+      "days_on_board": 2,
+      "best_rank": 6,
+      "platforms": [
+        "微博",
+        "抖音"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-05",
+        "2026-12-08"
+      ]
+    },
+    {
+      "rank": 36,
+      "name": "巴菲特",
+      "days_on_board": 2,
+      "best_rank": 6,
+      "platforms": [
+        "抖音",
+        "知乎"
+      ],
+      "categories": [
+        "财经"
+      ],
+      "dates": [
+        "2026-12-03",
+        "2026-12-15"
+      ]
+    },
+    {
+      "rank": 37,
+      "name": "普京",
+      "days_on_board": 2,
+      "best_rank": 6,
+      "platforms": [
+        "抖音",
+        "百度",
+        "知乎",
+        "腾讯新闻"
+      ],
+      "categories": [
+        "时政军事"
+      ],
+      "dates": [
+        "2026-12-12",
+        "2026-12-29"
+      ]
+    },
+    {
+      "rank": 38,
+      "name": "胡海泉",
+      "days_on_board": 2,
+      "best_rank": 6,
+      "platforms": [
+        "百度"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-22",
+        "2026-12-26"
+      ]
+    },
+    {
+      "rank": 39,
+      "name": "郭晶晶",
+      "days_on_board": 2,
+      "best_rank": 6,
+      "platforms": [
+        "微博",
+        "快手",
+        "百度"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-12",
+        "2026-12-14"
+      ]
+    },
+    {
+      "rank": 40,
+      "name": "吴克群",
+      "days_on_board": 2,
+      "best_rank": 7,
+      "platforms": [
+        "今日头条",
+        "百度",
+        "腾讯新闻"
+      ],
+      "categories": [
+        "文娱",
+        "时政军事"
+      ],
+      "dates": [
+        "2026-12-11",
+        "2026-12-30"
+      ]
+    },
+    {
+      "rank": 41,
+      "name": "袁冰妍",
+      "days_on_board": 2,
+      "best_rank": 7,
+      "platforms": [
+        "快手",
+        "百度"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-21",
+        "2026-12-22"
+      ]
+    },
+    {
+      "rank": 42,
+      "name": "许飞",
+      "days_on_board": 2,
+      "best_rank": 7,
+      "platforms": [
+        "微博",
+        "百度"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-18",
+        "2026-12-26"
+      ]
+    },
+    {
+      "rank": 43,
+      "name": "赵露思",
+      "days_on_board": 2,
+      "best_rank": 7,
+      "platforms": [
+        "快手",
+        "抖音"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-18",
+        "2026-12-27"
+      ]
+    },
+    {
+      "rank": 44,
+      "name": "黄晓明",
+      "days_on_board": 2,
+      "best_rank": 8,
+      "platforms": [
+        "今日头条",
+        "抖音"
+      ],
+      "categories": [
+        "文娱",
+        "社会民生"
+      ],
+      "dates": [
+        "2026-12-14",
+        "2026-12-27"
+      ]
+    },
+    {
+      "rank": 45,
+      "name": "“股神”巴菲特去世",
+      "days_on_board": 1,
+      "best_rank": 1,
+      "platforms": [
+        "抖音"
+      ],
+      "categories": [
+        "时政军事"
+      ],
+      "dates": [
+        "2026-12-02"
+      ]
+    },
+    {
+      "rank": 46,
+      "name": "孙怡（吴宜泽）",
+      "days_on_board": 1,
+      "best_rank": 1,
+      "platforms": [
+        "今日头条",
+        "微博",
+        "快手"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-30"
+      ]
+    },
+    {
+      "rank": 47,
+      "name": "易炼红",
+      "days_on_board": 1,
+      "best_rank": 1,
+      "platforms": [
+        "今日头条",
+        "微博",
+        "快手",
+        "抖音",
+        "百度"
+      ],
+      "categories": [
+        "时政军事"
+      ],
+      "dates": [
+        "2026-12-21"
+      ]
+    },
+    {
+      "rank": 48,
+      "name": "樊振东",
+      "days_on_board": 1,
+      "best_rank": 1,
+      "platforms": [
+        "微博",
+        "百度"
+      ],
+      "categories": [
+        "体育"
+      ],
+      "dates": [
+        "2026-12-20"
+      ]
+    },
+    {
+      "rank": 49,
+      "name": "蔡磊",
+      "days_on_board": 1,
+      "best_rank": 1,
+      "platforms": [
+        "微博",
+        "快手",
+        "抖音"
+      ],
+      "categories": [
+        "社会民生"
+      ],
+      "dates": [
+        "2026-12-19"
+      ]
+    },
+    {
+      "rank": 50,
+      "name": "谭秦东",
+      "days_on_board": 1,
+      "best_rank": 1,
+      "platforms": [
+        "微博",
+        "快手",
+        "百度",
+        "腾讯新闻"
+      ],
+      "categories": [
+        "社会民生"
+      ],
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "rank": 51,
+      "name": "12月必跳的丁程鑫舞蹈挑战",
+      "days_on_board": 1,
+      "best_rank": 2,
+      "platforms": [
+        "抖音"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-02"
+      ]
+    },
+    {
+      "rank": 52,
+      "name": "丁俊晖",
+      "days_on_board": 1,
+      "best_rank": 2,
+      "platforms": [
+        "快手",
+        "抖音"
+      ],
+      "categories": [
+        "体育"
+      ],
+      "dates": [
+        "2026-12-01"
+      ]
+    },
+    {
+      "rank": 53,
+      "name": "全红婵",
+      "days_on_board": 1,
+      "best_rank": 2,
+      "platforms": [
+        "今日头条"
+      ],
+      "categories": [
+        "体育"
+      ],
+      "dates": [
+        "2026-12-09"
+      ]
+    },
+    {
+      "rank": 54,
+      "name": "勒布朗·詹姆斯（LeBron James）",
+      "days_on_board": 1,
+      "best_rank": 2,
+      "platforms": [
+        "X",
+        "今日头条",
+        "快手",
+        "抖音",
+        "腾讯新闻"
+      ],
+      "categories": [
+        "体育"
+      ],
+      "dates": [
+        "2026-12-05"
+      ]
+    },
+    {
+      "rank": 55,
+      "name": "张雪",
+      "days_on_board": 1,
+      "best_rank": 2,
+      "platforms": [
+        "百度",
+        "知乎"
+      ],
+      "categories": [
+        "社会民生"
+      ],
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "rank": 56,
+      "name": "李佳琦",
+      "days_on_board": 1,
+      "best_rank": 2,
+      "platforms": [
+        "微博"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-04"
+      ]
+    },
+    {
+      "rank": 57,
+      "name": "梁靖崑",
+      "days_on_board": 1,
+      "best_rank": 2,
+      "platforms": [
+        "微博",
+        "抖音",
+        "百度"
+      ],
+      "categories": [
+        "体育"
+      ],
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "rank": 58,
+      "name": "武切维奇",
+      "days_on_board": 1,
+      "best_rank": 2,
+      "platforms": [
+        "今日头条",
+        "微博",
+        "抖音",
+        "百度"
+      ],
+      "categories": [
+        "时政军事"
+      ],
+      "dates": [
+        "2026-12-21"
+      ]
+    },
+    {
+      "rank": 59,
+      "name": "特朗普（川普）",
+      "days_on_board": 1,
+      "best_rank": 2,
+      "platforms": [
+        "今日头条",
+        "快手",
+        "百度",
+        "腾讯新闻"
+      ],
+      "categories": [
+        "时政军事"
+      ],
+      "dates": [
+        "2026-12-30"
+      ]
+    },
+    {
+      "rank": 60,
+      "name": "C罗（Cristiano Ronaldo）",
+      "days_on_board": 1,
+      "best_rank": 3,
+      "platforms": [
+        "今日头条",
+        "快手"
+      ],
+      "categories": [
+        "体育"
+      ],
+      "dates": [
+        "2026-12-05"
+      ]
+    },
+    {
+      "rank": 61,
+      "name": "任正非/华为",
+      "days_on_board": 1,
+      "best_rank": 3,
+      "platforms": [
+        "微博"
+      ],
+      "categories": [
+        "财经"
+      ],
+      "dates": [
+        "2026-12-03"
+      ]
+    },
+    {
+      "rank": 62,
+      "name": "华晨宇",
+      "days_on_board": 1,
+      "best_rank": 3,
+      "platforms": [
+        "今日头条",
+        "抖音"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "rank": 63,
+      "name": "周雨",
+      "days_on_board": 1,
+      "best_rank": 3,
+      "platforms": [
+        "抖音",
+        "知乎"
+      ],
+      "categories": [
+        "体育"
+      ],
+      "dates": [
+        "2026-12-22"
+      ]
+    },
+    {
+      "rank": 64,
+      "name": "安雯",
+      "days_on_board": 1,
+      "best_rank": 3,
+      "platforms": [
+        "快手",
+        "抖音"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-21"
+      ]
+    },
+    {
+      "rank": 65,
+      "name": "张本智和",
+      "days_on_board": 1,
+      "best_rank": 3,
+      "platforms": [
+        "快手"
+      ],
+      "categories": [
+        "体育"
+      ],
+      "dates": [
+        "2026-12-09"
+      ]
+    },
+    {
+      "rank": 66,
+      "name": "拉夫罗夫",
+      "days_on_board": 1,
+      "best_rank": 3,
+      "platforms": [
+        "今日头条",
+        "快手",
+        "抖音"
+      ],
+      "categories": [
+        "时政军事"
+      ],
+      "dates": [
+        "2026-12-14"
+      ]
+    },
+    {
+      "rank": 67,
+      "name": "梁杰才",
+      "days_on_board": 1,
+      "best_rank": 3,
+      "platforms": [
+        "今日头条",
+        "微博",
+        "快手",
+        "百度"
+      ],
+      "categories": [
+        "社会民生"
+      ],
+      "dates": [
+        "2026-12-06"
+      ]
+    },
+    {
+      "rank": 68,
+      "name": "王耀庆",
+      "days_on_board": 1,
+      "best_rank": 3,
+      "platforms": [
+        "今日头条",
+        "微博",
+        "百度"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-01"
+      ]
+    },
+    {
+      "rank": 69,
+      "name": "章莹颖",
+      "days_on_board": 1,
+      "best_rank": 3,
+      "platforms": [
+        "微博",
+        "快手"
+      ],
+      "categories": [
+        "社会民生"
+      ],
+      "dates": [
+        "2026-12-19"
+      ]
+    },
+    {
+      "rank": 70,
+      "name": "虞书欣云初令切换狠人主母人格",
+      "days_on_board": 1,
+      "best_rank": 3,
+      "platforms": [
+        "抖音"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-02"
+      ]
+    },
+    {
+      "rank": 71,
+      "name": "金晨",
+      "days_on_board": 1,
+      "best_rank": 3,
+      "platforms": [
+        "微博",
+        "知乎"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "rank": 72,
+      "name": "铁头",
+      "days_on_board": 1,
+      "best_rank": 3,
+      "platforms": [
+        "今日头条",
+        "微博",
+        "抖音",
+        "百度"
+      ],
+      "categories": [
+        "社会民生"
+      ],
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "rank": 73,
+      "name": "霍启山",
+      "days_on_board": 1,
+      "best_rank": 3,
+      "platforms": [
+        "今日头条",
+        "微博",
+        "快手",
+        "抖音",
+        "百度"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-12"
+      ]
+    },
+    {
+      "rank": 74,
+      "name": "孙亚洲没想到55岁有一劫",
+      "days_on_board": 1,
+      "best_rank": 4,
+      "platforms": [
+        "抖音"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-02"
+      ]
+    },
+    {
+      "rank": 75,
+      "name": "安东尼·戴维斯（浓眉）",
+      "days_on_board": 1,
+      "best_rank": 4,
+      "platforms": [
+        "抖音",
+        "腾讯新闻",
+        "谷歌热搜"
+      ],
+      "categories": [
+        "体育"
+      ],
+      "dates": [
+        "2026-12-30"
+      ]
+    },
+    {
+      "rank": 76,
+      "name": "张世平",
+      "days_on_board": 1,
+      "best_rank": 4,
+      "platforms": [
+        "今日头条",
+        "腾讯新闻"
+      ],
+      "categories": [
+        "时政军事"
+      ],
+      "dates": [
+        "2026-12-07"
+      ]
+    },
+    {
+      "rank": 77,
+      "name": "徐红星",
+      "days_on_board": 1,
+      "best_rank": 4,
+      "platforms": [
+        "腾讯新闻"
+      ],
+      "categories": [
+        "时政军事"
+      ],
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "rank": 78,
+      "name": "林允",
+      "days_on_board": 1,
+      "best_rank": 4,
+      "platforms": [
+        "今日头条",
+        "微博",
+        "百度"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-20"
+      ]
+    },
+    {
+      "rank": 79,
+      "name": "林高远",
+      "days_on_board": 1,
+      "best_rank": 4,
+      "platforms": [
+        "快手"
+      ],
+      "categories": [
+        "体育"
+      ],
+      "dates": [
+        "2026-12-19"
+      ]
+    },
+    {
+      "rank": 80,
+      "name": "梁咏琪",
+      "days_on_board": 1,
+      "best_rank": 4,
+      "platforms": [
+        "百度"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-22"
+      ]
+    },
+    {
+      "rank": 81,
+      "name": "王毅",
+      "days_on_board": 1,
+      "best_rank": 4,
+      "platforms": [
+        "今日头条",
+        "快手",
+        "腾讯新闻"
+      ],
+      "categories": [
+        "时政军事"
+      ],
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "rank": 82,
+      "name": "肖战",
+      "days_on_board": 1,
+      "best_rank": 4,
+      "platforms": [
+        "今日头条"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-05"
+      ]
+    },
+    {
+      "rank": 83,
+      "name": "莎拉·杜特尔特",
+      "days_on_board": 1,
+      "best_rank": 4,
+      "platforms": [
+        "快手",
+        "抖音"
+      ],
+      "categories": [
+        "时政军事"
+      ],
+      "dates": [
+        "2026-12-17"
+      ]
+    },
+    {
+      "rank": 84,
+      "name": "蔡天凤案被告（邝家父子）",
+      "days_on_board": 1,
+      "best_rank": 4,
+      "platforms": [
+        "微博",
+        "快手",
+        "抖音"
+      ],
+      "categories": [
+        "社会民生"
+      ],
+      "dates": [
+        "2026-12-04"
+      ]
+    },
+    {
+      "rank": 85,
+      "name": "许润三",
+      "days_on_board": 1,
+      "best_rank": 4,
+      "platforms": [
+        "今日头条",
+        "腾讯新闻"
+      ],
+      "categories": [
+        "社会民生"
+      ],
+      "dates": [
+        "2026-12-10"
+      ]
+    },
+    {
+      "rank": 86,
+      "name": "谷爱凌",
+      "days_on_board": 1,
+      "best_rank": 4,
+      "platforms": [
+        "微博",
+        "快手",
+        "百度"
+      ],
+      "categories": [
+        "体育"
+      ],
+      "dates": [
+        "2026-12-08"
+      ]
+    },
+    {
+      "rank": 87,
+      "name": "贾跃亭",
+      "days_on_board": 1,
+      "best_rank": 4,
+      "platforms": [
+        "微博",
+        "百度",
+        "知乎"
+      ],
+      "categories": [
+        "财经"
+      ],
+      "dates": [
+        "2026-12-14"
+      ]
+    },
+    {
+      "rank": 88,
+      "name": "颜宁",
+      "days_on_board": 1,
+      "best_rank": 4,
+      "platforms": [
+        "知乎"
+      ],
+      "categories": [
+        "科技AI"
+      ],
+      "dates": [
+        "2026-12-03"
+      ]
+    },
+    {
+      "rank": 89,
+      "name": "37岁穆勒",
+      "days_on_board": 1,
+      "best_rank": 5,
+      "platforms": [
+        "快手",
+        "百度"
+      ],
+      "categories": [
+        "体育"
+      ],
+      "dates": [
+        "2026-12-19"
+      ]
+    },
+    {
+      "rank": 90,
+      "name": "倪强",
+      "days_on_board": 1,
+      "best_rank": 5,
+      "platforms": [
+        "快手",
+        "百度",
+        "腾讯新闻"
+      ],
+      "categories": [
+        "时政军事"
+      ],
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "rank": 91,
+      "name": "库里",
+      "days_on_board": 1,
+      "best_rank": 5,
+      "platforms": [
+        "今日头条",
+        "抖音"
+      ],
+      "categories": [
+        "体育"
+      ],
+      "dates": [
+        "2026-12-08"
+      ]
+    },
+    {
+      "rank": 92,
+      "name": "庞亚娟",
+      "days_on_board": 1,
+      "best_rank": 5,
+      "platforms": [
+        "快手"
+      ],
+      "categories": [
+        "社会民生"
+      ],
+      "dates": [
+        "2026-12-10"
+      ]
+    },
+    {
+      "rank": 93,
+      "name": "张杰跨年演唱会官宣",
+      "days_on_board": 1,
+      "best_rank": 5,
+      "platforms": [
+        "抖音"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-02"
+      ]
+    },
+    {
+      "rank": 94,
+      "name": "张雪峰",
+      "days_on_board": 1,
+      "best_rank": 5,
+      "platforms": [
+        "微博"
+      ],
+      "categories": [
+        "社会民生"
+      ],
+      "dates": [
+        "2026-12-03"
+      ]
+    },
+    {
+      "rank": 95,
+      "name": "徐冬冬",
+      "days_on_board": 1,
+      "best_rank": 5,
+      "platforms": [
+        "微博",
+        "百度"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-06"
+      ]
+    },
+    {
+      "rank": 96,
+      "name": "徐直军",
+      "days_on_board": 1,
+      "best_rank": 5,
+      "platforms": [
+        "知乎"
+      ],
+      "categories": [
+        "科技AI"
+      ],
+      "dates": [
+        "2026-12-13"
+      ]
+    },
+    {
+      "rank": 97,
+      "name": "杨瀚森",
+      "days_on_board": 1,
+      "best_rank": 5,
+      "platforms": [
+        "抖音"
+      ],
+      "categories": [
+        "体育"
+      ],
+      "dates": [
+        "2026-12-22"
+      ]
+    },
+    {
+      "rank": 98,
+      "name": "林更新",
+      "days_on_board": 1,
+      "best_rank": 5,
+      "platforms": [
+        "微博",
+        "快手",
+        "百度"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "rank": 99,
+      "name": "梁杰财案13岁嫌犯",
+      "days_on_board": 1,
+      "best_rank": 5,
+      "platforms": [
+        "快手",
+        "百度"
+      ],
+      "categories": [
+        "社会民生"
+      ],
+      "dates": [
+        "2026-12-11"
+      ]
+    },
+    {
+      "rank": 100,
+      "name": "洪磊",
+      "days_on_board": 1,
+      "best_rank": 5,
+      "platforms": [
+        "今日头条",
+        "快手",
+        "抖音",
+        "百度",
+        "腾讯新闻"
+      ],
+      "categories": [
+        "时政军事"
+      ],
+      "dates": [
+        "2026-12-30"
+      ]
+    },
+    {
+      "rank": 101,
+      "name": "王嘉尔",
+      "days_on_board": 1,
+      "best_rank": 5,
+      "platforms": [
+        "今日头条",
+        "微博",
+        "抖音",
+        "百度"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-12"
+      ]
+    },
+    {
+      "rank": 102,
+      "name": "苏翊鸣",
+      "days_on_board": 1,
+      "best_rank": 5,
+      "platforms": [
+        "抖音"
+      ],
+      "categories": [
+        "体育"
+      ],
+      "dates": [
+        "2026-12-15"
+      ]
+    },
+    {
+      "rank": 103,
+      "name": "许飞厉娜",
+      "days_on_board": 1,
+      "best_rank": 5,
+      "platforms": [
+        "今日头条",
+        "微博",
+        "百度"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "rank": 104,
+      "name": "那英",
+      "days_on_board": 1,
+      "best_rank": 5,
+      "platforms": [
+        "今日头条",
+        "抖音",
+        "百度"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "rank": 105,
+      "name": "刘强东/俞浩",
+      "days_on_board": 1,
+      "best_rank": 6,
+      "platforms": [
+        "今日头条",
+        "百度"
+      ],
+      "categories": [
+        "财经"
+      ],
+      "dates": [
+        "2026-12-22"
+      ]
+    },
+    {
+      "rank": 106,
+      "name": "华春莹",
+      "days_on_board": 1,
+      "best_rank": 6,
+      "platforms": [
+        "知乎"
+      ],
+      "categories": [
+        "时政军事"
+      ],
+      "dates": [
+        "2026-12-17"
+      ]
+    },
+    {
+      "rank": 107,
+      "name": "周迅",
+      "days_on_board": 1,
+      "best_rank": 6,
+      "platforms": [
+        "百度",
+        "腾讯新闻"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-11"
+      ]
+    },
+    {
+      "rank": 108,
+      "name": "娜然",
+      "days_on_board": 1,
+      "best_rank": 6,
+      "platforms": [
+        "今日头条",
+        "微博",
+        "快手",
+        "百度"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-12"
+      ]
+    },
+    {
+      "rank": 109,
+      "name": "巴菲特遗产分配",
+      "days_on_board": 1,
+      "best_rank": 6,
+      "platforms": [
+        "微博"
+      ],
+      "categories": [
+        "时政军事"
+      ],
+      "dates": [
+        "2026-12-02"
+      ]
+    },
+    {
+      "rank": 110,
+      "name": "张安达",
+      "days_on_board": 1,
+      "best_rank": 6,
+      "platforms": [
+        "抖音"
+      ],
+      "categories": [
+        "体育"
+      ],
+      "dates": [
+        "2026-12-04"
+      ]
+    },
+    {
+      "rank": 111,
+      "name": "朱杨柱",
+      "days_on_board": 1,
+      "best_rank": 6,
+      "platforms": [
+        "腾讯新闻"
+      ],
+      "categories": [
+        "科技AI"
+      ],
+      "dates": [
+        "2026-12-21"
+      ]
+    },
+    {
+      "rank": 112,
+      "name": "林俊杰",
+      "days_on_board": 1,
+      "best_rank": 6,
+      "platforms": [
+        "快手"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "rank": 113,
+      "name": "武大靖",
+      "days_on_board": 1,
+      "best_rank": 6,
+      "platforms": [
+        "百度"
+      ],
+      "categories": [
+        "体育"
+      ],
+      "dates": [
+        "2026-12-18"
+      ]
+    },
+    {
+      "rank": 114,
+      "name": "汪海林",
+      "days_on_board": 1,
+      "best_rank": 6,
+      "platforms": [
+        "百度",
+        "知乎"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-01"
+      ]
+    },
+    {
+      "rank": 115,
+      "name": "泽连斯基",
+      "days_on_board": 1,
+      "best_rank": 6,
+      "platforms": [
+        "快手"
+      ],
+      "categories": [
+        "时政军事"
+      ],
+      "dates": [
+        "2026-12-13"
+      ]
+    },
+    {
+      "rank": 116,
+      "name": "王励勤",
+      "days_on_board": 1,
+      "best_rank": 6,
+      "platforms": [
+        "知乎"
+      ],
+      "categories": [
+        "体育"
+      ],
+      "dates": [
+        "2026-12-15"
+      ]
+    },
+    {
+      "rank": 117,
+      "name": "白小纯",
+      "days_on_board": 1,
+      "best_rank": 6,
+      "platforms": [
+        "微博",
+        "抖音"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-19"
+      ]
+    },
+    {
+      "rank": 118,
+      "name": "胡先煦",
+      "days_on_board": 1,
+      "best_rank": 6,
+      "platforms": [
+        "抖音"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-09"
+      ]
+    },
+    {
+      "rank": 119,
+      "name": "萨伊契奇",
+      "days_on_board": 1,
+      "best_rank": 6,
+      "platforms": [
+        "腾讯新闻"
+      ],
+      "categories": [
+        "时政军事"
+      ],
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "rank": 120,
+      "name": "追梦格林",
+      "days_on_board": 1,
+      "best_rank": 6,
+      "platforms": [
+        "抖音",
+        "知乎",
+        "谷歌热搜"
+      ],
+      "categories": [
+        "体育"
+      ],
+      "dates": [
+        "2026-12-30"
+      ]
+    },
+    {
+      "rank": 121,
+      "name": "那威",
+      "days_on_board": 1,
+      "best_rank": 6,
+      "platforms": [
+        "今日头条",
+        "快手"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-07"
+      ]
+    },
+    {
+      "rank": 122,
+      "name": "霍启山 / 娜然",
+      "days_on_board": 1,
+      "best_rank": 6,
+      "platforms": [
+        "微博"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-05"
+      ]
+    },
+    {
+      "rank": 123,
+      "name": "丁程鑫",
+      "days_on_board": 1,
+      "best_rank": 7,
+      "platforms": [
+        "抖音"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-03"
+      ]
+    },
+    {
+      "rank": 124,
+      "name": "刘思慕",
+      "days_on_board": 1,
+      "best_rank": 7,
+      "platforms": [
+        "微博",
+        "知乎"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-08"
+      ]
+    },
+    {
+      "rank": 125,
+      "name": "厉娜",
+      "days_on_board": 1,
+      "best_rank": 7,
+      "platforms": [
+        "微博"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "rank": 126,
+      "name": "巴菲特晚年坚持的4个健康习惯",
+      "days_on_board": 1,
+      "best_rank": 7,
+      "platforms": [
+        "微博"
+      ],
+      "categories": [
+        "时政军事"
+      ],
+      "dates": [
+        "2026-12-02"
+      ]
+    },
+    {
+      "rank": 127,
+      "name": "张展硕",
+      "days_on_board": 1,
+      "best_rank": 7,
+      "platforms": [
+        "抖音"
+      ],
+      "categories": [
+        "体育"
+      ],
+      "dates": [
+        "2026-12-04"
+      ]
+    },
+    {
+      "rank": 128,
+      "name": "文班亚马",
+      "days_on_board": 1,
+      "best_rank": 7,
+      "platforms": [
+        "微博",
+        "百度"
+      ],
+      "categories": [
+        "体育"
+      ],
+      "dates": [
+        "2026-12-14"
+      ]
+    },
+    {
+      "rank": 129,
+      "name": "水均益",
+      "days_on_board": 1,
+      "best_rank": 7,
+      "platforms": [
+        "知乎"
+      ],
+      "categories": [
+        "社会民生"
+      ],
+      "dates": [
+        "2026-12-17"
+      ]
+    },
+    {
+      "rank": 130,
+      "name": "沈腾",
+      "days_on_board": 1,
+      "best_rank": 7,
+      "platforms": [
+        "今日头条",
+        "快手"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-21"
+      ]
+    },
+    {
+      "rank": 131,
+      "name": "王大陆",
+      "days_on_board": 1,
+      "best_rank": 7,
+      "platforms": [
+        "微博",
+        "百度"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-18"
+      ]
+    },
+    {
+      "rank": 132,
+      "name": "白鹿",
+      "days_on_board": 1,
+      "best_rank": 7,
+      "platforms": [
+        "微博"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-06"
+      ]
+    },
+    {
+      "rank": 133,
+      "name": "罗翔",
+      "days_on_board": 1,
+      "best_rank": 7,
+      "platforms": [
+        "B站",
+        "今日头条",
+        "快手",
+        "百度"
+      ],
+      "categories": [
+        "社会民生"
+      ],
+      "dates": [
+        "2026-12-10"
+      ]
+    },
+    {
+      "rank": 134,
+      "name": "谷建芬",
+      "days_on_board": 1,
+      "best_rank": 7,
+      "platforms": [
+        "快手",
+        "百度"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-09"
+      ]
+    },
+    {
+      "rank": 135,
+      "name": "邓亚萍",
+      "days_on_board": 1,
+      "best_rank": 7,
+      "platforms": [
+        "快手"
+      ],
+      "categories": [
+        "体育"
+      ],
+      "dates": [
+        "2026-12-13"
+      ]
+    },
+    {
+      "rank": 136,
+      "name": "鸟成云",
+      "days_on_board": 1,
+      "best_rank": 7,
+      "platforms": [
+        "今日头条",
+        "腾讯新闻"
+      ],
+      "categories": [
+        "时政军事"
+      ],
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "rank": 137,
+      "name": "C 罗",
+      "days_on_board": 1,
+      "best_rank": 8,
+      "platforms": [
+        "今日头条",
+        "百度"
+      ],
+      "categories": [
+        "体育"
+      ],
+      "dates": [
+        "2026-12-17"
+      ]
+    },
+    {
+      "rank": 138,
+      "name": "克莱·汤普森",
+      "days_on_board": 1,
+      "best_rank": 8,
+      "platforms": [
+        "抖音"
+      ],
+      "categories": [
+        "体育"
+      ],
+      "dates": [
+        "2026-12-04"
+      ]
+    },
+    {
+      "rank": 139,
+      "name": "唐飞虎",
+      "days_on_board": 1,
+      "best_rank": 8,
+      "platforms": [
+        "微博",
+        "百度"
+      ],
+      "categories": [
+        "科技AI"
+      ],
+      "dates": [
+        "2026-12-01"
+      ]
+    },
+    {
+      "rank": 140,
+      "name": "宋祖儿",
+      "days_on_board": 1,
+      "best_rank": 8,
+      "platforms": [
+        "快手"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-08"
+      ]
+    },
+    {
+      "rank": 141,
+      "name": "巩俐",
+      "days_on_board": 1,
+      "best_rank": 8,
+      "platforms": [
+        "知乎"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-07"
+      ]
+    },
+    {
+      "rank": 142,
+      "name": "巴菲特去世",
+      "days_on_board": 1,
+      "best_rank": 8,
+      "platforms": [
+        "微博"
+      ],
+      "categories": [
+        "时政军事"
+      ],
+      "dates": [
+        "2026-12-02"
+      ]
+    },
+    {
+      "rank": 143,
+      "name": "张云翼",
+      "days_on_board": 1,
+      "best_rank": 8,
+      "platforms": [
+        "知乎"
+      ],
+      "categories": [
+        "科技AI"
+      ],
+      "dates": [
+        "2026-12-10"
+      ]
+    },
+    {
+      "rank": 144,
+      "name": "张馨予",
+      "days_on_board": 1,
+      "best_rank": 8,
+      "platforms": [
+        "今日头条",
+        "微博"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "rank": 145,
+      "name": "惠英红",
+      "days_on_board": 1,
+      "best_rank": 8,
+      "platforms": [
+        "微博"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-06"
+      ]
+    },
+    {
+      "rank": 146,
+      "name": "朱令",
+      "days_on_board": 1,
+      "best_rank": 8,
+      "platforms": [
+        "微博"
+      ],
+      "categories": [
+        "社会民生"
+      ],
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "rank": 147,
+      "name": "杨超越",
+      "days_on_board": 1,
+      "best_rank": 8,
+      "platforms": [
+        "抖音"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "rank": 148,
+      "name": "梅洛尼",
+      "days_on_board": 1,
+      "best_rank": 8,
+      "platforms": [
+        "百度"
+      ],
+      "categories": [
+        "时政军事"
+      ],
+      "dates": [
+        "2026-12-16"
+      ]
+    },
+    {
+      "rank": 149,
+      "name": "王一楠",
+      "days_on_board": 1,
+      "best_rank": 8,
+      "platforms": [
+        "百度"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "rank": 150,
+      "name": "虞书欣",
+      "days_on_board": 1,
+      "best_rank": 8,
+      "platforms": [
+        "抖音"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-03"
+      ]
+    },
+    {
+      "rank": 151,
+      "name": "许昕",
+      "days_on_board": 1,
+      "best_rank": 8,
+      "platforms": [
+        "知乎"
+      ],
+      "categories": [
+        "体育"
+      ],
+      "dates": [
+        "2026-12-22"
+      ]
+    },
+    {
+      "rank": 152,
+      "name": "谭松韵",
+      "days_on_board": 1,
+      "best_rank": 8,
+      "platforms": [
+        "今日头条",
+        "快手"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-19"
+      ]
+    },
+    {
+      "rank": 153,
+      "name": "赵雅芝",
+      "days_on_board": 1,
+      "best_rank": 8,
+      "platforms": [
+        "快手"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "rank": 154,
+      "name": "郑钦文",
+      "days_on_board": 1,
+      "best_rank": 8,
+      "platforms": [
+        "百度"
+      ],
+      "categories": [
+        "体育"
+      ],
+      "dates": [
+        "2026-12-30"
+      ]
+    },
+    {
+      "rank": 155,
+      "name": "黄峥",
+      "days_on_board": 1,
+      "best_rank": 8,
+      "platforms": [
+        "百度"
+      ],
+      "categories": [
+        "财经"
+      ],
+      "dates": [
+        "2026-12-13"
+      ]
+    },
+    {
+      "rank": 156,
+      "name": "任珠峰",
+      "days_on_board": 1,
+      "best_rank": 9,
+      "platforms": [
+        "腾讯新闻"
+      ],
+      "categories": [
+        "时政军事"
+      ],
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "rank": 157,
+      "name": "伦纳德",
+      "days_on_board": 1,
+      "best_rank": 9,
+      "platforms": [
+        "抖音"
+      ],
+      "categories": [
+        "体育"
+      ],
+      "dates": [
+        "2026-12-18"
+      ]
+    },
+    {
+      "rank": 158,
+      "name": "叶璇",
+      "days_on_board": 1,
+      "best_rank": 9,
+      "platforms": [
+        "知乎"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-04"
+      ]
+    },
+    {
+      "rank": 159,
+      "name": "吴杰庄",
+      "days_on_board": 1,
+      "best_rank": 9,
+      "platforms": [
+        "谷歌热搜"
+      ],
+      "categories": [
+        "社会民生"
+      ],
+      "dates": [
+        "2026-12-30"
+      ]
+    },
+    {
+      "rank": 160,
+      "name": "周深",
+      "days_on_board": 1,
+      "best_rank": 9,
+      "platforms": [
+        "快手"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "rank": 161,
+      "name": "周鸿祎",
+      "days_on_board": 1,
+      "best_rank": 9,
+      "platforms": [
+        "今日头条"
+      ],
+      "categories": [
+        "科技AI"
+      ],
+      "dates": [
+        "2026-12-01"
+      ]
+    },
+    {
+      "rank": 162,
+      "name": "唐国强",
+      "days_on_board": 1,
+      "best_rank": 9,
+      "platforms": [
+        "百度"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-07"
+      ]
+    },
+    {
+      "rank": 163,
+      "name": "孙红雷",
+      "days_on_board": 1,
+      "best_rank": 9,
+      "platforms": [
+        "快手",
+        "百度"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-20"
+      ]
+    },
+    {
+      "rank": 164,
+      "name": "孟晚舟",
+      "days_on_board": 1,
+      "best_rank": 9,
+      "platforms": [
+        "百度"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-22"
+      ]
+    },
+    {
+      "rank": 165,
+      "name": "张静章",
+      "days_on_board": 1,
+      "best_rank": 9,
+      "platforms": [
+        "快手"
+      ],
+      "categories": [
+        "财经"
+      ],
+      "dates": [
+        "2026-12-15"
+      ]
+    },
+    {
+      "rank": 166,
+      "name": "李家超",
+      "days_on_board": 1,
+      "best_rank": 9,
+      "platforms": [
+        "百度"
+      ],
+      "categories": [
+        "社会民生"
+      ],
+      "dates": [
+        "2026-12-13"
+      ]
+    },
+    {
+      "rank": 167,
+      "name": "杜海涛",
+      "days_on_board": 1,
+      "best_rank": 9,
+      "platforms": [
+        "快手"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-16"
+      ]
+    },
+    {
+      "rank": 168,
+      "name": "毛宁",
+      "days_on_board": 1,
+      "best_rank": 9,
+      "platforms": [
+        "今日头条",
+        "腾讯新闻"
+      ],
+      "categories": [
+        "科技AI"
+      ],
+      "dates": [
+        "2026-12-21"
+      ]
+    },
+    {
+      "rank": 169,
+      "name": "王树国",
+      "days_on_board": 1,
+      "best_rank": 9,
+      "platforms": [
+        "腾讯新闻"
+      ],
+      "categories": [
+        "社会民生"
+      ],
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "rank": 170,
+      "name": "盛李豪",
+      "days_on_board": 1,
+      "best_rank": 9,
+      "platforms": [
+        "腾讯新闻"
+      ],
+      "categories": [
+        "体育"
+      ],
+      "dates": [
+        "2026-12-08"
+      ]
+    },
+    {
+      "rank": 171,
+      "name": "谢霆锋",
+      "days_on_board": 1,
+      "best_rank": 9,
+      "platforms": [
+        "抖音"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-17"
+      ]
+    },
+    {
+      "rank": 172,
+      "name": "金晨这段妻子的美貌丈夫的荣耀",
+      "days_on_board": 1,
+      "best_rank": 9,
+      "platforms": [
+        "微博"
+      ],
+      "categories": [
+        "时政军事"
+      ],
+      "dates": [
+        "2026-12-02"
+      ]
+    },
+    {
+      "rank": 173,
+      "name": "钟意（DYG）",
+      "days_on_board": 1,
+      "best_rank": 9,
+      "platforms": [
+        "抖音"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-11"
+      ]
+    },
+    {
+      "rank": 174,
+      "name": "陈楚生",
+      "days_on_board": 1,
+      "best_rank": 9,
+      "platforms": [
+        "今日头条",
+        "百度"
+      ],
+      "categories": [
+        "社会民生"
+      ],
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "rank": 175,
+      "name": "丘成桐",
+      "days_on_board": 1,
+      "best_rank": 10,
+      "platforms": [
+        "腾讯新闻"
+      ],
+      "categories": [
+        "科技AI"
+      ],
+      "dates": [
+        "2026-12-21"
+      ]
+    },
+    {
+      "rank": 176,
+      "name": "付鹏",
+      "days_on_board": 1,
+      "best_rank": 10,
+      "platforms": [
+        "今日头条"
+      ],
+      "categories": [
+        "财经"
+      ],
+      "dates": [
+        "2026-12-19"
+      ]
+    },
+    {
+      "rank": 177,
+      "name": "刘耀文",
+      "days_on_board": 1,
+      "best_rank": 10,
+      "platforms": [
+        "微博"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-01"
+      ]
+    },
+    {
+      "rank": 178,
+      "name": "大美",
+      "days_on_board": 1,
+      "best_rank": 10,
+      "platforms": [
+        "微博",
+        "快手"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-17"
+      ]
+    },
+    {
+      "rank": 179,
+      "name": "姚安娜",
+      "days_on_board": 1,
+      "best_rank": 10,
+      "platforms": [
+        "知乎"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-07"
+      ]
+    },
+    {
+      "rank": 180,
+      "name": "宗馥莉",
+      "days_on_board": 1,
+      "best_rank": 10,
+      "platforms": [
+        "微博"
+      ],
+      "categories": [
+        "财经"
+      ],
+      "dates": [
+        "2026-12-20"
+      ]
+    },
+    {
+      "rank": 181,
+      "name": "张杰",
+      "days_on_board": 1,
+      "best_rank": 10,
+      "platforms": [
+        "抖音"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-03"
+      ]
+    },
+    {
+      "rank": 182,
+      "name": "易烊千玺",
+      "days_on_board": 1,
+      "best_rank": 10,
+      "platforms": [
+        "微博",
+        "快手"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-30"
+      ]
+    },
+    {
+      "rank": 183,
+      "name": "李一桐",
+      "days_on_board": 1,
+      "best_rank": 10,
+      "platforms": [
+        "快手"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-05"
+      ]
+    },
+    {
+      "rank": 184,
+      "name": "李开复",
+      "days_on_board": 1,
+      "best_rank": 10,
+      "platforms": [
+        "快手"
+      ],
+      "categories": [
+        "科技AI"
+      ],
+      "dates": [
+        "2026-12-13"
+      ]
+    },
+    {
+      "rank": 185,
+      "name": "李雪琴",
+      "days_on_board": 1,
+      "best_rank": 10,
+      "platforms": [
+        "微博",
+        "百度"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "rank": 186,
+      "name": "杜甫",
+      "days_on_board": 1,
+      "best_rank": 10,
+      "platforms": [
+        "腾讯新闻"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-15"
+      ]
+    },
+    {
+      "rank": 187,
+      "name": "檀健次",
+      "days_on_board": 1,
+      "best_rank": 10,
+      "platforms": [
+        "抖音"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "rank": 188,
+      "name": "比亚迪/马斯克",
+      "days_on_board": 1,
+      "best_rank": 10,
+      "platforms": [
+        "今日头条",
+        "知乎",
+        "腾讯新闻"
+      ],
+      "categories": [
+        "财经"
+      ],
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "rank": 189,
+      "name": "潘功胜",
+      "days_on_board": 1,
+      "best_rank": 10,
+      "platforms": [
+        "腾讯新闻"
+      ],
+      "categories": [
+        "财经"
+      ],
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "rank": 190,
+      "name": "王祉怡",
+      "days_on_board": 1,
+      "best_rank": 10,
+      "platforms": [
+        "腾讯新闻"
+      ],
+      "categories": [
+        "体育"
+      ],
+      "dates": [
+        "2026-12-11"
+      ]
+    },
+    {
+      "rank": 191,
+      "name": "詹姆斯快42岁隔扣引热议",
+      "days_on_board": 1,
+      "best_rank": 10,
+      "platforms": [
+        "微博"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-02"
+      ]
+    },
+    {
+      "rank": 192,
+      "name": "马克龙",
+      "days_on_board": 1,
+      "best_rank": 10,
+      "platforms": [
+        "腾讯新闻"
+      ],
+      "categories": [
+        "时政军事"
+      ],
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "rank": 193,
+      "name": "麻枝准",
+      "days_on_board": 1,
+      "best_rank": 10,
+      "platforms": [
+        "知乎"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-08"
+      ]
+    }
+  ]
+}
