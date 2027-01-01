@@ -2,10 +2,10 @@
   "meta": {
     "type": "monthly_summary",
     "month": "2026-12",
-    "generated_at": "2026-12-30T19:25:13+08:00",
+    "generated_at": "2027-01-01T23:32:20+08:00",
     "data_window_start": "2026-12-01",
-    "data_window_end": "2026-12-30",
-    "snapshot_days": 30,
+    "data_window_end": "2026-12-31",
+    "snapshot_days": 31,
     "source_monthly_board": "hotboard-2026-12-monthly_people_top10.json",
     "method": "检索式月度榜原样固化 + 当月每日快照 daily_people_top10 真实在榜天数统计；不换算热度、不跨平台相加",
     "pipeline_version": "3.0-monthly-annual"
@@ -331,7 +331,7 @@
     {
       "rank": 1,
       "name": "特朗普",
-      "days_on_board": 14,
+      "days_on_board": 15,
       "best_rank": 1,
       "platforms": [
         "今日头条",
@@ -359,13 +359,14 @@
         "2026-12-18",
         "2026-12-24",
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-31"
       ]
     },
     {
       "rank": 2,
       "name": "王楚钦",
-      "days_on_board": 9,
+      "days_on_board": 10,
       "best_rank": 1,
       "platforms": [
         "今日头条",
@@ -387,7 +388,8 @@
         "2026-12-12",
         "2026-12-13",
         "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-31"
       ]
     },
     {
@@ -419,10 +421,11 @@
     {
       "rank": 4,
       "name": "吴宜泽",
-      "days_on_board": 6,
+      "days_on_board": 7,
       "best_rank": 1,
       "platforms": [
         "今日头条",
+        "微博",
         "抖音",
         "百度",
         "腾讯新闻"
@@ -436,11 +439,39 @@
         "2026-12-07",
         "2026-12-18",
         "2026-12-20",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-31"
       ]
     },
     {
       "rank": 5,
+      "name": "金正恩",
+      "days_on_board": 7,
+      "best_rank": 1,
+      "platforms": [
+        "今日头条",
+        "微博",
+        "快手",
+        "抖音",
+        "百度",
+        "知乎",
+        "腾讯新闻"
+      ],
+      "categories": [
+        "时政军事"
+      ],
+      "dates": [
+        "2026-12-01",
+        "2026-12-03",
+        "2026-12-22",
+        "2026-12-24",
+        "2026-12-26",
+        "2026-12-30",
+        "2026-12-31"
+      ]
+    },
+    {
+      "rank": 6,
       "name": "孙颖莎",
       "days_on_board": 6,
       "best_rank": 1,
@@ -463,32 +494,6 @@
         "2026-12-14",
         "2026-12-16",
         "2026-12-24"
-      ]
-    },
-    {
-      "rank": 6,
-      "name": "金正恩",
-      "days_on_board": 6,
-      "best_rank": 1,
-      "platforms": [
-        "今日头条",
-        "微博",
-        "快手",
-        "抖音",
-        "百度",
-        "知乎",
-        "腾讯新闻"
-      ],
-      "categories": [
-        "时政军事"
-      ],
-      "dates": [
-        "2026-12-01",
-        "2026-12-03",
-        "2026-12-22",
-        "2026-12-24",
-        "2026-12-26",
-        "2026-12-30"
       ]
     },
     {
@@ -537,6 +542,27 @@
     },
     {
       "rank": 9,
+      "name": "赵丽颖",
+      "days_on_board": 4,
+      "best_rank": 1,
+      "platforms": [
+        "微博",
+        "快手",
+        "抖音",
+        "百度"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-24",
+        "2026-12-31"
+      ]
+    },
+    {
+      "rank": 10,
       "name": "马斯克",
       "days_on_board": 4,
       "best_rank": 4,
@@ -554,28 +580,6 @@
         "2026-12-12",
         "2026-12-15",
         "2026-12-16"
-      ]
-    },
-    {
-      "rank": 10,
-      "name": "梁杰财",
-      "days_on_board": 3,
-      "best_rank": 1,
-      "platforms": [
-        "今日头条",
-        "微博",
-        "快手",
-        "抖音",
-        "百度",
-        "知乎"
-      ],
-      "categories": [
-        "社会民生"
-      ],
-      "dates": [
-        "2026-12-08",
-        "2026-12-09",
-        "2026-12-10"
       ]
     }
   ],
@@ -583,7 +587,7 @@
     {
       "rank": 1,
       "name": "特朗普",
-      "days_on_board": 14,
+      "days_on_board": 15,
       "best_rank": 1,
       "platforms": [
         "今日头条",
@@ -611,13 +615,14 @@
         "2026-12-18",
         "2026-12-24",
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-31"
       ]
     },
     {
       "rank": 2,
       "name": "王楚钦",
-      "days_on_board": 9,
+      "days_on_board": 10,
       "best_rank": 1,
       "platforms": [
         "今日头条",
@@ -639,7 +644,8 @@
         "2026-12-12",
         "2026-12-13",
         "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-31"
       ]
     },
     {
@@ -671,10 +677,11 @@
     {
       "rank": 4,
       "name": "吴宜泽",
-      "days_on_board": 6,
+      "days_on_board": 7,
       "best_rank": 1,
       "platforms": [
         "今日头条",
+        "微博",
         "抖音",
         "百度",
         "腾讯新闻"
@@ -688,11 +695,39 @@
         "2026-12-07",
         "2026-12-18",
         "2026-12-20",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-31"
       ]
     },
     {
       "rank": 5,
+      "name": "金正恩",
+      "days_on_board": 7,
+      "best_rank": 1,
+      "platforms": [
+        "今日头条",
+        "微博",
+        "快手",
+        "抖音",
+        "百度",
+        "知乎",
+        "腾讯新闻"
+      ],
+      "categories": [
+        "时政军事"
+      ],
+      "dates": [
+        "2026-12-01",
+        "2026-12-03",
+        "2026-12-22",
+        "2026-12-24",
+        "2026-12-26",
+        "2026-12-30",
+        "2026-12-31"
+      ]
+    },
+    {
+      "rank": 6,
       "name": "孙颖莎",
       "days_on_board": 6,
       "best_rank": 1,
@@ -715,32 +750,6 @@
         "2026-12-14",
         "2026-12-16",
         "2026-12-24"
-      ]
-    },
-    {
-      "rank": 6,
-      "name": "金正恩",
-      "days_on_board": 6,
-      "best_rank": 1,
-      "platforms": [
-        "今日头条",
-        "微博",
-        "快手",
-        "抖音",
-        "百度",
-        "知乎",
-        "腾讯新闻"
-      ],
-      "categories": [
-        "时政军事"
-      ],
-      "dates": [
-        "2026-12-01",
-        "2026-12-03",
-        "2026-12-22",
-        "2026-12-24",
-        "2026-12-26",
-        "2026-12-30"
       ]
     },
     {
@@ -789,6 +798,27 @@
     },
     {
       "rank": 9,
+      "name": "赵丽颖",
+      "days_on_board": 4,
+      "best_rank": 1,
+      "platforms": [
+        "微博",
+        "快手",
+        "抖音",
+        "百度"
+      ],
+      "categories": [
+        "文娱"
+      ],
+      "dates": [
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-24",
+        "2026-12-31"
+      ]
+    },
+    {
+      "rank": 10,
       "name": "马斯克",
       "days_on_board": 4,
       "best_rank": 4,
@@ -809,7 +839,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 11,
       "name": "梁杰财",
       "days_on_board": 3,
       "best_rank": 1,
@@ -828,26 +858,6 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10"
-      ]
-    },
-    {
-      "rank": 11,
-      "name": "赵丽颖",
-      "days_on_board": 3,
-      "best_rank": 1,
-      "platforms": [
-        "微博",
-        "快手",
-        "抖音",
-        "百度"
-      ],
-      "categories": [
-        "文娱"
-      ],
-      "dates": [
-        "2026-12-06",
-        "2026-12-07",
-        "2026-12-24"
       ]
     },
     {
@@ -951,6 +961,27 @@
     },
     {
       "rank": 17,
+      "name": "吴克群",
+      "days_on_board": 3,
+      "best_rank": 6,
+      "platforms": [
+        "今日头条",
+        "抖音",
+        "百度",
+        "腾讯新闻"
+      ],
+      "categories": [
+        "文娱",
+        "时政军事"
+      ],
+      "dates": [
+        "2026-12-11",
+        "2026-12-30",
+        "2026-12-31"
+      ]
+    },
+    {
+      "rank": 18,
       "name": "王楚然",
       "days_on_board": 3,
       "best_rank": 6,
@@ -968,7 +999,7 @@
       ]
     },
     {
-      "rank": 18,
+      "rank": 19,
       "name": "李在明",
       "days_on_board": 3,
       "best_rank": 7,
@@ -987,7 +1018,7 @@
       ]
     },
     {
-      "rank": 19,
+      "rank": 20,
       "name": "内塔尼亚胡",
       "days_on_board": 2,
       "best_rank": 1,
@@ -1006,7 +1037,7 @@
       ]
     },
     {
-      "rank": 20,
+      "rank": 21,
       "name": "卢拉",
       "days_on_board": 2,
       "best_rank": 1,
@@ -1023,7 +1054,7 @@
       ]
     },
     {
-      "rank": 21,
+      "rank": 22,
       "name": "杨有林",
       "days_on_board": 2,
       "best_rank": 1,
@@ -1042,7 +1073,7 @@
       ]
     },
     {
-      "rank": 22,
+      "rank": 23,
       "name": "黄仁勋（Jensen Huang）",
       "days_on_board": 2,
       "best_rank": 1,
@@ -1060,7 +1091,7 @@
       ]
     },
     {
-      "rank": 23,
+      "rank": 24,
       "name": "杜兰特",
       "days_on_board": 2,
       "best_rank": 2,
@@ -1077,7 +1108,7 @@
       ]
     },
     {
-      "rank": 24,
+      "rank": 25,
       "name": "梁文锋",
       "days_on_board": 2,
       "best_rank": 2,
@@ -1094,7 +1125,7 @@
       ]
     },
     {
-      "rank": 25,
+      "rank": 26,
       "name": "甲亢哥",
       "days_on_board": 2,
       "best_rank": 2,
@@ -1113,7 +1144,7 @@
       ]
     },
     {
-      "rank": 26,
+      "rank": 27,
       "name": "张佳宁",
       "days_on_board": 2,
       "best_rank": 3,
@@ -1130,7 +1161,7 @@
       ]
     },
     {
-      "rank": 27,
+      "rank": 28,
       "name": "张凌赫",
       "days_on_board": 2,
       "best_rank": 3,
@@ -1148,7 +1179,7 @@
       ]
     },
     {
-      "rank": 28,
+      "rank": 29,
       "name": "霍启刚",
       "days_on_board": 2,
       "best_rank": 3,
@@ -1170,7 +1201,7 @@
       ]
     },
     {
-      "rank": 29,
+      "rank": 30,
       "name": "杨利伟",
       "days_on_board": 2,
       "best_rank": 4,
@@ -1188,7 +1219,7 @@
       ]
     },
     {
-      "rank": 30,
+      "rank": 31,
       "name": "詹姆斯",
       "days_on_board": 2,
       "best_rank": 4,
@@ -1206,7 +1237,7 @@
       ]
     },
     {
-      "rank": 31,
+      "rank": 32,
       "name": "唐嫣",
       "days_on_board": 2,
       "best_rank": 5,
@@ -1223,7 +1254,7 @@
       ]
     },
     {
-      "rank": 32,
+      "rank": 33,
       "name": "孙绍骋",
       "days_on_board": 2,
       "best_rank": 5,
@@ -1239,7 +1270,7 @@
       ]
     },
     {
-      "rank": 33,
+      "rank": 34,
       "name": "王菲",
       "days_on_board": 2,
       "best_rank": 5,
@@ -1255,7 +1286,7 @@
       ]
     },
     {
-      "rank": 34,
+      "rank": 35,
       "name": "C罗",
       "days_on_board": 2,
       "best_rank": 6,
@@ -1273,7 +1304,7 @@
       ]
     },
     {
-      "rank": 35,
+      "rank": 36,
       "name": "周杰伦",
       "days_on_board": 2,
       "best_rank": 6,
@@ -1290,7 +1321,7 @@
       ]
     },
     {
-      "rank": 36,
+      "rank": 37,
       "name": "巴菲特",
       "days_on_board": 2,
       "best_rank": 6,
@@ -1307,7 +1338,7 @@
       ]
     },
     {
-      "rank": 37,
+      "rank": 38,
       "name": "普京",
       "days_on_board": 2,
       "best_rank": 6,
@@ -1326,7 +1357,7 @@
       ]
     },
     {
-      "rank": 38,
+      "rank": 39,
       "name": "胡海泉",
       "days_on_board": 2,
       "best_rank": 6,
@@ -1342,7 +1373,7 @@
       ]
     },
     {
-      "rank": 39,
+      "rank": 40,
       "name": "郭晶晶",
       "days_on_board": 2,
       "best_rank": 6,
@@ -1357,25 +1388,6 @@
       "dates": [
         "2026-12-12",
         "2026-12-14"
-      ]
-    },
-    {
-      "rank": 40,
-      "name": "吴克群",
-      "days_on_board": 2,
-      "best_rank": 7,
-      "platforms": [
-        "今日头条",
-        "百度",
-        "腾讯新闻"
-      ],
-      "categories": [
-        "文娱",
-        "时政军事"
-      ],
-      "dates": [
-        "2026-12-11",
-        "2026-12-30"
       ]
     },
     {
@@ -2785,6 +2797,21 @@
     },
     {
       "rank": 128,
+      "name": "张水华",
+      "days_on_board": 1,
+      "best_rank": 7,
+      "platforms": [
+        "百度"
+      ],
+      "categories": [
+        "社会民生"
+      ],
+      "dates": [
+        "2026-12-31"
+      ]
+    },
+    {
+      "rank": 129,
       "name": "文班亚马",
       "days_on_board": 1,
       "best_rank": 7,
@@ -2800,7 +2827,7 @@
       ]
     },
     {
-      "rank": 129,
+      "rank": 130,
       "name": "水均益",
       "days_on_board": 1,
       "best_rank": 7,
@@ -2815,7 +2842,7 @@
       ]
     },
     {
-      "rank": 130,
+      "rank": 131,
       "name": "沈腾",
       "days_on_board": 1,
       "best_rank": 7,
@@ -2831,7 +2858,7 @@
       ]
     },
     {
-      "rank": 131,
+      "rank": 132,
       "name": "王大陆",
       "days_on_board": 1,
       "best_rank": 7,
@@ -2847,7 +2874,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 133,
       "name": "白鹿",
       "days_on_board": 1,
       "best_rank": 7,
@@ -2862,7 +2889,7 @@
       ]
     },
     {
-      "rank": 133,
+      "rank": 134,
       "name": "罗翔",
       "days_on_board": 1,
       "best_rank": 7,
@@ -2880,7 +2907,7 @@
       ]
     },
     {
-      "rank": 134,
+      "rank": 135,
       "name": "谷建芬",
       "days_on_board": 1,
       "best_rank": 7,
@@ -2896,7 +2923,7 @@
       ]
     },
     {
-      "rank": 135,
+      "rank": 136,
       "name": "邓亚萍",
       "days_on_board": 1,
       "best_rank": 7,
@@ -2911,7 +2938,7 @@
       ]
     },
     {
-      "rank": 136,
+      "rank": 137,
       "name": "鸟成云",
       "days_on_board": 1,
       "best_rank": 7,
@@ -2927,7 +2954,7 @@
       ]
     },
     {
-      "rank": 137,
+      "rank": 138,
       "name": "C 罗",
       "days_on_board": 1,
       "best_rank": 8,
@@ -2943,7 +2970,7 @@
       ]
     },
     {
-      "rank": 138,
+      "rank": 139,
       "name": "克莱·汤普森",
       "days_on_board": 1,
       "best_rank": 8,
@@ -2958,7 +2985,7 @@
       ]
     },
     {
-      "rank": 139,
+      "rank": 140,
       "name": "唐飞虎",
       "days_on_board": 1,
       "best_rank": 8,
@@ -2974,7 +3001,7 @@
       ]
     },
     {
-      "rank": 140,
+      "rank": 141,
       "name": "宋祖儿",
       "days_on_board": 1,
       "best_rank": 8,
@@ -2989,7 +3016,7 @@
       ]
     },
     {
-      "rank": 141,
+      "rank": 142,
       "name": "巩俐",
       "days_on_board": 1,
       "best_rank": 8,
@@ -3004,7 +3031,7 @@
       ]
     },
     {
-      "rank": 142,
+      "rank": 143,
       "name": "巴菲特去世",
       "days_on_board": 1,
       "best_rank": 8,
@@ -3019,7 +3046,7 @@
       ]
     },
     {
-      "rank": 143,
+      "rank": 144,
       "name": "张云翼",
       "days_on_board": 1,
       "best_rank": 8,
@@ -3034,7 +3061,7 @@
       ]
     },
     {
-      "rank": 144,
+      "rank": 145,
       "name": "张馨予",
       "days_on_board": 1,
       "best_rank": 8,
@@ -3050,7 +3077,7 @@
       ]
     },
     {
-      "rank": 145,
+      "rank": 146,
       "name": "惠英红",
       "days_on_board": 1,
       "best_rank": 8,
@@ -3065,7 +3092,7 @@
       ]
     },
     {
-      "rank": 146,
+      "rank": 147,
       "name": "朱令",
       "days_on_board": 1,
       "best_rank": 8,
@@ -3080,7 +3107,22 @@
       ]
     },
     {
-      "rank": 147,
+      "rank": 148,
+      "name": "李阳",
+      "days_on_board": 1,
+      "best_rank": 8,
+      "platforms": [
+        "百度"
+      ],
+      "categories": [
+        "社会民生"
+      ],
+      "dates": [
+        "2026-12-31"
+      ]
+    },
+    {
+      "rank": 149,
       "name": "杨超越",
       "days_on_board": 1,
       "best_rank": 8,
@@ -3095,7 +3137,7 @@
       ]
     },
     {
-      "rank": 148,
+      "rank": 150,
       "name": "梅洛尼",
       "days_on_board": 1,
       "best_rank": 8,
@@ -3110,7 +3152,7 @@
       ]
     },
     {
-      "rank": 149,
+      "rank": 151,
       "name": "王一楠",
       "days_on_board": 1,
       "best_rank": 8,
@@ -3125,7 +3167,7 @@
       ]
     },
     {
-      "rank": 150,
+      "rank": 152,
       "name": "虞书欣",
       "days_on_board": 1,
       "best_rank": 8,
@@ -3140,7 +3182,7 @@
       ]
     },
     {
-      "rank": 151,
+      "rank": 153,
       "name": "许昕",
       "days_on_board": 1,
       "best_rank": 8,
@@ -3155,7 +3197,7 @@
       ]
     },
     {
-      "rank": 152,
+      "rank": 154,
       "name": "谭松韵",
       "days_on_board": 1,
       "best_rank": 8,
@@ -3171,7 +3213,7 @@
       ]
     },
     {
-      "rank": 153,
+      "rank": 155,
       "name": "赵雅芝",
       "days_on_board": 1,
       "best_rank": 8,
@@ -3186,7 +3228,7 @@
       ]
     },
     {
-      "rank": 154,
+      "rank": 156,
       "name": "郑钦文",
       "days_on_board": 1,
       "best_rank": 8,
@@ -3201,7 +3243,7 @@
       ]
     },
     {
-      "rank": 155,
+      "rank": 157,
       "name": "黄峥",
       "days_on_board": 1,
       "best_rank": 8,
@@ -3216,7 +3258,7 @@
       ]
     },
     {
-      "rank": 156,
+      "rank": 158,
       "name": "任珠峰",
       "days_on_board": 1,
       "best_rank": 9,
@@ -3231,7 +3273,7 @@
       ]
     },
     {
-      "rank": 157,
+      "rank": 159,
       "name": "伦纳德",
       "days_on_board": 1,
       "best_rank": 9,
@@ -3246,7 +3288,22 @@
       ]
     },
     {
-      "rank": 158,
+      "rank": 160,
+      "name": "反诈老陈",
+      "days_on_board": 1,
+      "best_rank": 9,
+      "platforms": [
+        "知乎"
+      ],
+      "categories": [
+        "社会民生"
+      ],
+      "dates": [
+        "2026-12-31"
+      ]
+    },
+    {
+      "rank": 161,
       "name": "叶璇",
       "days_on_board": 1,
       "best_rank": 9,
@@ -3261,7 +3318,7 @@
       ]
     },
     {
-      "rank": 159,
+      "rank": 162,
       "name": "吴杰庄",
       "days_on_board": 1,
       "best_rank": 9,
@@ -3276,7 +3333,7 @@
       ]
     },
     {
-      "rank": 160,
+      "rank": 163,
       "name": "周深",
       "days_on_board": 1,
       "best_rank": 9,
@@ -3291,7 +3348,7 @@
       ]
     },
     {
-      "rank": 161,
+      "rank": 164,
       "name": "周鸿祎",
       "days_on_board": 1,
       "best_rank": 9,
@@ -3306,7 +3363,7 @@
       ]
     },
     {
-      "rank": 162,
+      "rank": 165,
       "name": "唐国强",
       "days_on_board": 1,
       "best_rank": 9,
@@ -3321,7 +3378,7 @@
       ]
     },
     {
-      "rank": 163,
+      "rank": 166,
       "name": "孙红雷",
       "days_on_board": 1,
       "best_rank": 9,
@@ -3337,7 +3394,7 @@
       ]
     },
     {
-      "rank": 164,
+      "rank": 167,
       "name": "孟晚舟",
       "days_on_board": 1,
       "best_rank": 9,
@@ -3352,7 +3409,7 @@
       ]
     },
     {
-      "rank": 165,
+      "rank": 168,
       "name": "张静章",
       "days_on_board": 1,
       "best_rank": 9,
@@ -3367,7 +3424,7 @@
       ]
     },
     {
-      "rank": 166,
+      "rank": 169,
       "name": "李家超",
       "days_on_board": 1,
       "best_rank": 9,
@@ -3382,7 +3439,7 @@
       ]
     },
     {
-      "rank": 167,
+      "rank": 170,
       "name": "杜海涛",
       "days_on_board": 1,
       "best_rank": 9,
@@ -3397,7 +3454,7 @@
       ]
     },
     {
-      "rank": 168,
+      "rank": 171,
       "name": "毛宁",
       "days_on_board": 1,
       "best_rank": 9,
@@ -3413,7 +3470,7 @@
       ]
     },
     {
-      "rank": 169,
+      "rank": 172,
       "name": "王树国",
       "days_on_board": 1,
       "best_rank": 9,
@@ -3428,7 +3485,7 @@
       ]
     },
     {
-      "rank": 170,
+      "rank": 173,
       "name": "盛李豪",
       "days_on_board": 1,
       "best_rank": 9,
@@ -3443,7 +3500,7 @@
       ]
     },
     {
-      "rank": 171,
+      "rank": 174,
       "name": "谢霆锋",
       "days_on_board": 1,
       "best_rank": 9,
@@ -3458,7 +3515,7 @@
       ]
     },
     {
-      "rank": 172,
+      "rank": 175,
       "name": "金晨这段妻子的美貌丈夫的荣耀",
       "days_on_board": 1,
       "best_rank": 9,
@@ -3473,7 +3530,7 @@
       ]
     },
     {
-      "rank": 173,
+      "rank": 176,
       "name": "钟意（DYG）",
       "days_on_board": 1,
       "best_rank": 9,
@@ -3488,7 +3545,7 @@
       ]
     },
     {
-      "rank": 174,
+      "rank": 177,
       "name": "陈楚生",
       "days_on_board": 1,
       "best_rank": 9,
@@ -3504,7 +3561,7 @@
       ]
     },
     {
-      "rank": 175,
+      "rank": 178,
       "name": "丘成桐",
       "days_on_board": 1,
       "best_rank": 10,
@@ -3519,7 +3576,7 @@
       ]
     },
     {
-      "rank": 176,
+      "rank": 179,
       "name": "付鹏",
       "days_on_board": 1,
       "best_rank": 10,
@@ -3534,7 +3591,7 @@
       ]
     },
     {
-      "rank": 177,
+      "rank": 180,
       "name": "刘耀文",
       "days_on_board": 1,
       "best_rank": 10,
@@ -3549,7 +3606,7 @@
       ]
     },
     {
-      "rank": 178,
+      "rank": 181,
       "name": "大美",
       "days_on_board": 1,
       "best_rank": 10,
@@ -3565,7 +3622,7 @@
       ]
     },
     {
-      "rank": 179,
+      "rank": 182,
       "name": "姚安娜",
       "days_on_board": 1,
       "best_rank": 10,
@@ -3580,7 +3637,7 @@
       ]
     },
     {
-      "rank": 180,
+      "rank": 183,
       "name": "宗馥莉",
       "days_on_board": 1,
       "best_rank": 10,
@@ -3595,7 +3652,7 @@
       ]
     },
     {
-      "rank": 181,
+      "rank": 184,
       "name": "张杰",
       "days_on_board": 1,
       "best_rank": 10,
@@ -3610,7 +3667,7 @@
       ]
     },
     {
-      "rank": 182,
+      "rank": 185,
       "name": "易烊千玺",
       "days_on_board": 1,
       "best_rank": 10,
@@ -3626,7 +3683,7 @@
       ]
     },
     {
-      "rank": 183,
+      "rank": 186,
       "name": "李一桐",
       "days_on_board": 1,
       "best_rank": 10,
@@ -3641,7 +3698,7 @@
       ]
     },
     {
-      "rank": 184,
+      "rank": 187,
       "name": "李开复",
       "days_on_board": 1,
       "best_rank": 10,
@@ -3656,7 +3713,7 @@
       ]
     },
     {
-      "rank": 185,
+      "rank": 188,
       "name": "李雪琴",
       "days_on_board": 1,
       "best_rank": 10,
@@ -3672,7 +3729,7 @@
       ]
     },
     {
-      "rank": 186,
+      "rank": 189,
       "name": "杜甫",
       "days_on_board": 1,
       "best_rank": 10,
@@ -3687,7 +3744,7 @@
       ]
     },
     {
-      "rank": 187,
+      "rank": 190,
       "name": "檀健次",
       "days_on_board": 1,
       "best_rank": 10,
@@ -3702,7 +3759,7 @@
       ]
     },
     {
-      "rank": 188,
+      "rank": 191,
       "name": "比亚迪/马斯克",
       "days_on_board": 1,
       "best_rank": 10,
@@ -3719,7 +3776,7 @@
       ]
     },
     {
-      "rank": 189,
+      "rank": 192,
       "name": "潘功胜",
       "days_on_board": 1,
       "best_rank": 10,
@@ -3734,7 +3791,7 @@
       ]
     },
     {
-      "rank": 190,
+      "rank": 193,
       "name": "王祉怡",
       "days_on_board": 1,
       "best_rank": 10,
@@ -3749,7 +3806,22 @@
       ]
     },
     {
-      "rank": 191,
+      "rank": 194,
+      "name": "蔡晶晶",
+      "days_on_board": 1,
+      "best_rank": 10,
+      "platforms": [
+        "腾讯新闻"
+      ],
+      "categories": [
+        "财经"
+      ],
+      "dates": [
+        "2026-12-31"
+      ]
+    },
+    {
+      "rank": 195,
       "name": "詹姆斯快42岁隔扣引热议",
       "days_on_board": 1,
       "best_rank": 10,
@@ -3764,7 +3836,7 @@
       ]
     },
     {
-      "rank": 192,
+      "rank": 196,
       "name": "马克龙",
       "days_on_board": 1,
       "best_rank": 10,
@@ -3779,7 +3851,7 @@
       ]
     },
     {
-      "rank": 193,
+      "rank": 197,
       "name": "麻枝准",
       "days_on_board": 1,
       "best_rank": 10,
